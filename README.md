@@ -30,3 +30,7 @@ CLAUDE.md     rules for AI agents (AGENTS.md points to the same file)
 python3 opus/scripts/big_mars_opus.py
 python3 opus/scripts/mars_ocean_opus.py    # needs opus/data/mola/
 ```
+
+## Copyright
+
+Copyright © 2026 Danny. **All rights reserved.** No license is granted; see [COPYRIGHT.md](COPYRIGHT.md). The NASA MOLA data in `opus/data/mola/` is public domain.
