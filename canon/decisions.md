@@ -1,0 +1,47 @@
+# Decisions Log: THE LONG GARDEN
+
+The owner's decisions, newest first. **This file is canon.** Agents read it at the start of every session and never contradict it. To change a decision, propose it to the owner. Once approved, add a new entry, and mark the old one superseded rather than deleting it.
+
+Format: `date | decision | why | source`.
+
+---
+
+## Current decisions
+
+### 2026-12-06
+- **Mercury's dowry replaces the tankers.** Venus's hydrogen comes from Ice Stream water split at Mercury, railgunned to Venus and taken in by skyhooks (~1,400–1,450). No ships. *Why: removes a 250,000-ship fleet; the ice is already arriving.*
+- **The Forge fires caught ice, not Mercury's crust.** Only 7.3×10²² kg of ice is sent (64% of Ganymede's + Callisto's); each tonne pushes twice (caught, then fired). Mercury keeps its whole mass. The "dust river" becomes the **ice river**. The rest of the ice stays parked at Jupiter. Details: `opus/scripts/mercury_fast_opus.py` §4.
+- **The Anvil is removed** (the Steward dropping Himalia on a living Mars, and the evacuation). *Why: to simplify the story.*
+- **Fast Venus (adopted). Nothing depends on Venus's move.**
+  - **Seas first, heat ignored:** hydrogen arrives ~1,400–1,450 (originally by tanker, now by Mercury's dowry; see above). Venus goes through a ~century of steam and has seas by ~1,550.
+  - **The shade is permanent**, rebuilt with Mercury's metal. It blocks 47% at today's orbit.
+  - **Venus is still moved, as a bonus:** **Titan** (from Saturn) passes at ~20 Venus radii every ~8 years, ~1,600–3,400, moving Venus and Mercury to 0.85 AU. Then the shade blocks only 27%, and Venus is twice as close to Earth for commerce (low-energy windows are rarer, though).
+  - **The Herd and Ceres are retired.**
+  - **The saga now runs ~3,500 years.**
+  - *Why: the owner wants speed; small tugs can't move Venus quickly (whole asteroid belt ~7,500 yr); no reachable orbit removes the need for a shade.* Details: `opus/physics-opus.md` §15, `opus/scripts/venus_fast_opus.py`.
+- **Fast Mercury (adopted).** Mercury reaches Venus's current orbit (0.723 AU) by ~year 1,500, pushed by the Ice Stream and the Forge's railguns (now firing the caught ice, see above) plus Quaoar (~4%). Venus captures it as a moon ("the Wedding", ~1,500). The Wedding happens at Venus's current orbit. *Why: the owner wants speed; it also fixes the old plan aiming Mercury at 0.723 AU while Venus moved to 0.85.* Details: `opus/physics-opus.md` §14, `opus/scripts/mercury_fast_opus.py`.
+- **Project layout:** each agent writes only in its own folder (`opus/`, `neon/`); `canon/` holds the official story and changes only with the owner's approval. *(source: opus session)*
+- **Mars plan: the Unmaking (adopted).** The rock of Jupiter's four large moons is sent to Mars: Io and Europa whole, Ganymede and Callisto with their ice stripped. A catcher Ring in Mars orbit captures it and lowers it on tethers, so nothing crashes. The rock's momentum moves Mars to 1.2 AU. Water is made in orbit and lowered as "the Filling". Mars is finished by ~year 1,500: 3,880 km radius, 0.41 g, ~45% ocean. *Why: fastest physically honest plan; the owner wants Mars bigger and assumes a super-AI.* Details: `opus/physics-opus.md` §13, `opus/scripts/big_mars_opus.py`.
+- **No Mars settlers (for now).** Mars is empty while it is being rebuilt; people arrive after the Filling. *Why: simpler story; speed matters more than staying livable.*
+- **Speed is the priority.** A super-AI with huge imagination does things fast. Underground cities and livability during the work are low priority.
+- **Mars is at most 50% ocean**, with continents for trees and grass.
+- **Venus's CO₂ is split 50/50:** half goes to Mars, half stays to make Venus's own seas (409 m global-equivalent) with Jupiter's hydrogen. The core idea is Venus CO₂ + Jupiter H₂ → water (CO₂ + 2H₂ → C + 2H₂O).
+- **Venus is moved by a gravity tug (Titan)**; it is not mined. The move is optional: nothing depends on it.
+- **Mercury becomes Venus's moon** (see Fast Mercury above).
+- **Story elements kept:** love stories (one per novella, plus the Long Letter); prisoners on Mercury (the Forge Compact); the AI's goals going stale as a theme (carried by the Europa Question).
+- **Realistic physics.** Every big number is backed by a script.
+- **File naming:** this session's files end in `-opus` (with `_opus` for `.py` files). Neon's files end in `-neon`.
+- **A video is planned** about moving Venus's CO₂ to Mars and combining it with Jupiter's hydrogen to make water.
+
+## Superseded (kept for history)
+
+- ~~~250,000 fusion tankers carry Venus's hydrogen from Jupiter.~~ Replaced by Mercury's dowry.
+- ~~The Forge fires Mercury's crust (~15% of its mass): the dust river.~~ Replaced by firing caught ice: the ice river.
+- ~~The Anvil: the Steward aims Himalia at Mars, and Mars is evacuated (~year 3,000).~~ Removed to simplify.
+- ~~The Herd (Vesta, Pallas, Hygiea, + Ceres) moves Venus over ~3,700–10,000 years; Venus's seas fill until ~10,000.~~ Replaced by Fast Venus (those Herd timings were also ~3× too optimistic).
+- ~~Ceres joins the Herd.~~ Retired with the Herd.
+- ~~Mercury moved over ~10,000 years by railguns + Quaoar 50/50, arriving ~12,000.~~ Replaced by Fast Mercury.
+- ~~Mars as a steam world: Lane slugs fall onto Mars with no catchers; people survive in the Deep; a 1,000-year steam pulse, then the Quench and the Great Rain.~~ Replaced by the Unmaking, 2026-12-06.
+- ~~Ceres brakes Mars to 1.2 AU (715 passes).~~ Replaced: the moon rock moves Mars.
+- ~~Mars settlers vs. terraformers conflict (the Early Folk / Deep Folk).~~ Dropped for now.
+- ~~Catchers at Mars removed "for simplicity".~~ Reinstated as the orbital Ring.
