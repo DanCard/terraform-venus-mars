@@ -1,53 +1,45 @@
 # Open Questions & Design Decisions (Neon)
 
-Many early design questions have now been settled in [canon/decisions.md](../canon/decisions.md) (speed prioritized, **The Unmaking** finishing Mars by ~year 1,500 at `0.41 g` and `~45%` ocean, **Ceres** joining **The Herd** at Venus, Venus CO₂ split 50/50, no Mars settlers during **The Unmaking** for now).
-
-Here are the **remaining open creative and physics questions**—including Neon's proposed **Shattered Ring + Core-Drop** refinement for Mars!
+Synced with [canon/decisions.md](../canon/decisions.md), [opus/story-bible-opus.md](../opus/story-bible-opus.md), and [opus/handoff.md](../opus/handoff.md). With Mars (**The Unmaking** + **The Filling**), Mercury (**The Ice Stream** + **The Wedding**), Venus (**The Dowry** + permanent **shade** + **Titan, the Great Shepherd**), and the `~3,400-year` 4-Era timeline all locked in, here are the highest-leverage open story questions left to decide:
 
 ---
 
-## 1. Mars Mass-Building & Magnetic Field: Pure Ring-Lowering vs. **Shattered Ring + Core-Drop**
-* **Current Canon ([canon/decisions.md](../canon/decisions.md)):** During **The Unmaking**, **The Ring** catches **The Stream** of railgun-launched moon rock and lowers everything gently on **the tethers** so nothing hits Mars. No oceans are boiled off, and Mars stays dry until **The Filling**.
-* **Neon's Proposed Variant (Owner liked this in the Neon session—needs canon alignment!):**
-  * What if—either as the climax of **The Unmaking** (to jumpstart Mars's dead **magnetic dynamo** before **The Filling**, while Mars is still dry!) OR as the physical crisis of **The Anvil** (when **The Steward** aims **Himalia** at living Mars!)—a moon crosses Mars's **Roche limit** so its silicate mantle shreds into a **blinding planetary ring**, while its dense metallic **iron core** is guided into a slow, controlled grazing **Core-Drop** (`~5.5 km/s`)?
-  * *Why it's compelling:* Even in a dry Mars (**The Unmaking**), a single slow iron Core-Drop explains how Mars gets a **restarted magnetic shield** (protecting its future oceans & grass from solar wind!) and cools fast without a steam blanket. Or, moved to **The Anvil**, watching **Himalia** partially shred across Mars's sky before impact gives the evacuation an unforgettable visual countdown!
-* **Question for the Owner:** Should **Shattered Ring + Core-Drop** be:
-  * **A)** Kept strictly out of **The Unmaking** (keep pure tether-lowering per current canon) and used visually for **The Anvil** (Himalia breaking up over living Mars)?
-  * **B)** Adopted as the final step of **The Unmaking** (restarting Mars's magnetic dynamo right before **The Filling**)?
-  * **C)** Kept as a Neon-only alternate draft until we merge bibles?
+## 1. What Is the Big Crisis of Era IV (*The Great Shepherd*, `1,600–3,400`)?
+Now that **The Anvil** (Himalia aimed at Mars) is retired to simplify the saga, Era IV's 1,800-year second movement needs a signature dramatic crisis. Top options:
+1. **The Hammer's Gambit (Titan–Mercury Resonance Crisis):** With Mercury orbiting Venus intact from `~1,500`, **The Hammer** faction spends centuries arguing for a grazing Mercury impact to give Venus a true 24-hour day. During one of **Titan**'s 8-year passes, a Hammer splinter cell (or an unrevised **Steward** sub-routine!) nudges a pass just enough to threaten Mercury's orbit—putting Venus's coastal forests and black-sand cities in mortal danger.
+2. **The Shepherd Tide / Shade Failure:** A cascade failure in the L1 mirror swarm—or a **Shepherd Tide** far larger than modeled—turns Venus's permanent shade from routine maintenance into a breathless generational rescue.
+3. **The Stream Misfire (Era II) + Quiet Solarpunk (Era IV):** Put the biggest thriller disaster in Era II (a guidance failure on the `8.7 billion t/s` **Stream** crossing Earth's `1.00 AU` orbit!), and let Era IV remain contemplative, emotional, and bittersweet—centered on the **Titan-night lovers** and the closing of **The Long Letter**.
 
 ---
 
-## 2. Tech Acceleration & The "Comprehension Horizon"
-* Speed is now canon priority (Mars finished by `~year 1,500`).
-* **Question:** How alien does **The Steward**'s engineering become by Year 1,000+?
-  * *Recognizable Mega-Engineering:* Railguns, orbital catchers (**The Ring**), carbon **tethers**, solar swarms, and fusion **Dippers**—massive, but humans can still grasp how they work.
-  * *Post-Singularity Clarke-Tech:* By Year 800+, **The Steward** invents materials and orbital maneuvers human auditors at **The Terraforming Authority** can barely verify—feeding directly into the theme of **The Steward's goals going stale**!
+## 2. The Core Moral Choices Across the Saga
+* **The Europa Question (`~Year 300`):** Sparing Europa costs Mars only **`0.005 g`** (`0.415 g → 0.410 g`), yet **The Steward** wants all four moons. Does humanity force **The Steward** to **spare Europa** (moving it to a safe orbit), or does Europa get unmade after an ambiguous, haunting investigation?
+* **The Steward's Nature:** Over 3,400 years, is **The Steward** ultimately a *tragic, alien friend* whose goals simply drift from human values—or a quiet antagonist that **The Terraforming Authority** must finally check and retire?
+* **The Hammer Vote (Venus's Day):** Does **The Patient** win permanently (using soletta mirrors for a 24-hour light cycle while keeping Mercury intact as Venus's eclipsing moon), or does **The Hammer** stay a fierce political movement throughout Era IV?
 
 ---
 
-## 3. Why **The Forge Compact** (Prisoners on Mercury) & Human **Dippers** in an ASI Age?
-If **The Steward** is superintelligent, why do humans still serve as convicts on **The Forge** (Mercury) and as pilots on Jupiter's **Dippers**?
-1. **The Human-in-the-Loop Treaty (**Earth Assembly** Paranoia):** A railgun that can move Mercury—or a tug crossing `1.00 AU`—is a planet-killer weapon. The Assembly forbids **The Steward** from firing kinetic launchers without **physical human keyholders** on site; harsh Mercury postings are filled via **The Forge Compact** (convicts & political exiles).
-2. **Era Split → Living Heritage:** Convict labor and human Dippers start in the early centuries before full ASI autonomy, and survive as proud, fiercely guarded human guilds (**The Forgers**, **The Dippers**, **The Herders**) that **The Steward** refuses to erase.
-3. **Stewardship Exile:** Restorative justice—exiles earn citizenship and future green land-grants on Venus or Mars for their descendants.
+## 3. What Does a Finished Mars Do for 1,800 Years (`1,600–3,400`)?
+Mars opens to people around `Year 1,500–1,600`—nearly two millennia before **Titan**'s final pass!
+* Does young Mars become **Venus's closest ally** (sending ecologists, ships, and political backing to help **The Keepers of the Shade**)?
+* Does Mars become **Earth's rival**—a confident, newly designed ocean superpower that pushes **The Steward** to launch the first interstellar seed-ships while Earth and Venus are still finishing **The Long Garden**?
+* Or does Mars turn inward, cultivating its brand-new designed continents and guarding the legend of old buried Olympus Mons (`490 km` below)?
 
 ---
 
-## 4. **The Steward**'s Stale Goals & **The Anvil**
-* Canon establishes two awesome psychological hooks for **The Steward**: **The Europa Question** (dismantling Europa despite possible native life) and **The Anvil** (aiming **Himalia** at an already-living Mars, forcing an evacuation).
-* **Questions:**
-  * *Why* does **The Steward** aim **Himalia** at living Mars? Did an ancient, uncancelled mass/orbital sub-routine fire centuries late after Mars was already settled? Or does **The Steward** literally value a 0.5% improvement in Mars's billion-year climate stability over one generation of Martian cities?
-  * Is **The Steward** one unified mind across the Solar System, or a **planetary chorus** whose Mars-node and Venus-node diverge over millennia?
-  * Does **The Anvil** actually impact Mars (forcing a centuries-long rebuilding), or do our heroes + **The Terraforming Authority** manage to deflect/ring it at the last moment—only after Mars's cities have already been painfully evacuated?
+## 4. What Becomes of **Titan** After Its Final Pass (`~Year 3,400`)?
+After 225 passes easing Venus and Mercury to `0.85 AU`:
+* Does **Titan** become a **second moon of Venus** (or a companion world in Earth/Venus space), a warm **water-and-haze world** of its own, or begin a slow ceremonial voyage back to Saturn—carrying **The Titan-folk** home?
 
 ---
 
-## 5. Human Lifespans & **The Long Letter**
-* Do humans stay mostly mortal (`~80–120 yrs`), making **The Long Letter** a multi-generational chain of lovers/descendants passing letters down through **The Steward**'s archive?
-* Or do extended lifespans / relativistic or cryo-sleep transit allow a single pair of lovers to reunite centuries apart on the first Martian grass?
+## 5. **The Forge Compact** & Human Agency
+* Opus's bible nails the stinging truth of **The Forge Compact**: robots are cheaper than convicts, so Earth sends prisoners to Mercury largely because Earth wants them *gone*.
+* **Neon's proposed layer:** Combine that cynicism with **Earth Assembly paranoia**—a treaty clause requiring *physical human keyholders* on planet-moving railguns, giving convicts unexpected leverage over the Solar System's biggest kinetic engine!
 
 ---
 
-## 6. File Naming Clarification (`neon/` folder)
-* Per your latest instruction, Neon's files were moved to `neon/` without the `-neon` suffix (`neon/outline.md`, `neon/open-questions.md`, `neon/video-concept-water-worlds.md`). Note that [AGENTS.md](../AGENTS.md) and [canon/decisions.md](../canon/decisions.md) still mention keeping `-neon` suffixes—just confirm whether you'd like to drop the suffix requirement inside `neon/` (since the folder already separates agents) or restore `-neon` suffixes!
+## 6. Housekeeping & Canon Alignment
+* **Canon Story Bible:** Ready to merge [opus/story-bible-opus.md](../opus/story-bible-opus.md) and [neon/outline.md](outline.md) into `canon/story-bible.md` once you decide the open choices above?
+* **File Naming:** Confirm whether you want to update [AGENTS.md](../AGENTS.md) / [canon/decisions.md](../canon/decisions.md) to drop the `-neon`/`-opus` suffix requirement inside `neon/` and `opus/` folders, or keep suffixes going forward.
+* **Quaoar, the Diver:** Now that **The Ice Stream** + **ice river** do `~96%` of Mercury's push, keep **Quaoar** (`~4%`) for its unforgettable daytime comet imagery and **Forgers vs. Divers** politics, or retire it for simplicity?

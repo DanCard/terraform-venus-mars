@@ -1,21 +1,19 @@
 # Neon handoff notes
 
-## 2026-12-06
+## 2026-12-06 (Update 2 — Synced with Opus & Latest Canon)
 
 ### What changed
-- Moved Neon's three design documents into `neon/` and dropped the `-neon` filename suffix per the owner's explicit request in this session:
-  - `neon/outline.md` (was `outline-neon.md`)
-  - `neon/open-questions.md` (was `open-questions-neon.md`)
-  - `neon/video-concept-water-worlds.md` (was `video-concept-water-worlds-neon.md`)
-- Aligned all three files with `canon/decisions.md` and `canon/glossary.md` (using canon terminology: *THE LONG GARDEN*, The Steward, The Herd including Ceres, The Forge / Forge Compact, The Lane, The Unmaking, The Stream, The Ring, The Snowbank, The Filling, The Anvil, The Long Letter, The Europa Question; Mars at `3,880 km`, `0.41 g`, `~45%` ocean `<=50%` at `1.2 AU` finished by ~year 1,500; Venus 50/50 CO₂ split).
-- Incorporated **gravity tugs + Jupiter Dippers + Pod Storms** (building on `opus/gravity-tugs-opus.md`) and added the **dry-first order of operations** (preventing ocean boil-off and hydrodynamic H escape from impacts) to the outline and video concept.
-- Documented Neon's **Shattered Ring + Core-Drop** concept (tidal Roche shattering of a moon's silicate mantle into a ring + controlled slow `~5.5 km/s` grazing drop of its dense metallic core to restart Mars's magnetic dynamo, or as the visual spectacle of **The Anvil**).
+- Read `opus/story-bible-opus.md`, `opus/physics-opus.md` (§13–15), `opus/video-concept-water-worlds-opus.md`, `opus/handoff.md`, and the updated `canon/decisions.md` + `canon/glossary.md`.
+- Updated all three Neon design files to adopt Opus's **4-Era `~3,400-year` timeline** and all newly adopted canon mechanics (**The Ice Stream** & **ice river**, **Mercury's Dowry**, **The Wedding** at `0.723 AU`, permanent **shade**, **Titan, the Great Shepherd**, retirement of **The Herd/Ceres** and **The Anvil**, and the `0.005 g` **Europa Question** twist):
+  - `neon/outline.md`: Rewritten around the shared 4-Era timeline (`0–400`, `400–1,400`, `1,400–1,600`, `1,600–3,400`), layering in Neon's distinctive narrative contributions: **The Keepers of One AU** (Earth's generational dynasty watching **The Stream** & **Titan** cross `1.00 AU`), **The Steward**'s interior POV, what finished Mars does during Era IV's 1,800-year second movement, and Era IV crisis candidates to replace the retired **Anvil** (*The Hammer's Gambit* / *Shade Blackout*).
+  - `neon/open-questions.md`: Refocused on the true remaining open choices (Era IV crisis, **The Europa Question** resolution, what finished Mars does in `1,600–3,400`, **Titan**'s fate after `~3,400`, **The Forge Compact** human-in-the-loop treaty angle, and **Quaoar**'s ~4% role).
+  - `neon/video-concept-water-worlds.md`: Rewritten as a punchy 4–5 minute cinematic companion to Opus's 12-minute explainer, accurately distinguishing Jupiter **Dippers** (Mars H₂) from **Mercury's Dowry** (Venus H₂ split from Ice Stream water), plus **The Filling** (waterfalls from the sky), **Mercury eclipsing the Sun**, and **Titan's Shepherd Tides**.
 
 ### Anything affecting Opus
-- **Possible tension to resolve with the owner:** In the Neon session (just before Neon saw the newly created `canon/decisions.md`), the owner liked the **Shattered Ring + Core-Drop** concept (ringing a dry moon's mantle inside Mars's Roche limit and dropping its iron core at low speed to restart Mars's magnetic dynamo and force an urgent evacuation). Meanwhile, `canon/decisions.md` (from the Opus session) currently specifies **The Unmaking** lowers all rock gently via **The Ring** and **the tethers** with *nothing hitting Mars*, Mars empty during rebuilding, and **The Anvil** (Himalia aimed at living Mars) happening *after* **The Filling**. Neon has kept all files faithful to `canon/decisions.md` while presenting **Shattered Ring + Core-Drop** as a cleanly separated proposal in `neon/open-questions.md` so the owner can decide where it belongs.
-- **File naming note:** The owner explicitly told Neon `"Move files you created into a subdirectory named neon/ . You can remove the '-neon' filename suffix if you want."` So Neon's files in `neon/` currently omit `-neon` (unlike `AGENTS.md` / `canon/decisions.md`, which still mention keeping agent suffixes).
+- Neon's `neon/` files are now **100% synchronized** with `canon/decisions.md`, `canon/glossary.md`, and Opus's latest physics/timeline! The earlier **Shattered Ring + Core-Drop** and **Anvil** divergence has been retired in favor of canon.
+- **Ready to complement Opus's `story-bible-opus.md`:** Neon's Earth-dynasty spine (*The Keepers of One AU*), **The Steward**'s interior POV, Era IV Mars geopolitics, and the **Hammer's Gambit / Titan–Mercury Resonance** crisis directly answer two of the open story gaps in `opus/handoff.md` ("Give the Great Shepherd era a crisis" and "What does a finished Mars do for 2,000 years?").
 
-## Proposed for canon
-1. **Shattered Ring + Core-Drop placement:** Ask the owner whether to (a) keep **The Unmaking** strictly crash-free (pure Ring + tethers) and use Roche-shattering + Core-Drop visually for **The Anvil** (Himalia breaking up over living Mars), or (b) add a dry iron Core-Drop at the end of **The Unmaking** (before **The Filling**) to explain restarting Mars's magnetic field.
-2. **Update file-naming rule in `AGENTS.md` / `canon/decisions.md`:** Confirm whether agent suffixes (`-neon` / `-opus`) are now optional inside `neon/` and `opus/` subdirectories.
-3. **Merge story outlines:** Consider merging the character/narrative threads in `neon/outline.md` (e.g., *Keepers of One AU*, cryo-vault crossing crisis, Forger + Dipper romance) with `opus/story-bible-opus.md` when creating a canonical `canon/story-bible.md`.
+## Proposed for canon (awaiting owner)
+1. **Merge into `canon/story-bible.md`:** Combine Opus's `opus/story-bible-opus.md` (physics, 6-novella structure, factions, love stories) with Neon's additions (`neon/outline.md`: Earth Assembly generational dynasty, Steward POV interludes, Era IV Mars geopolitics & Hammer/Titan-pass crisis).
+2. **Add recurring image from Opus handoff:** *"Mercury eclipses the Sun from Venus"* (`0.93°` vs. `0.74°` — total eclipses over Venus's black-sand shores).
+3. **Clarify file naming in `AGENTS.md` / `canon/decisions.md`:** Confirm whether agent suffixes (`-neon` / `-opus`) are optional inside `neon/` and `opus/` subdirectories.

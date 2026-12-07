@@ -1,64 +1,62 @@
-# Video Concept: *The Sky-Rivers — Turning Venus and Mars into Living Ocean Worlds* (Neon)
+# Video Concept: *Half of Venus's Sky Becomes Mars's Sea* (Neon Short-Form Visual Blueprint)
 
-> **Format:** 4–5 minute hard-sci-fi visual explainer / cinematic short for **THE LONG GARDEN**.
-> **Core Hook:** Venus is choking on too much sky (`CO₂`). Mars is small, cold, and dry. Jupiter is an endless ocean of hydrogen (`H₂`)—and a giant gravitational battery. Connect them with **The Herd** (dwarf-planet gravity tugs), **The Lane** (Venusian CO₂ sky-rivers), and **The Unmaking** of Jupiter's moons, and two dead worlds bloom into blue-green continents and seas—without boiling a single drop of ocean away.
+> **Format:** 4–5 minute punchy cinematic explainer (a fast-paced visual companion to Opus's 12-minute deep dive in [opus/video-concept-water-worlds-opus.md](../opus/video-concept-water-worlds-opus.md)).
+> **Tagline:** *Half of Venus's sky becomes Mars's sea.*
+> **Core Hook:** Venus has too much sky (`CO₂`). Mars is small, cold, and dry. Jupiter has four spare moons and an ocean of hydrogen (`H₂`). In just `1,550 years`, **The Steward** connects all three—turning two dead worlds blue and green without boiling away Mars's sea.
 
-*(Aligned with [canon/decisions.md](../canon/decisions.md) and [canon/glossary.md](../canon/glossary.md).)*
-
----
-
-## The Real Physics & Chemistry Behind Every Frame
-
-1. **Order of Operations — Build the Planet Dry, *Then* Pour the Oceans:**
-   * Crashing moons into an already-wet Mars would flash-boil the oceans and vent hydrogen into space (`7–9 km/s` thermal speed vs. Mars's `5 km/s` escape velocity!).
-   * Instead, Mars is rebuilt **dry first** (`years 400–1,400`) via **The Unmaking**—rock from Io, Europa, and ice-stripped Ganymede and Callisto arrives via **The Stream**, is caught by **The Ring** in Mars orbit, and lowered gently on **the tethers** (or capped by a dry iron **Core-Drop** to restart Mars's magnetic dynamo—see [open-questions.md](open-questions.md)).
-   * Result before the first drop of rain falls: a bigger, warmer Mars (`3,880 km` radius, `0.41 g`, at `1.2 AU`).
-2. **Jupiter's Hydrogen Chain (Self-Powered `10×` Over):**
-   * **Dippers** dive into Jupiter's clouds, scoop hydrogen, and fuse its trace **deuterium** (`26 ppm`)—generating **`10×` more power** than needed to escape Jupiter's gravity well!
-   * The Callisto-orbit depot freezes H₂ into cryo-slush pods and hands them off to **The Herd** (**Vesta, Pallas, Hygiea, and Ceres**), which loop between Jupiter and Venus—pulling Venus outward while carrying frozen hydrogen inward.
-   * Total hydrogen needed to react *all* of Venus's CO₂ (`4.24 × 10¹⁹ kg`): just **`0.000003%` (three hundred-millionths)** of Jupiter's hydrogen!
-3. **One Elegant Chemical Equation for *Both* Worlds (The Bosch Reaction):**
-   $$\text{CO}_2 + 2\text{H}_2 \longrightarrow \text{C}_{\text{(solid)}} + 2\text{H}_2\text{O}$$
-   * **Venus** holds **`4.63 × 10²⁰ kg` of CO₂** and **`1.68 × 10¹⁹ kg` of Nitrogen** (**4.2× Earth's total N₂**—enough breathable air for *both* Venus and Mars!).
-   * **50% Stays on Venus:** Reacts with **Herd**-delivered Jupiter H₂ → **`1.9 × 10²⁰ kg` of liquid water** (`409 m` global-equivalent seas in Venus's lowlands!) + dramatic **black-sand graphite plains** and orbital-cable carbon.
-   * **50% Ships to Mars via *The Lane*:** Combined with Jupiter's H₂ in Mars orbit to build **The Snowbank**, then lowered during **The Filling** (`years ~1,400–1,500`) → giving rebuilt Mars a **`~45%` ocean** (capped under `50%` so broad continents, volcanic highlands, and fjords stay green with trees and grass!).
+*(Fully synced with [canon/decisions.md](../canon/decisions.md) and [opus/physics-opus.md](../opus/physics-opus.md) §13–15.)*
 
 ---
 
-## Scene-by-Scene Visual Storyboard Outline
+## The Verified Numbers Behind Every Frame
 
-### Act I — The Broken Twins (`0:00 – 0:45`)
-* **Visual:** Sweeping split-screen across the inner Solar System.
-  * Left: **Venus**—choking golden clouds, crushing `92 bar` CO₂ inferno.
-  * Right: **Mars**—small, frozen, rust-red, too light to hold an atmosphere.
-  * Center: **Earth**—a lone sapphire marble spinning at `1.00 AU` between them.
-* **Narration Beat:** *"One planet has too much sky. The other has almost none—and barely enough gravity to keep a sky at all. Between them spins Earth, the only living world we know. For more than a thousand years, humanity and **The Steward** ask a single question: what if we didn't leave them broken?"*
+| Element | Canon Value | Why It Matters Visually |
+| :--- | :--- | :--- |
+| **The Core Equation** | `CO₂ + 2H₂ → C + 2H₂O` (Bosch) | `44 kg` Venus CO₂ + `4 kg` H₂ → `36 kg` water + `12 kg` solid graphite |
+| **Venus's CO₂ Split** | `4.6 × 10²⁰ kg` total — **50/50 split** | Half goes to Mars via **The Lane**; half makes Venus's `409 m` seas + black graphite plains |
+| **The Unmaking (`400–1,400`)** | `2.7 × 10²³ kg` moon rock (`8.7 billion t/s`) | Io, Europa, + ice-stripped Ganymede & Callisto dive to `0.25 AU` (**The Stream**) to bulk up & brake Mars to `1.2 AU` |
+| **The Ring & Tethers** | Radiators `32×` Mars's area at `1,500 K` | Catches **The Stream** in orbit (nothing crashes, no boiled ocean!), lowers rock cold, buries Olympus Mons `490 km` deep |
+| **New Mars (`~1,500`)** | `3,880 km` radius, `0.41 g`, `~45%` ocean | Built dry first, then filled over `~100 yr` (**The Filling**) from **The Snowbank**; leaves continents for trees & grass |
+| **Mars Hydrogen** | `2.1 × 10¹⁹ kg` H₂ from Jupiter **Dippers** | Self-powered `10×` over by fusing Jupiter's trace deuterium (`26 ppm`) |
+| **Mercury & The Dowry** | `7.3 × 10²² kg` Jovian ice (**Ice Stream**) | Pushes Mercury twice (caught + fired as **the ice river**); `0.3%` split at Mercury gives Venus its `2.1 × 10¹⁹ kg` H₂ (**The Dowry**) |
+| **Venus Seas & Wedding** | `409 m` seas (`~1,550`); Mercury captured (`~1,500`) | Century of steam, then rain; **The shade** stays forever (`47% → 27%`); Mercury (`0.93°`) casts **total solar eclipses** |
+| **Titan, the Great Shepherd** | `225` passes (`~1,600–3,400`), every `~8 yr` | Eases Venus + Mercury to `0.85 AU`; raises `60×`-Moon **Shepherd Tides** |
 
-### Act II — Building Mars Dry: *The Unmaking* & *The Ring* (`0:45 – 1:45`)
+---
+
+## 5-Act Cinematic Storyboard (`4:45` Runtime)
+
+### Act I — The Broken Twins (`0:00 – 0:40`)
+* **Cold Open Shot:** Dawn waves rolling onto dark-red Martian sand. High in the blue sky, the last fading golden arc of the dismantled **Ring**.
+* **Visual Cut:** Split-screen zoom back across the inner Solar System: **Venus** (`93 bar` crushing CO₂ inferno), **Mars** (small, frozen, `0.6%` air), and **Earth** spinning nervously at `1.00 AU` between them.
+* **Narration:** *"Every drop of this Martian sea used to be Venus's sky—and Jupiter's breath. One planet had too much air. One had almost none. Between them sat Earth. For a thousand years, humanity and **The Steward** re-engineered the inner Solar System."*
+
+### Act II — Build the Bowl Dry: *The Unmaking* & *The Ring* (`0:40 – 1:40`)
 * **Visual:**
-  * Quick, punchy visual of *why* you can't just smash icy moons into an ocean world (a brief flash-animation of boiling steam escaping into space).
-  * Cut to Jupiter's moons (**The Unmaking**): massive railgun arrays strip rock from Io, Europa, and ice-peeled Ganymede and Callisto, launching **The Stream** sunward to dive around the Sun and meet Mars head-on—gently braking Mars inward to `1.2 AU`.
-  * Around Mars, a luminous, glowing Saturn-like belt of orbital catchers and radiators (**The Ring**) snags the incoming rock and lowers it smoothly down gleaming **tethers**—expanding Mars into a heavier `0.41 g` world with a solid, cooled crust. *(Optional visual flourish: a bright shattered Roche ring over Mars's dry red horizon!)*
-* **Narration Beat:** *"First, you build the bowl before you pour the sea. For a thousand years, rock from Jupiter's moons streams inward—caught gently by **The Ring** and lowered down tethers—bulking Mars up and pulling it closer to the Sun without boiling away a single drop of future rain."*
+  * Quick "Catch" flash: dropping whole moons onto a wet Mars would flash-boil any ocean straight into space. So Mars is rebuilt **dry first**.
+  * Over Jupiter, railguns dismantle Io, Europa, and ice-peeled Ganymede and Callisto—launching **The Stream** (`8.7 billion tonnes every second`) diving inside Mercury's orbit before sweeping back out to meet Mars head-on.
+  * Around Mars, **The Ring** glows fierce orange (`1,500 K` radiators `32×` Mars's area), catching rock electromagnetically and lowering it cold down black carbon **tethers**. Old Mars—even 22-km Olympus Mons—disappears `490 km` below newly shaped continents.
+* **Narration:** *"First, you build the planet before you pour the sea. Caught gently in orbit by **The Ring**, four of Jupiter's moons bulk Mars up and brake it closer to the Sun—without a single planet-melting impact."*
 
-### Act III — Siphoning Jupiter & *The Lane* From Venus (`1:45 – 2:45`)
+### Act III — *The Lane*, *Dippers*, & *The Snowbank* (`1:40 – 2:45`)
 * **Visual:**
-  * Plunge into Jupiter's golden-amber storms: sleek **Dippers** skim the cloud tops, inhaling hydrogen and rising on blue deuterium-fusion plumes.
-  * At Callisto's orbit, frozen hydrogen slush pods load onto **The Herd** (Vesta, Pallas, Hygiea, Ceres)—dwarf planets looping between Jupiter and Venus to tug Venus outward while hauling hydrogen inward.
-  * Over Venus, **The shade** at L1 freezes Venus's crushing sky into glistening white dry-ice glaciers. Launchers fire half of Venus's CO₂ and nitrogen outward along **The Lane**—a gleaming silver ribbon arching carefully past Earth's `1.00 AU` corridor toward Mars.
-  * **Graphic Callout:** A hairline thread leaving Jupiter: `0.000003% of Jupiter's hydrogen — enough to build oceans on two worlds.`
-* **Narration Beat:** *"Venus sheds half its toxic sky and sends it down **The Lane** to Mars. And from Jupiter, **Dippers** and passing dwarf-planet tugs bring back the missing ingredient: hydrogen."*
+  * At Venus's L1 point, millions of mirrors unfold (**The shade**). Venus cools into twilight; **CO₂ snow** buries the volcanic plains in glittering white dry-ice glaciers.
+  * Railguns fire half of Venus's frozen sky—and its surplus nitrogen—along **The Lane**, a silver ribbon arching cleanly past Earth's `1.00 AU` orbit toward Mars.
+  * Cut to Jupiter: sleek fusion **Dippers** skim the amber storms, scooping hydrogen and climbing out on blue deuterium plumes (*"Jupiter pays its own shipping—ten times over"*).
+  * In Mars orbit, glowing equation: `CO₂ + 2H₂ → C + 2H₂O`. Water freezes into **The Snowbank** (a shimmering orbital sea of ice), while the leftover carbon weaves the Ring's black tethers.
+* **Narration:** *"Freeze Venus's poison sky. Ship half of it down **The Lane** to Mars. Combine it in orbit with hydrogen scooped from Jupiter—and park an entire frozen ocean in the sky."*
 
-### Act IV — Black Snow, *The Snowbank*, and *The Filling* (`2:45 – 3:50`)
-* **Visual (The Bosch Reaction in Action):**
-  * Glowing equation across the sky: `CO₂ + 2H₂ → C (graphite) + 2H₂O (water)`.
-  * **On Venus:** **Pod Storms** of glowing Jovian hydrogen streak into the cooling clouds. Soft **black graphite snow** blankets volcanic valleys—followed by centuries of warm, clean rain carving silver waterfalls into turquoise lowland seas.
-  * **On Mars:** High above the newly expanded red continents, Venusian CO₂ meets Jovian hydrogen to form **The Snowbank**—a shimmering orbital ring of pure ice. Then begins **The Filling**: controlled ice-streams and torrential white thunderheads pour down into the northern basins, filling rivers, canyons, and fjords across nearly half the planet.
-* **Narration Beat:** *"Carbon falls as black snow—the dark bedrock of Venus's beaches and rich Martian soil. And water fills **The Snowbank** above Mars before descending in a century-long rain called **The Filling**."*
+### Act IV — *The Filling*, *The Dowry*, & *The Wedding* (`2:45 – 3:55`)
+* **Visual:**
+  * **Mars (`1,400–1,500`):** **The Filling** begins—ice lowered down the tethers melts into **a century of waterfalls from the sky**, flooding designed basins into a `~45%` sapphire ocean framed by wide continents ready for trees and grass.
+  * **Mercury → Venus (`1,400–1,550`):** Cut to the glittering **Ice Stream** (Ganymede & Callisto's stripped ice) overtaking **The Forge**, caught and fired backward into the Sun as a comet-bright **ice river**—driving Mercury outward intact to meet Venus.
+  * Just `0.3%` of that ice is split by Mercury's sunlight into hydrogen capsules (**The Dowry**), streaking across to Venus's skyhooks. Reacting with Venus's remaining CO₂ wraps the planet in `36 bar` of gleaming white steam—then **a century of relentless rain** carves turquoise seas beside **black graphite plains**.
+  * **Hero Shot:** Mercury (`~2×` our Moon's width) glides into Venus's sky for **The Wedding**—and passes straight across the Sun, casting a dramatic **total solar eclipse** over Venus's dark beaches.
+* **Narration:** *"Mars gets its sea as waterfalls from the sky. And as Mercury arrives to become Venus's moon, it sends ahead a wedding gift—**The Dowry**—turning Venus's remaining sky into black-sand shores and turquoise seas."*
 
-### Act V — Continents, Seas, & Three Green Worlds (`3:50 – 4:50`)
-* **Visual:** Sweeping time-lapse across centuries:
-  * **Mars** blooms into a world of `~45%` deep sapphire ocean framing lush, pine-covered volcanic continents and snow-capped Olympus Mons—half sea, half living forest and grassland.
-  * **Venus** gleams with turquoise seas breaking against dramatic **black-sand graphite shores**, thick monsoon rainforests, and **The Forge** (Mercury) rising huge as Venus's newly captured moon.
-  * Final pull-back: **Venus, Earth, and Mars**—three blue-green jewels orbiting the Sun together—fading into wind rippling across fresh green grass under a Martian sky.
-* **Narration Beat:** *"It takes more than a thousand years. Longer than any empire. Longer than any single life. Until one morning, on a black Venusian shore and a green Martian continent, the wind moves through grass that has never existed before."*
+### Act V — *The Great Shepherd* & Three Green Worlds (`3:55 – 4:45`)
+* **Visual:**
+  * Because Venus can't move far enough without crowding Earth, **The shade** stays forever—rebuilt from Mercury's metal.
+  * Out from Saturn glides an orange haze-world: **Titan, the Great Shepherd**, sweeping past Venus every eight years, raising dramatic **Shepherd Tides** as **The Keepers of the Shade** fold away mirror after mirror (`47% → 27%`).
+  * Final pull-back: **Venus** (turquoise seas, black sand, eclipsed by Mercury), **Earth**, and **Mars** (`~45%` blue ocean, pine-green continents)—ending on wind moving through wet grass under an alien sky, with the equation fading in: `CO₂ + 2H₂ → C + 2H₂O`.
+* **Narration:** *"Half of Venus's sky became Mars's sea. It took fifteen centuries, four of Jupiter's moons, a river of ice, and a sunshade that must never go out—until three worlds grew green together."*
