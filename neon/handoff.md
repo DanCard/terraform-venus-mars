@@ -1,19 +1,33 @@
 # Neon handoff notes
 
-## 2026-12-06 (Update 2 — Synced with Opus & Latest Canon)
+## 2026-12-06 (Update 3 — Dramatic Additions & Theatrical Movie Trailer)
 
 ### What changed
-- Read `opus/story-bible-opus.md`, `opus/physics-opus.md` (§13–15), `opus/video-concept-water-worlds-opus.md`, `opus/handoff.md`, and the updated `canon/decisions.md` + `canon/glossary.md`.
-- Updated all three Neon design files to adopt Opus's **4-Era `~3,400-year` timeline** and all newly adopted canon mechanics (**The Ice Stream** & **ice river**, **Mercury's Dowry**, **The Wedding** at `0.723 AU`, permanent **shade**, **Titan, the Great Shepherd**, retirement of **The Herd/Ceres** and **The Anvil**, and the `0.005 g` **Europa Question** twist):
-  - `neon/outline.md`: Rewritten around the shared 4-Era timeline (`0–400`, `400–1,400`, `1,400–1,600`, `1,600–3,400`), layering in Neon's distinctive narrative contributions: **The Keepers of One AU** (Earth's generational dynasty watching **The Stream** & **Titan** cross `1.00 AU`), **The Steward**'s interior POV, what finished Mars does during Era IV's 1,800-year second movement, and Era IV crisis candidates to replace the retired **Anvil** (*The Hammer's Gambit* / *Shade Blackout*).
-  - `neon/open-questions.md`: Refocused on the true remaining open choices (Era IV crisis, **The Europa Question** resolution, what finished Mars does in `1,600–3,400`, **Titan**'s fate after `~3,400`, **The Forge Compact** human-in-the-loop treaty angle, and **Quaoar**'s ~4% role).
-  - `neon/video-concept-water-worlds.md`: Rewritten as a punchy 4–5 minute cinematic companion to Opus's 12-minute explainer, accurately distinguishing Jupiter **Dippers** (Mars H₂) from **Mercury's Dowry** (Venus H₂ split from Ice Stream water), plus **The Filling** (waterfalls from the sky), **Mercury eclipsing the Sun**, and **Titan's Shepherd Tides**.
+- Added the owner's requested dramatic layers across `neon/outline.md` and `neon/open-questions.md`:
+  1. **Era I Earth Turmoil:** Mass AI job loss & anti-AI backlash (explaining why **The Earth Assembly** charters **The Steward** off-world and uses **The Forge Compact** as a social pressure valve), plus **rampant unregulated genetic engineering** in **Africa** (heat/drought bio-clades), **Russia** (cold/radiation/longevity cryo-lineages), and beyond—creating the *"Change the Planets vs. Change Ourselves"* ideological clash and seeding the adapted pioneers/ecosystems of Mars and Venus.
+  2. **The Hammer's Gambit (Era IV Climax):** A charismatic **Hammer** leader sabotaging a **Titan** pass / **Shade** sector to threaten **Mercury**'s orbit over Venus while `60×` **Shepherd Tides** slam the coasts—giving Era IV (*The Great Shepherd*) a ticking-clock thriller climax to replace the retired *Anvil*.
+  3. **Grief for Erased Worlds & The Martian Schism:** Burying **Olympus Mons** `490 km` deep, Jupiter as *"the bare king,"* sharp human antagonists, and young finished **Mars** (`Year 1,500+`) debating whether to defend Venus or build starships.
+- Created **`neon/movie-trailer.md`**, **`neon/veo-production-sheet.md`**, and **`neon/scripts/assemble_trailer.py`**:
+  - Full 2:30 theatrical trailer script + copy-paste **Google Flow (Veo 3.1)** Image-to-Video & Text-to-Video prompts (for the owner's Google AI Pro plan) + verified Python/`ffmpeg` trailer assembler (`1080p 24fps`, title cards, smash-cuts, optional `--music` / `--vo` mixing, automatic still fallback).
+  - **7 rendered 16:9 cinematic storyboard keyframes** in `neon/storyboard/`:
+    - `01-earth-bio-turmoil.jpg` (Era I Lagos bio-underground & anti-AI protests)
+    - `02-mars-ring-olympus.jpg` (The Ring glowing 1,500 K orange over Olympus Mons)
+    - `03-mars-filling-waterfalls.jpg` (The Filling — waterfalls plunging from Mars's Snowbank)
+    - `04-mercury-ice-river.jpg` (The Forge & glittering ice river plunging into the Sun)
+    - `05-venus-mercury-eclipse.jpg` (The Wedding — Mercury totally eclipsing the Sun over black-sand Venus)
+    - `06-titan-shepherd-tides.jpg` (The Great Shepherd — Titan looming over Shepherd Tides & Titan-night lovers)
+    - `07-venus-co2-snow.jpg` (Era I Snow on Venus beneath L1 shade mirrors)
+  - *(Note: 3 additional stills—Wet Martian Grass, Europa Alien Seafloor, and Bare Jupiter—hit temporary image-gen quota and have standalone Text-to-Video prompts ready in `neon/veo-production-sheet.md`.)*
 
 ### Anything affecting Opus
-- Neon's `neon/` files are now **100% synchronized** with `canon/decisions.md`, `canon/glossary.md`, and Opus's latest physics/timeline! The earlier **Shattered Ring + Core-Drop** and **Anvil** divergence has been retired in favor of canon.
-- **Ready to complement Opus's `story-bible-opus.md`:** Neon's Earth-dynasty spine (*The Keepers of One AU*), **The Steward**'s interior POV, Era IV Mars geopolitics, and the **Hammer's Gambit / Titan–Mercury Resonance** crisis directly answer two of the open story gaps in `opus/handoff.md` ("Give the Great Shepherd era a crisis" and "What does a finished Mars do for 2,000 years?").
+- All additions in `neon/outline.md` and `neon/movie-trailer.md` stay **100% consistent** with `canon/decisions.md`, `canon/glossary.md`, and Opus's 4-Era `~3,400-year` physics/timeline.
+- The **Era I Earth Turmoil** (AI displacement + rampant African/Russian genetic engineering) and **The Hammer's Gambit** (Era IV climax) directly enrich Era I and fill the Era IV crisis slot noted in `opus/handoff.md`.
 
 ## Proposed for canon (awaiting owner)
-1. **Merge into `canon/story-bible.md`:** Combine Opus's `opus/story-bible-opus.md` (physics, 6-novella structure, factions, love stories) with Neon's additions (`neon/outline.md`: Earth Assembly generational dynasty, Steward POV interludes, Era IV Mars geopolitics & Hammer/Titan-pass crisis).
-2. **Add recurring image from Opus handoff:** *"Mercury eclipses the Sun from Venus"* (`0.93°` vs. `0.74°` — total eclipses over Venus's black-sand shores).
-3. **Clarify file naming in `AGENTS.md` / `canon/decisions.md`:** Confirm whether agent suffixes (`-neon` / `-opus`) are optional inside `neon/` and `opus/` subdirectories.
+1. **Adopt Neon's dramatic additions into canon:**
+   - Era I Earth tensions (AI job loss driving the Steward's off-world charter & Forge Compact; rampant genetic engineering in Africa, Russia, and frontier hubs creating the *"Change the Worlds vs. Change Ourselves"* tension).
+   - Era IV climax: **The Hammer's Gambit** (Titan-pass / Mercury-orbit & shade sabotage) + **The Martian Schism** (finished Mars debating Venus solidarity vs. starships).
+   - Recurring emotional beat: last view of **Olympus Mons** before burial `490 km` down.
+2. **Merge into `canon/story-bible.md`:** Combine `opus/story-bible-opus.md` and `neon/outline.md` once the owner approves.
+3. **Add Opus's recurring image:** *"Mercury eclipses the Sun from Venus"* (`0.93°` vs. `0.74°` — already featured as a hero shot in `neon/movie-trailer.md`).
+4. **Clarify file naming in `AGENTS.md` / `canon/decisions.md`:** Confirm whether agent suffixes (`-neon` / `-opus`) are optional inside `neon/` and `opus/`.
