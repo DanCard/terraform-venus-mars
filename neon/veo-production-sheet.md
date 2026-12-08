@@ -37,11 +37,11 @@
 
 ---
 
-### Clip 02b — Act I: Underground Maglev Rocket Eruption (Live-Action Cliff-Shaft)
+### Clip 02b — Act I: Underground Maglev Rocket Eruption (Live-Action Cliff-Shaft, Single-Core Dart)
 * **Save as:** `neon/clips/clip_02b.mp4`
 * **Upload Start Frame:** `neon/storyboard/02b-earth-maglev-eruption.jpg`
-* **Copy-Paste Prompt for Google Flow:**
-  > Dramatic high-energy IMAX aerial camera tilting upward and tracking backward through heavy driving storm rain as the skyscraper-sized dark-steel rocket blasts violently upward out of the colossal armored underground magnetic launch shaft carved into the coastal mountain. Receding concentric cyan-blue and amber superconducting maglev rings flash intensely deep inside the glowing shaft while crackling electric blue plasma lightning arcs around the tunnel rim. A crisp white supersonic Mach shockwave vapor cone expands dramatically around the nose as the massive rocket's blazing engines ignite at full fury, tearing upward through turbulent dark storm clouds toward the faint glowing orbital megastructure high above while misty coastal arcology spires gleam far below. Photorealistic 70mm IMAX live-action VFX cinematography like Interstellar and Dune. Audio: earth-shattering supersonic Mach boom, crackling high-voltage plasma arcs, deafening roaring rocket thrusters shaking the rain-swept air, no music.
+* **Copy-Paste Prompt for Google Flow (Frames to Video, `720p`, Audio ON):**
+  > Dramatic high-energy IMAX aerial camera tilting upward and tracking backward through heavy driving storm rain as the sleek, finless, single-core dark-titanium rocket blasts violently upward out of the colossal armored underground magnetic launch shaft carved into the coastal mountain. Receding concentric cyan-blue and amber superconducting maglev rings flash intensely deep inside the glowing shaft while electric blue induction coils shimmer along the rocket's lower hull and crackling plasma lightning arcs around the tunnel rim. A crisp white supersonic Mach vapor cone snaps around the needle nose as the single blinding blue-white main engine plume roars at full fury, tearing straight upward through turbulent dark storm clouds toward the faint glowing orbital megastructure high above while misty coastal arcology spires gleam far below. Photorealistic 70mm IMAX live-action VFX cinematography like Interstellar and Dune. Audio: earth-shattering supersonic Mach boom, crackling high-voltage plasma arcs, deafening roaring rocket thruster shaking the rain-swept air, no music.
 
 ---
 
