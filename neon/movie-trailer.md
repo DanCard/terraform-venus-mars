@@ -115,21 +115,27 @@
 
 ## Visual Storyboard Keyframes (`neon/storyboard/`) & Google Flow Pipeline
 
-Seven 16:9 theatrical hero keyframes are rendered in `neon/storyboard/` (ready for **Google Flow / Veo 3.1** via [veo-production-sheet.md](veo-production-sheet.md) and auto-assembly via `neon/scripts/assemble_trailer.py`):
+All **10** 16:9 theatrical hero keyframes (plus alternate Era I maglev launch & Olympus Mons frames) are rendered in `neon/storyboard/`—ready for **Google Flow (Gemini Omni 1.2 Flash / Veo)** via [veo-production-sheet.md](veo-production-sheet.md) and auto-assembly via `neon/scripts/assemble_trailer.py`:
 
-1. **Act I — Era I Bio-Underground (Lagos):** ![Era I Earth Bio-Underground](storyboard/01-earth-bio-turmoil.jpg)  
-   *File:* `neon/storyboard/01-earth-bio-turmoil.jpg` — Heat-adapted genetic seedlings & sequencers glowing inside a night conservatory overlooking AI construction cranes and protesting displaced workers.
-2. **Act II — Snow on Venus (The Shade Unfolds):** ![Snow on Venus](storyboard/07-venus-co2-snow.jpg)  
-   *File:* `neon/storyboard/07-venus-co2-snow.jpg` — Jagged basalt volcanoes on twilight-cooled Venus blanketed in glittering white CO₂ dry-ice snow beneath faint orbital shade mirrors.
-3. **Act II — The Ring Over Olympus Mons:** ![The Ring Over Olympus Mons](storyboard/02-mars-ring-olympus.jpg)  
-   *File:* `neon/storyboard/02-mars-ring-olympus.jpg` — A lone explorer at the cliff rim of Olympus Mons watching `1,500 K` molten-orange orbital radiators and black carbon tethers prepare to bury old Mars `490 km` deep.
-4. **Act II — The Filling (Waterfalls From Space):** ![The Filling of Mars](storyboard/03-mars-filling-waterfalls.jpg)  
-   *File:* `neon/storyboard/03-mars-filling-waterfalls.jpg` — Miles-high silver waterfalls plunging from Mars's orbital Snowbank down through sunlit clouds into newly sculpted canyons and sapphire seas.
-5. **Act II — Mercury's Ice River:** ![Mercury and the Ice River](storyboard/04-mercury-ice-river.jpg)  
-   *File:* `neon/storyboard/04-mercury-ice-river.jpg` — Twilight-ridge electromagnetic railguns on Mercury launching a comet-bright ribbon of shattered Jovian ice straight into the Sun beneath the golden power swarm.
-6. **Act III — The Wedding (Total Solar Eclipse on Black-Sand Venus):** ![Venus Total Eclipse](storyboard/05-venus-mercury-eclipse.jpg)  
-   *File:* `neon/storyboard/05-venus-mercury-eclipse.jpg` — Turquoise ocean waves breaking on gleaming black graphite sand as huge scarred Mercury (`~2×` Moon width) completely eclipses the Sun.
-7. **Act III — The Great Shepherd (Shepherd Tides & Titan-Night Lovers):** ![Titan Shepherd Tides](storyboard/06-titan-shepherd-tides.jpg)  
-   *File:* `neon/storyboard/06-titan-shepherd-tides.jpg` — Orange-hazed Titan looming huge over a storm-swept Venusian seawall as colossal Shepherd Tides surge and two lovers embrace before their next 8-year parting.
-
-*(Three remaining shots—Cold Open Wet Martian Grass, Europa Alien Seafloor, and Bare Jupiter—have standalone Text-to-Video prompts in [veo-production-sheet.md](veo-production-sheet.md) for Google Flow.)*
+1. **Clip 01 (Cold Open & Finale) — Wet Grass on Mars & *The Long Letter*:** ![Wet Grass on Mars](storyboard/01-mars-grass-opening.jpg)  
+   *File:* `neon/storyboard/01-mars-grass-opening.jpg` — Barefoot traveler in windswept linen holding a wax-sealed letter on red Martian bluffs sprouting fresh emerald grass and young pines beneath a broken golden orbital Ring.
+2. **Clip 02a / 02b (Act I) — Underground Maglev Launch Tube (Cutaway & Eruption):**  
+   - ![Tight-Bore Maglev Cutaway](storyboard/02a-earth-maglev-cutaway.jpg) `neon/storyboard/02a-earth-maglev-cutaway.jpg` — Steep tight-bore superconducting maglev launch barrel hugging a sleek flush-finned rocket inside a dark snow-capped mountain.  
+   - ![Cliff-Shaft Rocket Eruption](storyboard/02b-earth-maglev-eruption.jpg) `neon/storyboard/02b-earth-maglev-eruption.jpg` — Skyscraper-sized rocket bursting out of a glowing coastal mountain maglev shaft through plasma lightning in a white Mach shockwave.  
+   *(Alternate Lagos bio-underground still kept at `neon/storyboard/02-earth-bio-turmoil.jpg`.)*
+3. **Clip 03 (Act II) — Snow on Venus (The Shade Unfolds):** ![Snow on Venus](storyboard/03-venus-co2-snow.jpg)  
+   *File:* `neon/storyboard/03-venus-co2-snow.jpg` — Jagged basalt volcanoes on twilight-cooled Venus blanketed in glittering white CO₂ dry-ice snow beneath faint orbital shade mirrors.
+4. **Clip 04 (Act II) — Mercury's Ice River:** ![Mercury and the Ice River](storyboard/04-mercury-ice-river.jpg)  
+   *File:* `neon/storyboard/04-mercury-ice-river.jpg` — Heavy dark-steel Forge railgun anchored on Mercury's cratered limb blasting a continuous glittering river of faceted blue-white icebergs straight into the Sun beneath sleek golden Dyson-swarm rings.
+5. **Clip 05 (Act II) — The Ring (Reverse-Railgun Catcher & Space Elevator):** ![The Ring Catcher and Space Elevator](storyboard/05-mars-ring-catcher.jpg)  
+   *File:* `neon/storyboard/05-mars-ring-catcher.jpg` *(alternate Olympus Mons cliff view: `05b-mars-ring-olympus.jpg`)* — High-orbit reverse-railgun decelerating incoming moon-rock slugs in electric blue plasma rings, flanked by blazing `1,500 K` molten-orange heat radiators, above the giant space elevator lowering amber-lit rock-hauling cars to cratered Mars.
+6. **Clip 06 (Act II) — The Filling (Orbital Ring Pouring Iron-Red Oceans):** ![The Filling of Mars](storyboard/06-mars-filling-waterfalls.jpg)  
+   *File:* `neon/storyboard/06-mars-filling-waterfalls.jpg` — High-orbit view of the amber-glowing Ring and crystalline Snowbank ice vaults blasting silver water-torrents down carbon tethers into cratered rust-red Mars, whipping up a swirling crater vortex and a glossy iron-crimson newborn sea.
+7. **Clip 07 (Act III) — *The Europa Question* (Alien Seafloor):** ![Europa Alien Seafloor](storyboard/07-europa-alien-seafloor.jpg)  
+   *File:* `neon/storyboard/07-europa-alien-seafloor.jpg` — Tiny white research submersible beneath miles-thick fractured blue ice illuminating fragile bioluminescent cyan-gold life rising from a dark abyssal vent.
+8. **Clip 08 (Act III) — *The Bare King* (Moonless Jupiter):** ![Jupiter The Bare King](storyboard/08-jupiter-bare-king.jpg)  
+   *File:* `neon/storyboard/08-jupiter-bare-king.jpg` — Colossal moonless Jupiter hanging alone in pitch-black space, ringed only by a ghostly orbital dust-and-ember stream of its dismantled moons.
+9. **Clip 09 (Act III) — The Wedding (Total Solar Eclipse on Black-Sand Venus):** ![Venus Total Eclipse](storyboard/09-venus-mercury-eclipse.jpg)  
+   *File:* `neon/storyboard/09-venus-mercury-eclipse.jpg` — Turquoise ocean waves breaking on gleaming black graphite sand as huge scarred Mercury (`~2×` Moon width) completely eclipses the Sun.
+10. **Clip 10 (Act III) — The Great Shepherd (Shepherd Tides & Titan-Night Lovers):** ![Titan Shepherd Tides](storyboard/10-titan-shepherd-tides.jpg)  
+   *File:* `neon/storyboard/10-titan-shepherd-tides.jpg` — Orange-hazed Titan looming huge over a storm-swept Venusian seawall as colossal Shepherd Tides surge and two lovers embrace before their next 8-year parting.

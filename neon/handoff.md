@@ -7,17 +7,22 @@
   1. **Era I Earth Turmoil:** Mass AI job loss & anti-AI backlash (explaining why **The Earth Assembly** charters **The Steward** off-world and uses **The Forge Compact** as a social pressure valve), plus **rampant unregulated genetic engineering** in **Africa** (heat/drought bio-clades), **Russia** (cold/radiation/longevity cryo-lineages), and beyond—creating the *"Change the Planets vs. Change Ourselves"* ideological clash and seeding the adapted pioneers/ecosystems of Mars and Venus.
   2. **The Hammer's Gambit (Era IV Climax):** A charismatic **Hammer** leader sabotaging a **Titan** pass / **Shade** sector to threaten **Mercury**'s orbit over Venus while `60×` **Shepherd Tides** slam the coasts—giving Era IV (*The Great Shepherd*) a ticking-clock thriller climax to replace the retired *Anvil*.
   3. **Grief for Erased Worlds & The Martian Schism:** Burying **Olympus Mons** `490 km` deep, Jupiter as *"the bare king,"* sharp human antagonists, and young finished **Mars** (`Year 1,500+`) debating whether to defend Venus or build starships.
+- Created **`neon/era1-earth-turmoil.md`**: Expanded Era I Earth story context (AI job-loss shockwave driving The Steward's off-world charter & The Forge Compact, rampant African/Russian genetic engineering booms, and "Change Ourselves vs. Change the Planets" clash) plus 4 high-sci-fi visual concepts for replacing the overly contemporary `02-earth-bio-turmoil.jpg`.
 - Created **`neon/movie-trailer.md`**, **`neon/veo-production-sheet.md`**, and **`neon/scripts/assemble_trailer.py`**:
   - Full 2:30 theatrical trailer script + copy-paste **Google Flow (Veo 3.1)** Image-to-Video & Text-to-Video prompts (for the owner's Google AI Pro plan) + verified Python/`ffmpeg` trailer assembler (`1080p 24fps`, title cards, smash-cuts, optional `--music` / `--vo` mixing, automatic still fallback).
-  - **7 rendered 16:9 cinematic storyboard keyframes** in `neon/storyboard/`:
-    - `01-earth-bio-turmoil.jpg` (Era I Lagos bio-underground & anti-AI protests)
-    - `02-mars-ring-olympus.jpg` (The Ring glowing 1,500 K orange over Olympus Mons)
-    - `03-mars-filling-waterfalls.jpg` (The Filling — waterfalls plunging from Mars's Snowbank)
-    - `04-mercury-ice-river.jpg` (The Forge & glittering ice river plunging into the Sun)
-    - `05-venus-mercury-eclipse.jpg` (The Wedding — Mercury totally eclipsing the Sun over black-sand Venus)
-    - `06-titan-shepherd-tides.jpg` (The Great Shepherd — Titan looming over Shepherd Tides & Titan-night lovers)
-    - `07-venus-co2-snow.jpg` (Era I Snow on Venus beneath L1 shade mirrors)
-  - *(Note: 3 additional stills—Wet Martian Grass, Europa Alien Seafloor, and Bare Jupiter—hit temporary image-gen quota and have standalone Text-to-Video prompts ready in `neon/veo-production-sheet.md`.)*
+  - **Complete 10/10 16:9 cinematic storyboard deck** (plus alternate Era I & Olympus Mons stills) in `neon/storyboard/` (numbered 1-to-1 with `clip_01`..`clip_10`; newest frames generated locally via Qwen-Image-2.1 Turbo on Strix Halo ROCm):
+    - `01-mars-grass-opening.jpg` (Cold Open & Finale — barefoot traveler holding *The Long Letter* on red Martian bluffs turning green under a broken golden Ring)
+    - `02a-earth-maglev-cutaway.jpg` (Era I tight-bore steep underground superconducting maglev launch barrel hugging a flush-finned rocket — zero flame inside tube)
+    - `02b-earth-maglev-eruption.jpg` (Era I live-action IMAX rocket erupting from glowing coastal mountain maglev shaft through plasma airlock in a Mach shockwave)
+    - `02-earth-bio-turmoil.jpg` (Alternate Era I Lagos bio-underground & anti-AI protests)
+    - `03-venus-co2-snow.jpg` (Era I Snow on Venus beneath L1 shade mirrors)
+    - `04-mercury-ice-river.jpg` (The Forge firing faceted blue-white icebergs into the Sun beneath golden Dyson rings)
+    - `05-mars-ring-catcher.jpg` (The Ring — orbital reverse-railgun catching moon-rock slugs, blazing 1,500 K heat radiators, and descending space-elevator cars over Mars; alternate cliff view kept at `05b-mars-ring-olympus.jpg`)
+    - `06-mars-filling-waterfalls.jpg` (The Filling — orbital Ring pouring silver torrents into iron-crimson newborn Martian seas)
+    - `07-europa-alien-seafloor.jpg` (The Europa Question — submersible floodlights revealing fragile cyan-gold bioluminescent life beneath miles-thick fractured ice)
+    - `08-jupiter-bare-king.jpg` (The Bare King — colossal moonless Jupiter ringed only by the ghostly glowing dust-and-ember ribbon of The Stream)
+    - `09-venus-mercury-eclipse.jpg` (The Wedding — Mercury totally eclipsing the Sun over black-sand Venus)
+    - `10-titan-shepherd-tides.jpg` (The Great Shepherd — Titan looming over Shepherd Tides & Titan-night lovers)
 
 ### Anything affecting Opus
 - All additions in `neon/outline.md` and `neon/movie-trailer.md` stay **100% consistent** with `canon/decisions.md`, `canon/glossary.md`, and Opus's 4-Era `~3,400-year` physics/timeline.

@@ -54,7 +54,7 @@ class Shot:
 
 TIMELINE: list[Shot] = [
     # Cold Open
-    Shot("clip", 6.0, "clip_01.mp4", "00-mars-grass-opening.jpg", fade_in=1.2, label="Cold Open — Wet Grass on Mars"),
+    Shot("clip", 6.0, "clip_01.mp4", "01-mars-grass-opening.jpg", fade_in=1.2, label="Cold Open — Wet Grass on Mars"),
     Shot(
         "card",
         3.2,
@@ -64,7 +64,7 @@ TIMELINE: list[Shot] = [
         label="Title Card 1",
     ),
     # Act I — Earth in Turmoil
-    Shot("clip", 5.5, "clip_02.mp4", "01-earth-bio-turmoil.jpg", fade_in=0.3, label="Act I — Era I Earth Bio-Underground"),
+    Shot("clip", 5.5, "clip_02.mp4", "02-earth-bio-turmoil.jpg", fade_in=0.3, label="Act I — Era I Earth Bio-Underground"),
     Shot(
         "card",
         2.6,
@@ -75,10 +75,10 @@ TIMELINE: list[Shot] = [
         label="Title Card 2",
     ),
     # Act II — The Miracles
-    Shot("clip", 5.0, "clip_03.mp4", "07-venus-co2-snow.jpg", label="Act II — Snow on Venus"),
+    Shot("clip", 5.0, "clip_03.mp4", "03-venus-co2-snow.jpg", label="Act II — Snow on Venus"),
     Shot("clip", 5.0, "clip_04.mp4", "04-mercury-ice-river.jpg", label="Act II — Mercury's Ice River"),
-    Shot("clip", 6.0, "clip_05.mp4", "02-mars-ring-olympus.jpg", label="Act II — The Ring Over Olympus Mons"),
-    Shot("clip", 6.0, "clip_06.mp4", "03-mars-filling-waterfalls.jpg", fade_out=0.3, label="Act II — The Filling"),
+    Shot("clip", 6.0, "clip_05.mp4", "05-mars-ring-catcher.jpg", label="Act II — The Ring Catcher & Space Elevator"),
+    Shot("clip", 6.0, "clip_06.mp4", "06-mars-filling-waterfalls.jpg", fade_out=0.3, label="Act II — The Filling"),
     Shot(
         "card",
         2.8,
@@ -89,17 +89,17 @@ TIMELINE: list[Shot] = [
     ),
     # Smash-cut silence into Act III — The Crack & Climax
     Shot("black", 0.7, label="Silence Beat — Pre-Europa"),
-    Shot("clip", 6.5, "clip_07.mp4", "08-europa-alien-seafloor.jpg", fade_in=0.4, label="Act III — The Europa Question"),
-    Shot("clip", 4.5, "clip_08.mp4", "09-jupiter-bare-king.jpg", label="Act III — The Bare King"),
-    Shot("clip", 6.0, "clip_09.mp4", "05-venus-mercury-eclipse.jpg", label="Act III — Venus Total Eclipse"),
-    Shot("clip", 6.5, "clip_10.mp4", "06-titan-shepherd-tides.jpg", fade_out=0.15, label="Act III — Titan Shepherd Tides"),
+    Shot("clip", 6.5, "clip_07.mp4", "07-europa-alien-seafloor.jpg", fade_in=0.4, label="Act III — The Europa Question"),
+    Shot("clip", 4.5, "clip_08.mp4", "08-jupiter-bare-king.jpg", label="Act III — The Bare King"),
+    Shot("clip", 6.0, "clip_09.mp4", "09-venus-mercury-eclipse.jpg", label="Act III — Venus Total Eclipse"),
+    Shot("clip", 6.5, "clip_10.mp4", "10-titan-shepherd-tides.jpg", fade_out=0.15, label="Act III — Titan Shepherd Tides"),
     # Hard cut to dead silence, then quiet closing reprise & main title
     Shot("black", 1.1, label="Dead Silence Beat"),
     Shot(
         "clip",
         4.5,
         "clip_01.mp4",
-        "00-mars-grass-opening.jpg",
+        "01-mars-grass-opening.jpg",
         trim_start=2.0,
         fade_in=0.6,
         fade_out=0.8,
@@ -138,6 +138,46 @@ def run_ffmpeg(cmd: list[str]) -> None:
     proc = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
     if proc.returncode != 0:
         raise RuntimeError(f"ffmpeg failed:\n{' '.join(cmd)}\n\n{proc.stderr[-1500:]}")
+
+
+def resolve_clip_path(clip_name: str) -> Path | None:
+    """Find exact clip_XX.mp4 or newest matching clip_XX*.mp4 / clip-XX*.mp4 in neon/clips/."""
+    exact = CLIPS_DIR / clip_name
+    if exact.exists():
+        return exact
+    stem = Path(clip_name).stem  # e.g. "clip_04"
+    alt_stem = stem.replace("_", "-")  # e.g. "clip-04"
+    matches: list[Path] = []
+    for prefix in (stem, alt_stem):
+        matches.extend(CLIPS_DIR.glob(f"{prefix}*.mp4"))
+    if not matches:
+        return None
+    matches.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+    return matches[0]
+
+
+def probe_duration(path: Path) -> float | None:
+    proc = subprocess.run(
+        [
+            "ffprobe",
+            "-v",
+            "error",
+            "-show_entries",
+            "format=duration",
+            "-of",
+            "default=noprint_wrappers=1:nokey=1",
+            str(path),
+        ],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+    )
+    if proc.returncode != 0 or not proc.stdout.strip():
+        return None
+    try:
+        return float(proc.stdout.strip())
+    except ValueError:
+        return None
 
 
 def has_audio_stream(path: Path) -> bool:
@@ -252,8 +292,17 @@ def build_card_segment(out_path: Path, shot: Shot, tmp_dir: Path) -> None:
 
 
 def build_clip_segment(out_path: Path, shot: Shot, tmp_dir: Path) -> str:
-    clip_path = CLIPS_DIR / shot.clip_name
+    clip_path = resolve_clip_path(shot.clip_name)
     still_path = STORYBOARD_DIR / shot.still_name
+
+    effective_dur = shot.duration
+    trim_start = shot.trim_start
+    if clip_path is not None:
+        clip_dur = probe_duration(clip_path)
+        if clip_dur is not None:
+            if trim_start >= clip_dur:
+                trim_start = 0.0
+            effective_dur = min(shot.duration, max(0.5, clip_dur - trim_start))
 
     vf_parts = [
         f"scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase",
@@ -262,26 +311,27 @@ def build_clip_segment(out_path: Path, shot: Shot, tmp_dir: Path) -> str:
         "setsar=1",
     ]
     if shot.fade_in > 0:
-        vf_parts.append(f"fade=t=in:st=0:d={shot.fade_in:.3f}")
+        vf_parts.append(f"fade=t=in:st=0:d={min(shot.fade_in, effective_dur / 2):.3f}")
     if shot.fade_out > 0:
-        st = max(0.0, shot.duration - shot.fade_out)
-        vf_parts.append(f"fade=t=out:st={st:.3f}:d={shot.fade_out:.3f}")
+        fade_out = min(shot.fade_out, effective_dur / 2)
+        st = max(0.0, effective_dur - fade_out)
+        vf_parts.append(f"fade=t=out:st={st:.3f}:d={fade_out:.3f}")
 
-    if clip_path.exists():
+    if clip_path is not None:
         af_parts = [
             f"aresample={AUDIO_RATE}",
             "aformat=channel_layouts=stereo",
             "afade=t=in:st=0:d=0.08",
-            f"afade=t=out:st={max(0.0, shot.duration - 0.12):.3f}:d=0.12",
+            f"afade=t=out:st={max(0.0, effective_dur - 0.12):.3f}:d=0.12",
         ]
         if has_audio_stream(clip_path):
             cmd = [
                 "ffmpeg",
                 "-y",
                 "-ss",
-                f"{shot.trim_start:.3f}",
+                f"{trim_start:.3f}",
                 "-t",
-                f"{shot.duration:.3f}",
+                f"{effective_dur:.3f}",
                 "-i",
                 str(clip_path),
                 "-vf",
@@ -305,15 +355,15 @@ def build_clip_segment(out_path: Path, shot: Shot, tmp_dir: Path) -> str:
                 "ffmpeg",
                 "-y",
                 "-ss",
-                f"{shot.trim_start:.3f}",
+                f"{trim_start:.3f}",
                 "-t",
-                f"{shot.duration:.3f}",
+                f"{effective_dur:.3f}",
                 "-i",
                 str(clip_path),
                 "-f",
                 "lavfi",
                 "-i",
-                f"anullsrc=r={AUDIO_RATE}:cl=stereo:d={shot.duration:.3f}",
+                f"anullsrc=r={AUDIO_RATE}:cl=stereo:d={effective_dur:.3f}",
                 "-map",
                 "0:v:0",
                 "-map",
@@ -334,7 +384,7 @@ def build_clip_segment(out_path: Path, shot: Shot, tmp_dir: Path) -> str:
                 str(out_path),
             ]
         run_ffmpeg(cmd)
-        return f"VIDEO ({clip_path.name})"
+        return f"VIDEO {effective_dur:.1f}s ({clip_path.name})"
 
     if still_path.exists():
         cmd = [
@@ -394,15 +444,17 @@ def check_status() -> None:
             continue
         seen.add(shot.clip_name)
         total_unique += 1
-        c = CLIPS_DIR / shot.clip_name
+        c = resolve_clip_path(shot.clip_name)
         s = STORYBOARD_DIR / shot.still_name
-        if c.exists():
+        if c is not None:
             have_video += 1
-            state = "READY (Veo MP4)"
+            dur = probe_duration(c)
+            dur_str = f"{dur:.1f}s" if dur is not None else "?s"
+            state = f"READY ({dur_str} Veo MP4: {c.name})"
         elif s.exists():
-            state = f"STILL ready ({s.name}) -> needs {c.name}"
+            state = f"STILL ready ({s.name}) -> needs {shot.clip_name}"
         else:
-            state = f"MISSING still & video -> render {c.name} via Text-to-Video in Flow"
+            state = f"MISSING still & video -> render {shot.clip_name} via Text-to-Video in Flow"
         print(f"  {shot.clip_name:12s} | {shot.label:38s} | {state}")
     total_dur = sum(s.duration for s in TIMELINE)
     print(f"\n  Veo MP4 clips ready: {have_video}/{total_unique}  |  Target runtime: {total_dur:.1f}s")
