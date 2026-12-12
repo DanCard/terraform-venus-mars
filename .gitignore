@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Video archive directories and MP4 clips/renders
+archive/
+*.mp4

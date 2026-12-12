@@ -8,6 +8,14 @@ Format: `date | decision | why | source`.
 
 ## Current decisions
 
+### 2026-12-12
+- **Watermark opacity is now 20% (80% transparent) everywhere**: clips, text cards and the title card. Supersedes the 25% figure in the entry below. Set once via `WATERMARK_OPACITY` in `neon/scripts/assemble_trailer.py`. *(source: neon session)*
+- **Text-only cards carry exactly ONE copyright notice: a slowly moving "© 2026 Daniel Cardenas · All rights reserved" (20% opaque; was 25%).** The closing card prints its own line and gets no second one. *(source: neon session)*
+- **Story years are counted from 2026 and shown as "YEAR +N"** (e.g. "YEAR +1,550"). The Venus ocean shot adds the math: `2026 + 1,550 = 3,576`. *Why: owner wants viewers to read the labels as years from now.* *(source: neon session)*
+- **Mercury in the Venus ocean shot is labelled "MERCURY", tinted copper (not Moon-grey), and drawn slightly egg-shaped (tidally stretched).** No chunks are carved out of Mercury (the 2026-12-06 "Mercury keeps its whole mass" decision stands). Mars is not shown as a distant dot. *Why: owner wants Mercury to read as its own world, not our Moon.* *(source: neon session)*
+- ~~**Every trailer video clip carries a small, semi-transparent (75% transparent, 25% opaque), very slowly moving "© Daniel Cardenas" watermark.** The title card has a 25%-opaque drifting copyright too, and the closing card reads "© 2026 Daniel Cardenas · All rights reserved". Implemented in `neon/scripts/assemble_trailer.py`. *Why: owner wants attribution on all footage.* *(source: neon session)*~~ *(superseded: opacity now 20%)*
+- **Never delete old clips; move superseded clips to `neon/clips/archive/`.** Same rule as renders: keep earlier versions, just move them out of the active folder. *Why: owner preference.* *(source: neon session)*
+
 ### 2026-12-11
 - **Never overwrite rendered videos; version new renders and archive older ones.** Each new video render gets a new timestamped filename (e.g. `the-long-garden-trailer-YYYYMMDD-HHMMSS.mp4`), and older renders are moved into `out/archive/` (e.g. `neon/out/archive/`). *Why: owner prefers keeping earlier video versions archived instead of overwriting them.* *(source: neon session)*
 - **The Europa Question is removed (no life found on Europa).** The plotline about discovering life beneath Europa's ice and unmaking it anyway is cut, and **the Europan Conservancy** is retired. Jupiter's four Galilean moons are lifeless and remain unmade as planned (`0.415 g`, `3,880 km` Mars). *Why: owner decision to remove the "found life on Jupiter's moon, kill it anyway" storyline.* *(source: neon session)*

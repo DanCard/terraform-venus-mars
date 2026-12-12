@@ -1,5 +1,26 @@
 # Neon handoff notes
 
+## 2026-12-12 (afternoon) — Alien Venus snow clip, YEAR +N labels, 20% watermark rule
+- **Alien Snow on Venus (`clip_03_h3.mp4`):** generated new alien keyframe `storyboard/03b-venus-co2-snow-alien.jpg` (sulfur sky, hexagonal sun-shade lattice, black basalt with glowing lava cracks, pink dry-ice drifts) and rendered an 8.0s MiniMax-H3 clip (`h3-clip03b-venus-snow-alien-896_00001_.mp4`). Archived old Earth-like `clip_03_h3.mp4` to `clips/archive/clip_03_h3_v1_earthlike.mp4` and swapped in the new render.
+- **Timeline labels:** every banner now reads `YEAR +N` (epoch 2026); the Venus ocean shot adds `2026 + 1,550 = 3,576  ·  THE WEDDING OF MERCURY`. Recorded in `canon/decisions.md`.
+- **Watermark rule updated to 20% opacity everywhere** (clips + text-only cards). Text-only cards carry exactly ONE slowly moving `"© 2026 Daniel Cardenas · All rights reserved"` notice at 20% opacity (closing card keeps its own line, no duplicate). Updated `assemble_trailer.py`, `canon/decisions.md`, and `AGENTS.md`.
+- **Current build:** `neon/out/the-long-garden-trailer-20261212-150939.mp4` (95.2s, 15 shots).
+- **In progress:** smaller-rocket Earth launch still saved as `storyboard/02a2-earth-maglev-cutaway-small-rocket.jpg`, local 8s H3 render (`clip02-small-rocket-896`) running now; Venusian remake still for Great Shepherd (`clip_10`) being generated next.
+
+## 2026-12-12 (midday) — Ocean shot: Mercury label/tint/egg; clips 05 & 06 at 8s
+- Venus ocean shot (`clip_09-Waves…9e3b7347.mp4`, resolved via `clip_09.mp4`): `assemble_trailer.py` has new `Shot` fields `callout`, `tint`, `warp` (`build_callout_filters`, `build_tint_filters`, `build_warp_filters`). Mercury gets a centred "MERCURY" label, a copper tint (corona excluded) and a ~16% tilted egg stretch. Positions are fixed fractions because Mercury barely moves in that clip. Slight orange fringe on the corona edge at times; minor.
+- Owner decisions recorded in `canon/decisions.md`: no Mars dot; no chunks carved from Mercury (conflicts with 2026-12-06); egg shape ok.
+- Copied the 8s local renders to `clips/clip_05_h3.mp4` and `clips/clip_06_h3.mp4`; old `clip-05-Spacecraft…` and `clip_06.mp4` moved to `clips/archive/`. Narration (8.7s/9.4s) now needs only ~1.1x slow-down.
+- Build: `neon/out/the-long-garden-trailer-20261212-121138.mp4` (95.2s).
+- Still open: snow clip (03) looks Earth-like, wants a sci-fi re-render; smaller-rocket still for the Year 12 launch.
+
+## 2026-12-12 — Watermark
+- Added a "© Daniel Cardenas" watermark in `assemble_trailer.py` (`build_watermark_filter`, `WATERMARK_PATHS`): 25% opacity, small, drifts very slowly, different position/direction per clip (8 paths cycled). Title card has its own 25% drifting copy; closing card reads "© 2026 Daniel Cardenas · All rights reserved". Burned in at assembly only; never regenerate clips for it (owner: low priority). Rule recorded in `canon/decisions.md` and in `CLAUDE.md`/`AGENTS.md`.
+- `COPYRIGHT.md` still says "Danny"; owner hasn't asked to change it.
+
+## 2026-12-12 (latest) — Backlog items 03 and 10 added
+- Rendered locally and added to the trailer: `clip_03_h3.mp4` (Snow on Venus, weak/static) and `clip_10_h3.mp4` (Great Shepherd, strong). Build: `neon/out/the-long-garden-trailer-20261212-072522.mp4` (90.3s, 15 shots). `clip-backlog.md` refreshed.
+
 ## 2026-12-12 (later) — Continuous local H3 launch shot
 - Rendered `neon/clips/clip_02_continuous_h3.mp4` locally (896x512, 8.0s, 192 frames, ~39 min, i2v from `storyboard/02a-earth-maglev-cutaway.jpg`): cutaway -> exterior breakout -> small tail fins unfold after clearing the peak, no fins in the shaft. It replaces the two Year 12 shots (02a cutaway + 02b Flow eruption) in `assemble_trailer.py`. Build: `neon/out/the-long-garden-trailer-20261212-010354.mp4` (82.3s).
 - Owner says the rocket in `02a-earth-maglev-cutaway.jpg` is too large relative to the mountain. A smaller-rocket still is wanted (cloud image generator was out of quota; try Flow images or local Qwen-Image-2.1 Turbo), then re-render the clip.

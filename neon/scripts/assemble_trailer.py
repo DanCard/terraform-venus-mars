@@ -53,9 +53,19 @@ class Shot:
     lines: tuple[str, ...] = ()
     subtitle: str = ""
     main_title: bool = False
+    copyright: bool = False  # card shows the visible copyright line + drifting watermark
     label: str = ""
     banner_title: str = ""
     banner_sub: str = ""
+    # In-frame callout: (text, anchor_x_frac, anchor_y_frac, dx_px, dy_px, start_s). The text is centred on
+    # (anchor + offset); no leader line.
+    callout: tuple = ()
+    # Disc tint: (cx_frac, cy_frac, radius_frac_of_height, r_gain, g_gain, b_gain). Recolours a
+    # circular region (feathered) so a grey, Moon-like world reads as its own planet.
+    tint: tuple = ()
+    # Egg-shape warp: (cx_frac, cy_frac, radius_frac_of_height, stretch, angle_deg). Stretches the
+    # region (disc + corona) along an axis tilted angle_deg, fading to zero at the radius.
+    warp: tuple = ()
     sfx_gain: float = 0.45
 
 
@@ -70,6 +80,7 @@ TIMELINE: list[Shot] = [
         lines=("CAN WE TERRAFORM MARS AND VENUS", "TO BE LIKE EARTH OVER THOUSANDS OF YEARS?"),
         fade_in=0.7,
         fade_out=0.5,
+        copyright=True,
         label="Intro — The Question",
     ),
     # 2. Labeled Solar System Zoom into Mars
@@ -93,7 +104,7 @@ TIMELINE: list[Shot] = [
         vo_name="vo_02_earth.mp3",
         fade_in=0.3,
         fade_out=0.25,
-        banner_title="EARTH  ·  YEAR 12",
+        banner_title="EARTH  ·  YEAR +12",
         banner_sub="UNDERGROUND MAGLEV LAUNCH",
         label="Year 12 — Maglev cutaway to fins unfold (continuous)",
     ),
@@ -106,7 +117,7 @@ TIMELINE: list[Shot] = [
         vo_name="vo_04_ring.mp3",
         fade_in=0.25,
         fade_out=0.25,
-        banner_title="MARS ORBIT  ·  YEAR 980",
+        banner_title="MARS ORBIT  ·  YEAR +980",
         banner_sub="THE RING  ·  REVERSE-RAILGUN CATCHER & SPACE ELEVATOR",
         label="Year 980 — The Ring Catcher & Space Elevator",
     ),
@@ -119,7 +130,7 @@ TIMELINE: list[Shot] = [
         vo_name="vo_05_jupiter.mp3",
         fade_in=0.3,
         fade_out=0.3,
-        banner_title="JUPITER  ·  YEAR 1,380",
+        banner_title="JUPITER  ·  YEAR +1,380",
         banner_sub="THE BARE KING",
         label="Year 1,380 — Jupiter Stripped of Its Moons",
     ),
@@ -132,7 +143,7 @@ TIMELINE: list[Shot] = [
         vo_name="vo_06_filling.mp3",
         fade_in=0.25,
         fade_out=0.35,
-        banner_title="MARS  ·  YEAR 1,450",
+        banner_title="MARS  ·  YEAR +1,450",
         banner_sub="THE FILLING  ·  NEWBORN IRON-RED SEA",
         label="Year 1,450 — The Filling of Mars",
     ),
@@ -145,7 +156,7 @@ TIMELINE: list[Shot] = [
         vo_name="vo_07_grass.mp3",
         fade_in=0.5,
         fade_out=0.6,
-        banner_title="MARS  ·  YEAR 1,550",
+        banner_title="MARS  ·  YEAR +1,550",
         banner_sub="FIFTEEN CENTURIES INTO TERRAFORMING",
         label="Year 1,550 — First Green Grass on Mars",
     ),
@@ -157,7 +168,21 @@ TIMELINE: list[Shot] = [
         lines=("AND MARS WAS ONLY THE FIRST WORLD.",),
         fade_in=0.45,
         fade_out=0.45,
+        copyright=True,
         label="Pivot Card — Venus & Mercury Tease",
+    ),
+    # 8b. Tease — Snow on Venus (local H3), narrated
+    Shot(
+        "clip",
+        7.8,
+        "clip_03_h3.mp4",
+        "03b-venus-co2-snow-alien.jpg",
+        vo_name="vo_08b_snow.mp3",
+        fade_in=0.25,
+        fade_out=0.25,
+        banner_title="VENUS  ·  THE SHADE",
+        banner_sub="MIRRORS COOL THE PLANET  ·  CO\u2082 FREEZES AND FALLS AS SNOW",
+        label="Tease — Snow on Venus",
     ),
     # 9. Tease Shot 1 — Mercury's Ice River
     Shot(
@@ -181,9 +206,25 @@ TIMELINE: list[Shot] = [
         vo_name="vo_10_venus.mp3",
         fade_in=0.25,
         fade_out=0.7,
-        banner_title="VENUS  ·  YEAR 1,550",
-        banner_sub="THE WEDDING OF MERCURY",
+        banner_title="VENUS  ·  YEAR +1,550",
+        banner_sub="2026 + 1,550 = 3,576  ·  THE WEDDING OF MERCURY",
+        # Mercury sits at ~(0.61w, 0.23h) for the whole ocean clip; write the label centred on the disc.
+        tint=(0.62, 0.23, 0.157, 1.22, 1.0, 0.80),
+        warp=(0.62, 0.23, 0.27, 0.16, -20),
+        callout=("MERCURY", 0.61, 0.23, 0, 0, 0.8),
         label="Tease — Venus Total Eclipse",
+    ),
+    # 10b. Tease — The Great Shepherd (local H3)
+    Shot(
+        "clip",
+        4.5,
+        "clip_10_h3.mp4",
+        "10-titan-shepherd-tides.jpg",
+        fade_in=0.25,
+        fade_out=0.5,
+        banner_title="VENUS  ·  THE GREAT SHEPHERD",
+        banner_sub="TITAN PASSES  ·  THE TIDES RISE",
+        label="Tease — The Great Shepherd",
     ),
     # 11. Silence + Main Title Card
     Shot("black", 0.7, label="Breath Before Title"),
@@ -203,7 +244,7 @@ TIMELINE: list[Shot] = [
         "card",
         4.2,
         lines=("Created with Gemini Neon",),
-        subtitle="Video: Gemini Flow  ·  Local Video: MiniMax-H3",
+        subtitle="Video: Gemini Flow  ·  Local Video: MiniMax-H3\n\u00a9 2026 Daniel Cardenas  ·  All rights reserved",
         fade_in=0.6,
         fade_out=1.1,
         label="Closing Credit Card",
@@ -319,6 +360,59 @@ def build_banner_filters(shot: Shot, dur: float, tmp_dir: Path, tag: str) -> lis
     return parts
 
 
+def build_tint_filters(shot: Shot) -> list[str]:
+    if not shot.tint:
+        return []
+    fx, fy, fr, rg, gg, bg = shot.tint
+    cx, cy, R = fx * WIDTH, fy * HEIGHT, fr * HEIGHT
+    # Feathered circle, faded out on very bright pixels so the corona is never recoloured.
+    w = f"(clip(({R:.1f}-hypot(X-{cx:.1f},Y-{cy:.1f}))/10,0,1)*clip((225-g(X,Y))/40,0,1))"
+    return [
+        "format=gbrp",
+        f"geq=r='clip(r(X,Y)*(1+({rg}-1)*{w}),0,255)':g='clip(g(X,Y)*(1+({gg}-1)*{w}),0,255)':b='clip(b(X,Y)*(1+({bg}-1)*{w}),0,255)'",
+        "format=yuv420p",
+    ]
+
+
+def build_warp_filters(shot: Shot) -> list[str]:
+    if not shot.warp:
+        return []
+    import math
+    fx, fy, fr, k, ang = shot.warp
+    cx, cy, Rw = fx * WIDTH, fy * HEIGHT, fr * HEIGHT
+    c, sn = math.cos(math.radians(ang)), math.sin(math.radians(ang))
+    dx, dy = f"(X-{cx:.1f})", f"(Y-{cy:.1f})"
+    f = f"clip(({Rw:.1f}-hypot({dx},{dy}))/({0.5 * Rw:.1f}),0,1)"
+    u = f"(({dx}*{c:.4f}+{dy}*{sn:.4f})/(1+{k}*{f}))"
+    v = f"(-{dx}*{sn:.4f}+{dy}*{c:.4f})"
+    sx = f"({cx:.1f}+{u}*{c:.4f}-{v}*{sn:.4f})"
+    sy = f"({cy:.1f}+{u}*{sn:.4f}+{v}*{c:.4f})"
+    return [
+        "format=gbrp",
+        f"geq=r='r({sx},{sy})':g='g({sx},{sy})':b='b({sx},{sy})'",
+        "format=yuv420p",
+    ]
+
+
+def build_callout_filters(shot: Shot, dur: float, tmp_dir: Path, tag: str) -> list[str]:
+    if not shot.callout:
+        return []
+    text, fx, fy, dx, dy, t0 = shot.callout
+    ax, ay = int(fx * WIDTH), int(fy * HEIGHT)
+    tx, ty = ax + dx, ay + dy
+    t1 = max(t0 + 1.0, dur - 0.5)
+    alpha = (
+        f"if(lt(t,{t0:.2f}),0,if(lt(t,{t0 + 0.5:.2f}),(t-{t0:.2f})/0.5,"
+        f"if(lt(t,{t1:.2f}),1,if(lt(t,{t1 + 0.4:.2f}),({t1 + 0.4:.2f}-t)/0.4,0))))"
+    )
+    f = tmp_dir / f"{tag}_callout.txt"
+    f.write_text(text, encoding="utf-8")
+    return [
+        f"drawtext=fontfile='{pick_font(bold=True)}':textfile='{f}':fontcolor=white:fontsize=30:"
+        f"shadowcolor=black@0.88:shadowx=2:shadowy=2:x={tx}-text_w/2:y={ty}-text_h/2:alpha='{alpha}'",
+    ]
+
+
 def resolve_vo_path(shot: Shot, use_vo: bool) -> Path | None:
     if not use_vo or not shot.vo_name:
         return None
@@ -379,6 +473,16 @@ def build_card_segment(out_path: Path, shot: Shot, tmp_dir: Path, use_vo: bool) 
             f"drawtext=fontfile='{sub_font}':textfile='{sub_file}':"
             f"fontcolor=0xCCCCCC:fontsize={sub_size}:x=(w-text_w)/2:y={sub_y}-text_h/2"
         )
+    # Every text card carries ONE copyright notice: the slowly moving mark (full text, WATERMARK_OPACITY),
+    # different position/direction per shot. The closing card already prints its own line, so it
+    # gets no second one.
+    if "\u00a9" not in shot.subtitle:
+        filters.append(
+            build_watermark_filter(
+                tmp_dir, out_path.stem, dur,
+                text="\u00a9 2026 Daniel Cardenas  \u00b7  All rights reserved", opacity=WATERMARK_OPACITY,
+            )
+        )
     if shot.fade_in > 0:
         filters.append(f"fade=t=in:st=0:d={shot.fade_in:.3f}")
     if shot.fade_out > 0:
@@ -408,6 +512,45 @@ def build_card_segment(out_path: Path, shot: Shot, tmp_dir: Path, use_vo: bool) 
         ]
     run_ffmpeg(cmd)
     return dur
+
+
+WATERMARK_TEXT = "\u00a9 Daniel Cardenas"
+
+
+# (x0, y0, x1, y1) as fractions of the free area; each shot uses a different path so the mark
+# never sits in the same place or drifts the same way twice in a row. Paths keep clear of the
+# lower-left banner zone.
+WATERMARK_PATHS = [
+    (0.60, 0.95, 0.95, 0.95),  # bottom right, drifting right
+    (0.95, 0.06, 0.55, 0.06),  # top right, drifting left
+    (0.04, 0.06, 0.40, 0.06),  # top left, drifting right
+    (0.96, 0.25, 0.96, 0.75),  # right edge, drifting down
+    (0.03, 0.72, 0.03, 0.22),  # left edge, drifting up
+    (0.92, 0.92, 0.62, 0.80),  # lower right, drifting up-left
+    (0.12, 0.14, 0.34, 0.30),  # upper left, drifting down-right
+    (0.52, 0.05, 0.88, 0.14),  # top middle, drifting right and down
+]
+_watermark_counter = 0
+WATERMARK_OPACITY = 0.20  # owner rule 2026-12-12: 20% opaque everywhere
+WATERMARK_PATH_SECONDS = 24.0  # time the mark would need to cover its whole path (slow)
+
+
+def build_watermark_filter(tmp_dir: Path, tag: str, dur: float, text: str = "", opacity: float = WATERMARK_OPACITY) -> str:
+    """Small, 20%-opacity mark that drifts very slowly; position and direction vary per shot.
+
+    Speed is constant: the full path would take WATERMARK_PATH_SECONDS, so a typical shot covers
+    only a fraction of it."""
+    global _watermark_counter
+    x0, y0, x1, y1 = WATERMARK_PATHS[(_watermark_counter * 3) % len(WATERMARK_PATHS)]
+    _watermark_counter += 1
+    wm_file = tmp_dir / f"{tag}_watermark.txt"
+    wm_file.write_text(text or WATERMARK_TEXT, encoding="utf-8")
+    d = WATERMARK_PATH_SECONDS
+    return (
+        f"drawtext=fontfile='{pick_font(bold=False)}':textfile='{wm_file}':"
+        f"fontcolor=white@{opacity}:fontsize=22:shadowcolor=black@0.60:shadowx=1:shadowy=1:"
+        f"x=(w-tw)*({x0}+({x1}-{x0})*t/{d:.3f}):y=(h-th)*({y0}+({y1}-{y0})*t/{d:.3f})"
+    )
 
 
 def build_clip_segment(out_path: Path, shot: Shot, tmp_dir: Path, banners: bool, use_vo: bool) -> tuple[str, float]:
@@ -442,7 +585,11 @@ def build_clip_segment(out_path: Path, shot: Shot, tmp_dir: Path, banners: bool,
             sfx_speed = ""
 
         if banners:
+            vf_parts.extend(build_tint_filters(shot))
+            vf_parts.extend(build_warp_filters(shot))
             vf_parts.extend(build_banner_filters(shot, dur, tmp_dir, out_path.stem))
+            vf_parts.extend(build_callout_filters(shot, dur, tmp_dir, out_path.stem))
+        vf_parts.append(build_watermark_filter(tmp_dir, out_path.stem, dur))
         if shot.fade_in > 0:
             vf_parts.append(f"fade=t=in:st=0:d={min(shot.fade_in, dur / 2):.3f}")
         if shot.fade_out > 0:

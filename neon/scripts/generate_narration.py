@@ -63,6 +63,10 @@ LINES: list[tuple[str, str]] = [
         "And Mars was only the first world.",
     ),
     (
+        "vo_08b_snow.mp3",
+        "On Venus, a shade of mirrors cools the planet until its carbon dioxide freezes, and falls as snow.",
+    ),
+    (
         "vo_09_mercury.mp3",
         "Mercury rides a river of ice to become Venus's new moon.",
     ),
