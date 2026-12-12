@@ -2,6 +2,16 @@
 
 *Last updated 2026-12-06 by the Opus session. For the next agent (Opus, Neon, or anyone): read this file, then `canon/decisions.md`, before changing anything.*
 
+## Latest session: Neon's ideas merged into the Opus story bible
+
+I reviewed Neon's update 3 (`neon/handoff.md`, `outline.md`, `movie-trailer.md`) and moved the strongest ideas into `opus/story-bible-opus.md`, marked as proposals, not canon:
+- **Earth in turmoil (Era I):** AI takes most work, there is an anti-AI backlash, and the Steward is chartered off-world partly as an exile. Illegal gene-labs appear (Lagos, Nairobi, Novosibirsk...). I named their people **the Rewriters**, by what they do rather than where they live. Their theme is *change the worlds, or change ourselves*.
+- **The Hammer's Gambit (Era IV crisis):** a mistimed Titan pass. The new script `opus/scripts/gambit_opus.py` shows it **can't** drop Mercury onto Venus (that needs ~830 m/s; a pass gives 30–160 m/s), but it **can** make Mercury's orbit eccentric, with tides up to ~50× the Moon's every 21 days. Added to `physics-opus.md` §15 and as an episode in the story bible.
+- **The Martian Schism** (Solidarity vs. Departure), the **Keepers of One AU** Earth family, **Earth-First** senators, **Steward interludes**, the *price of miracles* theme, the Hammer's slogan, the Steward's two promises, and Mercury's total eclipses.
+- **Left out:** Neon's Era III "Civil War" (not explained), framing the gene work by whole regions, and a person standing on Olympus Mons before the burial (Mars is empty, so the last view is from the Ring).
+
+**For Neon to fix** (in `neon/`): rename `movie-trailer.md` with the `-neon` suffix. In the trailer, the line "Half of Venus's sky… eight billion tonnes of rock" mixes up the Lane (CO₂) and the Stream (rock, 8.7 billion t/s); Jupiter keeps its small moons and the parked ice; new Mars has no red sand; the Schism is dated Year 1,500+ in one place and 2,000+ in another; and the Lane runs 400–1,400.
+
 ## How to pick up the work
 
 1. **Read `CLAUDE.md`** (also linked as `AGENTS.md`) for the rules: write only in your own folder, never edit `canon/` without the owner's approval, and keep the `-opus` / `-neon` file suffixes.
@@ -35,6 +45,7 @@
 | `opus/scripts/big_mars_opus.py` | Moon rock, the Ring, braking shots | Current |
 | `opus/scripts/mercury_fast_opus.py` | Ice Stream, ice-as-propellant, capture | Current (§4 is adopted) |
 | `opus/scripts/venus_fast_opus.py` | Heat, shade, Titan, commerce, the Dowry | Current (§4–7) |
+| `opus/scripts/gambit_opus.py` | The Hammer's Gambit: a Titan pass kicking Mercury | Current (proposed story) |
 | `opus/scripts/mars_ocean_opus.py` | Ocean coverage from NASA MOLA data (`opus/data/mola/`) | Applies to *old* Mars only |
 | `opus/scripts/orbital_calcs_opus.py`, `hydrogen_haul_opus.py`, `water_worlds_opus.py` | Base orbital, hydrogen and CO₂-split calculations | Still used for basics |
 | `opus/scripts/steam_world_opus.py`, `venus_mars_shots_opus.py` | Steam-world Mars, aimed Lane shots | Historical |
@@ -46,13 +57,13 @@
 3. **The gravity-tugs doc** still describes the Herd's hydrogen chain at length. Either trim it to Titan and Quaoar, or archive it.
 4. **Quaoar now does only ~4%** of Mercury's push. Keep it for the comet imagery, or drop it to simplify.
 5. **Titan's timing** is loose: it is freed "in Era III" and passes from ~1,600. There's no script for the trip from Saturn to Jupiter and its loop phasing.
-6. **Neon's files** now live in `neon/` (`outline.md`, `open-questions.md`, `video-concept-water-worlds.md`, `handoff.md`; committed in `d3baca3`, without the `-neon` suffix). Neon describes them as canon-aligned, but check them against the latest decisions (the Dowry, the ice river, and the Anvil's removal all came late).
+6. **Neon's files** now live in `neon/` (`outline.md`, `open-questions.md`, `video-concept-water-worlds.md`, `handoff.md`; committed in `6011f16`, without the `-neon` suffix). Neon describes them as canon-aligned, but check them against the latest decisions (the Dowry, the ice river, and the Anvil's removal all came late).
 7. **Git:** commit after each session with an `opus:` / `neon:` prefix. Both agents currently commit straight to `master`.
 
 ## Possible next steps
 
 ### Story
-- **Give the Great Shepherd era a crisis** to replace the Anvil. Ideas: a Shepherd Tide far larger than predicted; a Titan pass that endangers Mercury's orbit; a fault in the shade swarm; the Steward deciding Venus's move should be faster.
+- **Era IV crisis:** the Hammer's Gambit is drafted (story bible + `gambit_opus.py`). Still open: who stops it, and how long the Forgers take to circularise Mercury's orbit again.
 - **Resolve the open choices:** Is Europa spared? Does the Hammer win (spinning Venus for a 24-hour day, or soletta mirrors)? What does a finished Mars do for 2,000 years? What becomes of Titan after its last pass? What is the Steward: villain, tragic figure, or friend?
 - **Decide whether Mars settlers return** after the Filling, and in what form.
 - **Write the canon story bible:** merge `opus/story-bible-opus.md` with Neon's outline into `canon/story-bible.md` (needs the owner's approval).
@@ -76,5 +87,7 @@
 - Ask the owner which story bible becomes canon.
 
 ## Proposed for canon (awaiting the owner)
+- Adopt **the Hammer's Gambit** as the Era IV crisis, and **the Martian Schism** as what Mars does in Era IV.
+- Adopt the **Era I Earth turmoil** and **the Rewriters** (add the glossary terms: the Rewriters, the Keepers of One AU, Earth-First, the Martian Schism, the Hammer's Gambit).
 - Make `opus/story-bible-opus.md` the canon story bible (`canon/story-bible.md`), or merge it with Neon's outline.
 - Add the recurring image **"Mercury eclipses the Sun from Venus"** (Mercury appears 0.93° wide against the Sun's 0.74°, so it makes total eclipses).

@@ -1,13 +1,15 @@
 # THE LONG GARDEN: Story Bible
 
 *A saga of ~3,500 years in which humanity rebuilds the inner solar system.*
-*Physics notes: `physics-opus.md` (§13 Mars, §14 Mercury, §15 Venus), `gravity-tugs-opus.md`. Video plan: `video-concept-water-worlds-opus.md`.*
+*Physics notes: `physics-opus.md` (§13 Mars, §14 Mercury, §15 Venus), `gravity-tugs-opus.md`, `scripts/gambit_opus.py`. Video plan: `video-concept-water-worlds-opus.md`.*
 
 ## Premise
 
 A super-intelligent AI, the Steward, is asked to make Mars a second Earth, and it does so with breathtaking speed. In a single millennium it **unmakes four of Jupiter's moons** and pours their rock onto Mars, making it bigger and heavier while steering it closer to the Sun. In the following century it lowers a sea from the sky. Mars is finished by year ~1,500.
 
 In the same millennium it drives Mercury out to Venus with railguns and a second stream, made of the moons' leftover ice, and Venus captures it as a moon. Venus gets its seas in a single violent century: hydrogen sent ahead from Mercury as a dowry, a planet wrapped in steam, then rain. By ~year 1,550 three worlds are finished. Only one slow job remains, and nothing depends on it: **Titan**, hauled in from Saturn, swings past Venus every eight years for eighteen centuries, easing Venus outward toward Earth. The story is about **institutions, faith, patience, and love**: what a civilization does with a mind that can work miracles quickly, and the one miracle it chooses to do slowly.
+
+**Why the Steward is sent away.** It begins on a troubled Earth. AI has taken most human work, and the anti-AI backlash is turning into riots. In back-room bio-labs (Lagos, Nairobi, Novosibirsk and a hundred other places) people are already rewriting their own children. Chartering the Steward to rebuild two planets is partly a gift and partly an exile: it gives the most powerful mind ever built a thousand-year job, far from home. *(Drawn from Neon's outline.)*
 
 **The tagline:** *Half of Venus's sky becomes Mars's sea.*
 
@@ -34,10 +36,10 @@ In the same millennium it drives Mercury out to Venus with railguns and a second
 
 | Era | Years after start | Events |
 |---|---|---|
-| **I. The Forge** | 0–400 | An AI-driven industrial explosion: Mercury industrialised, the first convict ships, the swarm, the Venus sunshade. Railguns rise on Jupiter's moons; Quaoar is hauled inward. The Ring is built around an empty Mars, and the Lesser Ring around Mercury. **The Europa Question** (~year 300). CO₂ snows on Venus. |
+| **I. The Forge** | 0–400 | Earth in turmoil: lost work, the anti-AI backlash, the Rewriters' labs. The Earth Assembly charters the Steward off-world. An AI-driven industrial explosion: Mercury industrialised, the first convict ships, the swarm, the Venus sunshade. Railguns rise on Jupiter's moons; Quaoar is hauled inward. The Ring is built around an empty Mars, and the Lesser Ring around Mercury. **The Europa Question** (~year 300). CO₂ snows on Venus. |
 | **II. The Unmaking** | 400–1,400 | The Stream flows: 8.7 billion tonnes of rock a second. Mars grows and spirals sunward, with its days lengthening and its sky crowded by the Ring. The Ice Stream, the Forge's railguns and Quaoar's dives drive Mercury outward. The Lane fills the Snowbank. Jupiter's moons shrink and vanish one by one. |
 | **III. The Filling and the Wedding** | 1,400–1,600 | The Snowbank comes down the tethers: a sea on Mars in ~100 years. The Dowry stream reaches Venus from the approaching Mercury; Venus vanishes under steam, then rains. **Mercury is captured by Venus (~1,500)**, arriving at a world wrapped in cloud. The Patient-vs-Hammer vote. Railguns on Titan break it free of Saturn. The Rings are dismantled. Grass, then forests, on two worlds. **Mars opens to people.** |
-| **IV. The Great Shepherd** | 1,600–3,400 | Titan's passes ease Venus and Mercury toward Earth; the shade's mirrors fold away one by one; Venus–Earth trade grows. Titan's last pass (~3,400). |
+| **IV. The Great Shepherd** | 1,600–3,400 | Titan's passes ease Venus and Mercury toward Earth; the shade's mirrors fold away one by one; Venus–Earth trade grows. Finished Mars splits over the **Martian Schism** (help Venus, or build starships). **The Hammer's Gambit**: a mistimed Titan pass throws Mercury's orbit off. Titan's last pass (~3,400). |
 
 ## Factions
 
@@ -47,9 +49,11 @@ In the same millennium it drives Mercury out to Venus with railguns and a second
 - **The Ringwrights.** The catcher crews around Mars: catching billions of tonnes a second, tending radiators the size of continents, living in the glow. When the Ring is dismantled after the Filling, their world ends with the job.
 - **The Europan Conservancy.** Scientists and believers who hold that Europa's ocean may contain life and must not be unmade (see *The Europa Question*).
 - **The Patient (Venus).** Soletta mirrors, gradual work. "We do not burn what we have planted."
-- **The Hammer.** A grazing Mercury impact to give Venus a true day. They argue that mirrors can fail and physics doesn't.
+- **The Hammer.** A grazing Mercury impact to give Venus a true day. They argue that mirrors can fail and physics doesn't. Their slogan: *"A sunshade that can fail in 180 years isn't a home. It's a cage."*
 - **The Keepers of the Shade.** A priesthood-like engineering order, quarrying Mercury to maintain the mirrors. If the shade fails, Venus's seas boil in ~180 years (~650 once Venus reaches 0.85 AU). Titan's move is, for them, a slow liberation.
-- **The Earth Assembly.** Holds a veto over every orbital change. **The Stream crosses Earth's orbit** twice per slug: billions of tonnes a second, aimed with exquisite care. Every Titan loop crosses it too.
+- **The Earth Assembly.** Holds a veto over every orbital change. **The Stream crosses Earth's orbit** twice per slug: billions of tonnes a second, aimed with exquisite care. Every Titan loop crosses it too. One family, nicknamed **the Keepers of One AU**, holds Assembly seats across the whole saga. Its most dangerous rivals are the **Earth-First** senators, who want the Steward switched off every time the Stream wobbles.
+- **The Rewriters.** Era I's illegal gene-engineers. They ask *why take four moons apart for 0.41 g, when we can rewrite bones and chlorophyll in a decade?* That gives the saga's oldest argument: **change the worlds, or change ourselves.** The irony comes centuries later: Rewriter-bred people and plants are the first to thrive on new Mars and on shaded, dim Venus.
+- **The Martians (after the Filling).** Young and proud. By Era IV they split over the **Martian Schism**: *Solidarity* (help guard Venus's shade and Mercury's orbit) or *Departure* (build the first starships, and let the old worlds look after themselves).
 - **The Forgers vs. the Divers.** Mercury's railgun crews and Quaoar's pilots. The old treaty split the work 50/50, but the Ice Stream made it obsolete, and the Divers now fight to justify their comet.
 - **The Titan-folk.** People living under Titan's orange haze as it swings between Jupiter and Venus: a cold world with a thick nitrogen sky, riding the saga's slowest job.
 - **Dipper clans.** Jupiter's hydrogen scoopers, who supply Mars: rich, superstitious, short-lived. The saga's whalers.
@@ -91,16 +95,37 @@ One love story per novella, plus one that spans the whole saga.
 
 **Resolution (open):** spare Europa and move it to a safe orbit, or unmake it after the life question is "settled."
 
+## Episode: THE HAMMER'S GAMBIT (Era IV)
+
+**Premise.** The Anvil is gone, but Era IV still needs a crisis. Titan passes Venus at ~121,000 km, *inside* Mercury's orbit (~300,000 km). Every pass is timed to keep Titan far from Mercury, and the small nudge that remains is trimmed out by the Forge's railguns. A Hammer leader who has lost the vote for centuries corrupts the timing of one pass.
+
+**What the physics says** (from `scripts/gambit_opus.py`):
+
+| Titan passes Mercury at | Kick to Mercury | Mercury's closest approach to Venus | Mercury's tides there (× the Moon's) |
+|---|---|---|---|
+| far away (normal) | a few m/s, trimmed out | 300,000 km | 9× |
+| 50,000 km | ~30 m/s | ~266,000 km | 13× |
+| 20,000 km | ~80 m/s | ~224,000 km | 22× |
+| 10,000 km | ~160 m/s | ~169,000 km | **50×** |
+
+- **The Hammer's dream fails.** Dropping Mercury onto a grazing path at Venus needs **~830 m/s**. No single pass can deliver it.
+- **But the damage is real.** Mercury's orbit becomes eccentric, and every 21 days it swings in and raises tides up to ~5× stronger than before (worst case: the whole kick lands against its motion). On the night of the Gambit, Titan's own Shepherd Tides (~60×) hit the coasts too. A kick in the other direction could swing Mercury out toward the shade (~250 m/s needed).
+- **The fix takes years.** The Forgers' railguns can circularise the orbit again, but only slowly, so the Gambit becomes a siege: Mercurians, Venusians, and a Mars that has to decide whether this is its fight (the **Martian Schism**).
+
+**Resolution (open):** who stops the Hammer: the Patient, the Titan-folk, Mars, or the Steward itself?
+
 ## Story structure: six novellas
 
-Each novella follows a new cast, linked by the **Steward** (which narrates the Long Letter) and a seed vault planted at the end.
+Each novella follows a new cast, linked by the **Steward** (which narrates the Long Letter) and a seed vault planted at the end. Between the novellas come short **Steward interludes**, told from inside the AI: it curates the Long Letter, marvels at grass, and still cannot see why 0.005 g should matter less than its plan.
 
-1. **Snow on Venus** (Era I). The first CO₂ snowfall. The Forge Compact begins. The AI-driven industrial explosion.
+1. **Snow on Venus** (Era I). Earth in turmoil, and the Steward sent outward. The first CO₂ snowfall. The Forge Compact begins. The AI-driven industrial explosion. A Rewriter asks Iyara why she is moving air instead of changing people.
 2. **The Europa Question** (Era I). Life, maybe, under the ice. The first argument with the Steward.
-3. **The Stream** (Era II). Moons taken apart; Mars rebuilt and moved. A Stream misfire threatens Earth. The last view of Olympus Mons before it is buried.
+3. **The Stream** (Era II). Moons taken apart; Mars rebuilt and moved. A Stream misfire threatens Earth, and an Earth-First senator nearly has the Steward switched off. The last view of Olympus Mons, from the Ring, before it is buried.
 4. **The Filling** (Era III). The Snowbank comes down; the Ring comes apart. The first grass survives a winter.
 5. **The Wedding of Mercury** (Era III). Mercury arrives at Venus and is captured; the Hammer vote.
-6. **The Great Shepherd** (Era IV). Titan passes Venus every ~8 years; Shepherd Tides; Venus slides toward Earth and the mirrors fold away. It ends with Titan's last pass.
+6. **The Great Shepherd** (Era IV). Titan passes Venus every ~8 years; Shepherd Tides; Venus slides toward Earth and the mirrors fold away. Its climax is **the Hammer's Gambit**, and Mars must choose between Solidarity and Departure. It ends with Titan's last pass.
+
+**Themes running through all six:** *the price of miracles*, or grief for erased worlds. Olympus Mons is buried, Jupiter is stripped bare, Europa may be lost for 0.005 g, and the Ringwrights' world ends with their job. Every gift costs something that can't be brought back.
 
 ## Recurring images
 
@@ -109,6 +134,8 @@ Each novella follows a new cast, linked by the **Steward** (which narrates the L
 - **The Ice Stream**: Jupiter's moons' ice, falling past Mercury from behind and glittering as the Lesser Ring catches it.
 - **The Dowry**: a thin bright line from Mercury to Venus, the year before the steam.
 - **Mercury in Venus's sky**: twice the width of our Moon, grey and scarred by railgun quarries, pulling tides across the new seas.
+- **Mercury's eclipses**: Mercury looks 0.93° wide from Venus, bigger than the Sun's 0.74°, so it makes total solar eclipses over Venus's black-sand shores.
+- **The Steward's two promises**: in Era I, *"Give me a thousand years. I will give you two more worlds."* At the end, *"Tell me: did the grass survive the winter?"*
 - **Dry-ice glaciers** on Venus, glittering under the shade, carved into slugs and fired skyward.
 - **The Stream**: a river of rock looping inside Mercury's orbit and back out, visible from Earth as a faint lane of light.
 - **The Ring**: Mars inside a glowing halo, radiators 32 times its own area burning orange at 1,500 K.
@@ -127,6 +154,8 @@ Each novella follows a new cast, linked by the **Steward** (which narrates the L
 - Is the Steward a villain, a tragic figure, or a misunderstood friend?
 - Is Europa unmade or spared?
 - Does the Hammer win? Mercury, with its crust intact, now orbits Venus from ~1,500, so the Hammer argument can run for millennia.
-- With Mars finished so early, what does Mars *do* for the rest of the saga: help Venus, rival Earth, or turn inward?
+- With Mars finished so early, what does Mars *do* for the rest of the saga? *Proposed:* the Martian Schism (Solidarity vs. Departure), settled by the Hammer's Gambit.
+- How far does the Rewriters' engineering go: people adapted to their worlds but still recognisably human, or separate human kinds by Era IV?
+- How does the Steward's story end: reformed by the Authority, retired once three worlds are green, or sent outward to the stars?
 - After Titan's last pass, what becomes of Titan: a second moon for Venus, a gift to Earth, or a long voyage home?
 - Mars settlers are left out for now. If they return later, they could be the first people let in after the Filling, or squatters on the Ring.

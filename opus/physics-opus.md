@@ -544,6 +544,7 @@ No safe orbit removes the need for a shade, so the shade is permanent. Shade mas
 | 30 R_V | 8 m/s | 335 | ~2,700 yr | 17× |
 
 - Titan passes inside Mercury's orbit (~300,000 km), timed to avoid Mercury. Each pass nudges Mercury a few m/s, which is trimmed out.
+- **If the timing fails (the Hammer's Gambit, `scripts/gambit_opus.py`):** Titan passing 10,000–50,000 km from Mercury kicks it ~30–160 m/s. That can't drop Mercury onto Venus (a grazing path needs ~830 m/s), but it makes Mercury's orbit eccentric: its closest approach falls to ~170,000–270,000 km, and its tides grow from 9× to as much as ~50× the Moon's. Swinging Mercury out to the shade would need ~250 m/s.
 
 ### The payoff: commerce with Earth
 
