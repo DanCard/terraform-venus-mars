@@ -84,18 +84,18 @@ TIMELINE: list[Shot] = [
         sfx_gain=0.30,
         label="Overview — Labeled Solar System Zoom to Mars",
     ),
-    # 3. Year 12 — Earth Maglev Launch (single-core dart, no side boosters, no wings)
+    # 3. Year 12 — One continuous local H3 shot: maglev cutaway -> exterior breakout -> small fins unfold
     Shot(
         "clip",
-        4.0,
-        "clip_02b_Rocket",
-        "02b-earth-maglev-eruption.jpg",
+        8.0,
+        "clip_02_continuous_h3.mp4",
+        "02a-earth-maglev-cutaway.jpg",
         vo_name="vo_02_earth.mp3",
         fade_in=0.3,
         fade_out=0.25,
         banner_title="EARTH  ·  YEAR 12",
         banner_sub="UNDERGROUND MAGLEV LAUNCH",
-        label="Year 12 — Earth Maglev Launch",
+        label="Year 12 — Maglev cutaway to fins unfold (continuous)",
     ),
     # 4. Year 980 — Mars Orbit (The Ring Catcher & Space Elevator)
     Shot(

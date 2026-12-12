@@ -1,5 +1,23 @@
 # Neon handoff notes
 
+## 2026-12-12 (later) — Continuous local H3 launch shot
+- Rendered `neon/clips/clip_02_continuous_h3.mp4` locally (896x512, 8.0s, 192 frames, ~39 min, i2v from `storyboard/02a-earth-maglev-cutaway.jpg`): cutaway -> exterior breakout -> small tail fins unfold after clearing the peak, no fins in the shaft. It replaces the two Year 12 shots (02a cutaway + 02b Flow eruption) in `assemble_trailer.py`. Build: `neon/out/the-long-garden-trailer-20261212-010354.mp4` (82.3s).
+- Owner says the rocket in `02a-earth-maglev-cutaway.jpg` is too large relative to the mountain. A smaller-rocket still is wanted (cloud image generator was out of quota; try Flow images or local Qwen-Image-2.1 Turbo), then re-render the clip.
+- Flow Extend plan prompts (two-part) are in `veo-production-sheet.md` ("Clip 02-two-part") if wanted.
+- Lesson: ComfyUI jobs can't resume; don't kill the server mid-render.
+
+## 2026-12-12 — Flow 02b with unfolding fins is in the trailer
+- Owner generated a new Flow clip with small stabilizer fins that unfold and liked it. Saved as `neon/clips/clip_02b_fins_flow.mp4` (4s, 720p); the old `clip_02b_Rocket…25ac1966.mp4` is no longer used.
+- `assemble_trailer.py` now uses it for the Year 12 shot. New build: `neon/out/the-long-garden-trailer-20261212-000133.mp4` (79.1s); the previous build was archived.
+- Removed the word "finless" from `veo-production-sheet.md` prompts (it contradicted unfolding fins). The local H3 candidate `clip_02b_h3_fins_candidate.mp4` stays unused.
+- **Later:** added the mountain cutaway (`clip_02a_h3.mp4`, local H3) as shot 3a before the fins eruption (3b); VO moved onto the cutaway. New build `neon/out/the-long-garden-trailer-20261212-000841.mp4` (83.1s, 14 shots). The H3 cutaway rocket is small and its fins aren't visible; a Flow re-render of 02a with the updated prompt could improve it.
+- Credit card still says "Video: Gemini Flow · Local Video: MiniMax-H3"; unchanged.
+
+## 2026-12-11 (night) — Local H3 retry of 02b with fins
+- **The earlier "stuck at 0/4" local render was probably just slow:** 896x512 takes ~12.8 min (192 s/step). It was killed too early. ComfyUI via `orn/start_comfy.sh` works fine.
+- Rendered `neon/clips/clip_02b_h3_fins_candidate.mp4` (896x512, 5.2s, image-to-video from `storyboard/02b-earth-maglev-eruption.jpg`; the prompt asked for small flush fins). It looks good (plasma airlock, smooth dart, Mach ring, smoke), but **the fins do not visibly unfold**: it stays a finless dart. Not added to the trailer; the trailer is unchanged.
+- Next options: reroll with another seed or stronger fin wording, or use as-is if the owner prefers it over the Flow 02b.
+
 ## 2026-12-11 (later) — Earth launch shot reworked; videos now versioned
 
 ### What changed
