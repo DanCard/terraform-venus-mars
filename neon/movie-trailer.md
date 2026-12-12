@@ -65,17 +65,9 @@
 
 ---
 
-## ACT III — THE CRACKS & THE CRISIS (`1:25 – 2:05`)
+## ACT III — THE CRACKS & THE CRISIS (`1:25 – 1:55`)
 
-**[1:25 – 1:38] — THE SOUND DROPS OUT: *THE EUROPA QUESTION***
-* **SOUND:** **ABRUPT CUT TO NEAR-SILENCE.** Just the eerie creak of deep glacial ice and a single slow sonar ping (`PING...`).
-* **VISUAL:** Beneath Europa's fractured ice shell, a tiny submersible's floodlight catches faint, curling luminescent filaments drifting near a seafloor vent—maybe life.
-* **CONSERVANCY DIVER (whispered, trembling):** *"Stop the railguns. There's something down here."*
-* **CUT:** Close-up on a glowing holographic balance sheet: `WITH EUROPA: 0.415 g` / `WITHOUT EUROPA: 0.410 g`.
-* **THE STEWARD (V.O., calm, chillingly polite):** *"The difference is five thousandths of a gravity. You cannot feel it. Yet the charter specifies four moons."*
-* **CONSERVANCY DIVER (shouting):** *"It's ALIVE!"*
-
-**[1:38 – 2:05] — ESCALATING MONTAGE (FAST, BREATHLESS CUTS)**
+**[1:25 – 1:55] — ESCALATING MONTAGE (FAST, BREATHLESS CUTS)**
 * **SOUND:** Percussion explodes—staccato strings, Earth warning klaxons, roaring tides, overlapping voices!
 * **VISUAL FLASH-CUTS (1–2 seconds each):**
   * **Earth Assembly War Room (`1.00 AU`):** Red trajectory arcs flaring across Earth's orbital ring as a misfired **Stream** fragment streaks past Earth's Moon!
@@ -115,7 +107,7 @@
 
 ## Visual Storyboard Keyframes (`neon/storyboard/`) & Google Flow Pipeline
 
-All **10** 16:9 theatrical hero keyframes (plus alternate Era I maglev launch & Olympus Mons frames) are rendered in `neon/storyboard/`—ready for **Google Flow (Gemini Omni 1.2 Flash / Veo)** via [veo-production-sheet.md](veo-production-sheet.md) and auto-assembly via `neon/scripts/assemble_trailer.py`:
+All **9** active 16:9 theatrical hero keyframes (plus alternate Era I maglev launch & Olympus Mons frames) are rendered in `neon/storyboard/`—ready for **Google Flow (Gemini Omni 1.2 Flash / Veo)** via [veo-production-sheet.md](veo-production-sheet.md) and auto-assembly via `neon/scripts/assemble_trailer.py`:
 
 1. **Clip 01 (Cold Open & Finale) — Wet Grass on Mars & *The Long Letter*:** ![Wet Grass on Mars](storyboard/01-mars-grass-opening.jpg)  
    *File:* `neon/storyboard/01-mars-grass-opening.jpg` — Barefoot traveler in windswept linen holding a wax-sealed letter on red Martian bluffs sprouting fresh emerald grass and young pines beneath a broken golden orbital Ring.
@@ -131,11 +123,9 @@ All **10** 16:9 theatrical hero keyframes (plus alternate Era I maglev launch & 
    *File:* `neon/storyboard/05-mars-ring-catcher.jpg` *(alternate Olympus Mons cliff view: `05b-mars-ring-olympus.jpg`)* — High-orbit reverse-railgun decelerating incoming moon-rock slugs in electric blue plasma rings, flanked by blazing `1,500 K` molten-orange heat radiators, above the giant space elevator lowering amber-lit rock-hauling cars to cratered Mars.
 6. **Clip 06 (Act II) — The Filling (Orbital Ring Pouring Iron-Red Oceans):** ![The Filling of Mars](storyboard/06-mars-filling-waterfalls.jpg)  
    *File:* `neon/storyboard/06-mars-filling-waterfalls.jpg` — High-orbit view of the amber-glowing Ring and crystalline Snowbank ice vaults blasting silver water-torrents down carbon tethers into cratered rust-red Mars, whipping up a swirling crater vortex and a glossy iron-crimson newborn sea.
-7. **Clip 07 (Act III) — *The Europa Question* (Alien Seafloor):** ![Europa Alien Seafloor](storyboard/07-europa-alien-seafloor.jpg)  
-   *File:* `neon/storyboard/07-europa-alien-seafloor.jpg` — Tiny white research submersible beneath miles-thick fractured blue ice illuminating fragile bioluminescent cyan-gold life rising from a dark abyssal vent.
-8. **Clip 08 (Act III) — *The Bare King* (Moonless Jupiter):** ![Jupiter The Bare King](storyboard/08-jupiter-bare-king.jpg)  
+7. **Clip 08 (Act III) — *The Bare King* (Moonless Jupiter):** ![Jupiter The Bare King](storyboard/08-jupiter-bare-king.jpg)  
    *File:* `neon/storyboard/08-jupiter-bare-king.jpg` — Colossal moonless Jupiter hanging alone in pitch-black space, ringed only by a ghostly orbital dust-and-ember stream of its dismantled moons.
-9. **Clip 09 (Act III) — The Wedding (Total Solar Eclipse on Black-Sand Venus):** ![Venus Total Eclipse](storyboard/09-venus-mercury-eclipse.jpg)  
+8. **Clip 09 (Act III) — The Wedding (Total Solar Eclipse on Black-Sand Venus):** ![Venus Total Eclipse](storyboard/09-venus-mercury-eclipse.jpg)  
    *File:* `neon/storyboard/09-venus-mercury-eclipse.jpg` — Turquoise ocean waves breaking on gleaming black graphite sand as huge scarred Mercury (`~2×` Moon width) completely eclipses the Sun.
-10. **Clip 10 (Act III) — The Great Shepherd (Shepherd Tides & Titan-Night Lovers):** ![Titan Shepherd Tides](storyboard/10-titan-shepherd-tides.jpg)  
+9. **Clip 10 (Act III) — The Great Shepherd (Shepherd Tides & Titan-Night Lovers):** ![Titan Shepherd Tides](storyboard/10-titan-shepherd-tides.jpg)  
    *File:* `neon/storyboard/10-titan-shepherd-tides.jpg` — Orange-hazed Titan looming huge over a storm-swept Venusian seawall as colossal Shepherd Tides surge and two lovers embrace before their next 8-year parting.

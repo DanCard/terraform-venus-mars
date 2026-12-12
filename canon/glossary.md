@@ -30,7 +30,7 @@ Shared names, so both agents use the same words. Add terms here only when they b
 - **The Terraforming Authority:** the human body that oversees, and audits, the Steward.
 - **The Unmakers:** the crews of the Jovian railguns.
 - **The Ringwrights:** the catcher crews at Mars.
-- **The Europan Conservancy:** the faction that defends possible life in Europa's ocean.
+- ~~**The Europan Conservancy:** the faction that defends possible life in Europa's ocean.~~ *(Removed 2026-12-11.)*
 - **The Patient / the Hammer:** the gradual Venus faction, and the one that wants a grazing Mercury impact.
 - **The Keepers of the Shade:** the order that maintains Venus's sunshade.
 - **The Earth Assembly:** holds a veto over every orbital change.
@@ -40,4 +40,4 @@ Shared names, so both agents use the same words. Add terms here only when they b
 
 ## Story devices
 - **The Long Letter:** a saga-spanning love story told through letters kept in the Steward's archive.
-- **The Europa Question:** whether Europa, which may harbour life, is unmade.
+- ~~**The Europa Question:** whether Europa, which may harbour life, is unmade.~~ *(Removed 2026-12-11.)*

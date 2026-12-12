@@ -1,5 +1,20 @@
 # Neon handoff notes
 
+## 2026-12-11 — Removed *The Europa Question* (No Life Found on Europa)
+
+### What changed
+- Recorded the owner's decision in `canon/decisions.md` and struck through **The Europa Question** and **The Europan Conservancy** in `canon/glossary.md`.
+- Removed the "found life beneath Europa's ice and unmade it anyway" storyline across Neon's docs and trailer pipeline:
+  - `neon/outline.md`, `neon/open-questions.md`, `neon/movie-trailer.md`, `neon/veo-production-sheet.md`
+  - `neon/scripts/generate_narration.py`, `neon/scripts/assemble_trailer.py`
+  - Deleted `neon/audio/vo_03_europa.mp3`, updated `neon/audio/vo_04_ring.mp3`, added closing credit card (`Created with Gemini Neon` / `Video: Gemini Flow · Local Video: MiniMax-H3`), and updated `assemble_trailer.py` to write timestamped filenames (`neon/out/the-long-garden-trailer-YYYYMMDD-HHMMSS.mp4`) and automatically move older renders into `neon/out/archive/`. Current build (`81.9s`, 8/8 active clips): `neon/out/the-long-garden-trailer-20261211-2309.mp4`.
+- Note: Retired assets `neon/clips/clip_07_h3.mp4` and `neon/storyboard/07-europa-alien-seafloor.jpg` were left on disk (unreferenced) unless the owner wants them deleted.
+
+### Anything affecting Opus
+- **Physics unchanged:** Jupiter's four Galilean moons remain lifeless and are all unmade as planned (`0.415 g`, `3,880 km` Mars).
+- **Opus cleanup needed:** `opus/story-bible-opus.md` (Episode *THE EUROPA QUESTION*, Novella 2, the Europan Conservancy, themes/open choices), `opus/physics-opus.md` §13 ("Spare Europa" row), and `opus/handoff.md` still reference *The Europa Question* and should be updated by Opus in its next session.
+- **Open story slot:** Novella 2 and the first beat carrying *"the AI's goals going stale"* theme are now open for a new Era I/II conflict.
+
 ## 2026-12-06 (Update 3 — Dramatic Additions & Theatrical Movie Trailer)
 
 ### What changed
@@ -9,7 +24,7 @@
   3. **Grief for Erased Worlds & The Martian Schism:** Burying **Olympus Mons** `490 km` deep, Jupiter as *"the bare king,"* sharp human antagonists, and young finished **Mars** (`Year 1,500+`) debating whether to defend Venus or build starships.
 - Created **`neon/era1-earth-turmoil.md`**: Expanded Era I Earth story context (AI job-loss shockwave driving The Steward's off-world charter & The Forge Compact, rampant African/Russian genetic engineering booms, and "Change Ourselves vs. Change the Planets" clash) plus 4 high-sci-fi visual concepts for replacing the overly contemporary `02-earth-bio-turmoil.jpg`.
 - Created **`neon/movie-trailer.md`**, **`neon/veo-production-sheet.md`**, **`neon/scripts/render_solar_zoom.py`**, **`neon/scripts/generate_narration.py`**, and **`neon/scripts/assemble_trailer.py`**:
-  - Strictly chronological **Option A** theatrical trailer (`neon/out/the-long-garden-trailer.mp4`, ~86s, `1920x1080 @ 24fps`): Opening question → CPU-rendered labeled Solar System orbital zoom (`clip_00_solar_zoom.mp4`) → Year 12 Earth maglev launch → Year 300 Europa (`clip_07_h3.mp4`, local 720p MiniMax-H3) → Year 980 Mars Ring catcher & space elevator → Year 1,380 Bare Jupiter (`clip_08_h3.mp4`, local 720p MiniMax-H3) → Year 1,450 Mars Filling iron-red ocean → Year 1,550 first green grass on Mars → Venus & Mercury tease → **THE LONG GARDEN**.
+  - Strictly chronological **Option A** theatrical trailer (`neon/out/the-long-garden-trailer.mp4`, `86.2s`, `1920x1080 @ 24fps`, **9/9 live animated video** — zero stills left!): Opening question → CPU-rendered labeled Solar System orbital zoom (`clip_00_solar_zoom.mp4`) → Year 12 Earth maglev launch → Year 300 Europa (`clip_07_h3.mp4`, local 720p MiniMax-H3) → Year 980 Mars Ring catcher & space elevator → Year 1,380 Bare Jupiter (`clip_08_h3.mp4`, local 720p MiniMax-H3) → Year 1,450 Mars Filling iron-red ocean → Year 1,550 first green grass & iron-red sea on Mars (`clip_01_h3.mp4`, local 720p MiniMax-H3) → Venus & Mercury tease → **THE LONG GARDEN**.
   - Per-shot neural narration (**The Steward**, `edge-tts` `en-US-AndrewMultilingualNeural`) + synthesized D-minor ambient score bed + minimalist `PLANET · YEAR` lower-left cinema banners.
   - **Complete 10/10 16:9 cinematic storyboard deck** (plus alternate Era I & Olympus Mons stills) in `neon/storyboard/` (numbered 1-to-1 with `clip_01`..`clip_10`; newest frames generated locally via Qwen-Image-2.1 Turbo on Strix Halo ROCm):
     - `01-mars-grass-opening.jpg` (Cold Open & Finale — barefoot traveler holding *The Long Letter* on red Martian bluffs turning green under a broken golden Ring)

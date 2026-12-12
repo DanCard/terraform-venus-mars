@@ -16,6 +16,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from datetime import datetime
 import shutil
 import subprocess
 import sys
@@ -96,21 +97,7 @@ TIMELINE: list[Shot] = [
         banner_sub="UNDERGROUND MAGLEV LAUNCH",
         label="Year 12 — Earth Maglev Launch",
     ),
-    # 4. Year 300 — Europa (brief hush before the moral hook)
-    Shot("black", 0.5, label="Beat — Pre-Europa"),
-    Shot(
-        "clip",
-        8.6,
-        "clip_07.mp4",
-        "07-europa-alien-seafloor.jpg",
-        vo_name="vo_03_europa.mp3",
-        fade_in=0.4,
-        fade_out=0.3,
-        banner_title="EUROPA  ·  YEAR 300",
-        banner_sub="THE EUROPA QUESTION",
-        label="Year 300 — The Europa Question",
-    ),
-    # 5. Year 980 — Mars Orbit (The Ring Catcher & Space Elevator)
+    # 4. Year 980 — Mars Orbit (The Ring Catcher & Space Elevator)
     Shot(
         "clip",
         7.8,
@@ -123,7 +110,7 @@ TIMELINE: list[Shot] = [
         banner_sub="THE RING  ·  REVERSE-RAILGUN CATCHER & SPACE ELEVATOR",
         label="Year 980 — The Ring Catcher & Space Elevator",
     ),
-    # 6. Year 1,380 — Jupiter (The Bare King)
+    # 5. Year 1,380 — Jupiter (The Bare King)
     Shot(
         "clip",
         5.8,
@@ -136,7 +123,7 @@ TIMELINE: list[Shot] = [
         banner_sub="THE BARE KING",
         label="Year 1,380 — Jupiter Stripped of Its Moons",
     ),
-    # 7. Year 1,450 — Mars (The Filling: Iron-Red Ocean Born)
+    # 6. Year 1,450 — Mars (The Filling: Iron-Red Ocean Born)
     Shot(
         "clip",
         7.2,
@@ -149,7 +136,7 @@ TIMELINE: list[Shot] = [
         banner_sub="THE FILLING  ·  NEWBORN IRON-RED SEA",
         label="Year 1,450 — The Filling of Mars",
     ),
-    # 8. Year 1,550 — Mars (First Green Grass & Half-Dismantled Ring)
+    # 7. Year 1,550 — Mars (First Green Grass & Half-Dismantled Ring)
     Shot(
         "clip",
         8.2,
@@ -162,7 +149,7 @@ TIMELINE: list[Shot] = [
         banner_sub="FIFTEEN CENTURIES INTO TERRAFORMING",
         label="Year 1,550 — First Green Grass on Mars",
     ),
-    # 9. Clean Pivot Card -> Venus & Mercury Tease
+    # 8. Clean Pivot Card -> Venus & Mercury Tease
     Shot(
         "card",
         3.0,
@@ -172,7 +159,7 @@ TIMELINE: list[Shot] = [
         fade_out=0.45,
         label="Pivot Card — Venus & Mercury Tease",
     ),
-    # 10. Tease Shot 1 — Mercury's Ice River
+    # 9. Tease Shot 1 — Mercury's Ice River
     Shot(
         "clip",
         6.0,
@@ -185,7 +172,7 @@ TIMELINE: list[Shot] = [
         banner_sub="THE ICE RIVER  ·  CLIMBING TOWARD VENUS",
         label="Tease — Mercury's Ice River",
     ),
-    # 11. Tease Shot 2 — Venus Total Eclipse (The Wedding of Mercury)
+    # 10. Tease Shot 2 — Venus Total Eclipse (The Wedding of Mercury)
     Shot(
         "clip",
         5.0,
@@ -198,7 +185,7 @@ TIMELINE: list[Shot] = [
         banner_sub="THE WEDDING OF MERCURY",
         label="Tease — Venus Total Eclipse",
     ),
-    # 12. Silence + Main Title Card
+    # 11. Silence + Main Title Card
     Shot("black", 0.7, label="Breath Before Title"),
     Shot(
         "card",
@@ -210,6 +197,16 @@ TIMELINE: list[Shot] = [
         fade_in=0.8,
         fade_out=1.2,
         label="Main Title Card",
+    ),
+    # 12. Closing Credit Card
+    Shot(
+        "card",
+        4.2,
+        lines=("Created with Gemini Neon",),
+        subtitle="Video: Gemini Flow  ·  Local Video: MiniMax-H3",
+        fade_in=0.6,
+        fade_out=1.1,
+        label="Closing Credit Card",
     ),
 ]
 
@@ -610,6 +607,34 @@ def check_status() -> None:
     print(f"\n  Video clips ready: {have_video}/{total_clips}  |  Ambient score: {'READY' if score.exists() else 'not generated'}")
 
 
+ARCHIVE_DIR = OUT_DIR / "archive"
+
+
+def archive_previous_videos(output_path: Path, is_default_out: bool) -> None:
+    """Move older rendered videos into archive/ rather than overwriting them."""
+    archive_dir = output_path.parent / "archive"
+    candidates: list[Path] = []
+    if is_default_out and output_path.parent.exists():
+        candidates = sorted(p for p in output_path.parent.glob("*.mp4") if p.is_file() and p != output_path)
+    elif output_path.exists():
+        candidates = [output_path]
+
+    if not candidates:
+        return
+    archive_dir.mkdir(parents=True, exist_ok=True)
+    for src in candidates:
+        dest = archive_dir / src.name
+        if dest.exists():
+            stamp = datetime.fromtimestamp(src.stat().st_mtime).strftime("%Y%m%d-%H%M%S")
+            dest = archive_dir / f"{src.stem}-{stamp}{src.suffix}"
+            counter = 1
+            while dest.exists():
+                dest = archive_dir / f"{src.stem}-{stamp}-{counter}{src.suffix}"
+                counter += 1
+        shutil.move(str(src), str(dest))
+        print(f"  Archived previous video -> {dest}")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Assemble THE LONG GARDEN chronological trailer with narration.")
     parser.add_argument("--check", action="store_true", help="Report asset status and exit.")
@@ -620,8 +645,8 @@ def main() -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=OUT_DIR / "the-long-garden-trailer.mp4",
-        help="Output MP4 path.",
+        default=None,
+        help="Output MP4 path (defaults to neon/out/the-long-garden-trailer-YYYYMMDD-HHMMSS.mp4; older videos move to archive/).",
     )
     args = parser.parse_args()
 
@@ -634,7 +659,16 @@ def main() -> int:
         check_status()
         return 0
 
-    args.output.parent.mkdir(parents=True, exist_ok=True)
+    is_default_out = args.output is None
+    if is_default_out:
+        stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+        out_path = OUT_DIR / f"the-long-garden-trailer-{stamp}.mp4"
+    else:
+        out_path = args.output
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    archive_previous_videos(out_path, is_default_out=is_default_out)
+    args.output = out_path
     score_path = None if args.no_music else (args.music if args.music else (AUDIO_DIR / "score_bed.wav"))
     if score_path is not None and not score_path.exists():
         score_path = None

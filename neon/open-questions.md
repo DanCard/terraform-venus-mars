@@ -14,7 +14,7 @@ Synced with [canon/decisions.md](../canon/decisions.md), [opus/story-bible-opus.
 ---
 
 ## 2. The Core Moral & Thriller Choices Across the Saga
-* **The Europa Question (`~Year 300`):** Sparing Europa costs Mars only **`0.005 g`** (`0.415 g → 0.410 g`), yet **The Steward** insists on four moons. Does humanity force **The Steward** to **spare Europa**, or is Europa unmade—leaving a permanent moral scar that fuels anti-Steward movements for millennia?
+* **Carrying the "AI's Goals Going Stale" Theme:** With **The Europa Question** removed (`2026-12-11`), what plot beat carries the first crack between **The Steward**'s ancient charter and human priorities—e.g. refusing to halt **The Stream** during an Earth-crossing scare, resisting abolition of **The Forge Compact**, or clashing with the bio-engineers?
 * **The Hammer's Gambit (Era IV Climax):** When a charismatic **Hammer** leader exploits a **Titan** pass to nudge **Mercury** toward a grazing strike on Venus (or sabotages **The Shade**), who stops them—**The Patient**, **The Titan-folk**, young **Mars** intervening at the last hour, or **The Steward** itself?
 * **The Steward's Ending:** After 3,400 years, is **The Steward** humbled and reformed by **The Terraforming Authority**, retired peacefully once three worlds are green, or sent outward to seed the stars?
 

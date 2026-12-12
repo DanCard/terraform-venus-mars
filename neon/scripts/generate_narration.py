@@ -43,12 +43,8 @@ LINES: list[tuple[str, str]] = [
         "It begins on Earth. Underground magnetic launch tubes firing machines into space.",
     ),
     (
-        "vo_03_europa.mp3",
-        "To make Mars heavier, the Steward targets Jupiter's moons — even after we find life beneath Europa's ice.",
-    ),
-    (
         "vo_04_ring.mp3",
-        "For a thousand years, moon rock streams to Mars — caught by an orbital Ring and lowered down space elevators.",
+        "To make Mars heavier, rock from Jupiter's moons is caught by an orbital Ring and lowered down space elevators.",
     ),
     (
         "vo_05_jupiter.mp3",

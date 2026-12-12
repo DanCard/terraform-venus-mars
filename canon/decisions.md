@@ -8,6 +8,10 @@ Format: `date | decision | why | source`.
 
 ## Current decisions
 
+### 2026-12-11
+- **Never overwrite rendered videos; version new renders and archive older ones.** Each new video render gets a new timestamped filename (e.g. `the-long-garden-trailer-YYYYMMDD-HHMMSS.mp4`), and older renders are moved into `out/archive/` (e.g. `neon/out/archive/`). *Why: owner prefers keeping earlier video versions archived instead of overwriting them.* *(source: neon session)*
+- **The Europa Question is removed (no life found on Europa).** The plotline about discovering life beneath Europa's ice and unmaking it anyway is cut, and **the Europan Conservancy** is retired. Jupiter's four Galilean moons are lifeless and remain unmade as planned (`0.415 g`, `3,880 km` Mars). *Why: owner decision to remove the "found life on Jupiter's moon, kill it anyway" storyline.* *(source: neon session)*
+
 ### 2026-12-06
 - **Mercury's dowry replaces the tankers.** Venus's hydrogen comes from Ice Stream water split at Mercury, railgunned to Venus and taken in by skyhooks (~1,400–1,450). No ships. *Why: removes a 250,000-ship fleet; the ice is already arriving.*
 - **The Forge fires caught ice, not Mercury's crust.** Only 7.3×10²² kg of ice is sent (64% of Ganymede's + Callisto's); each tonne pushes twice (caught, then fired). Mercury keeps its whole mass. The "dust river" becomes the **ice river**. The rest of the ice stays parked at Jupiter. Details: `opus/scripts/mercury_fast_opus.py` §4.
@@ -28,13 +32,14 @@ Format: `date | decision | why | source`.
 - **Venus's CO₂ is split 50/50:** half goes to Mars, half stays to make Venus's own seas (409 m global-equivalent) with Jupiter's hydrogen. The core idea is Venus CO₂ + Jupiter H₂ → water (CO₂ + 2H₂ → C + 2H₂O).
 - **Venus is moved by a gravity tug (Titan)**; it is not mined. The move is optional: nothing depends on it.
 - **Mercury becomes Venus's moon** (see Fast Mercury above).
-- **Story elements kept:** love stories (one per novella, plus the Long Letter); prisoners on Mercury (the Forge Compact); the AI's goals going stale as a theme (carried by the Europa Question).
+- **Story elements kept:** love stories (one per novella, plus the Long Letter); prisoners on Mercury (the Forge Compact); the AI's goals going stale as a theme ~~(carried by the Europa Question)~~ *(Europa Question removed 2026-12-11; theme to be carried elsewhere)*.
 - **Realistic physics.** Every big number is backed by a script.
 - **File naming:** this session's files end in `-opus` (with `_opus` for `.py` files). Neon's files end in `-neon`.
 - **A video is planned** about moving Venus's CO₂ to Mars and combining it with Jupiter's hydrogen to make water.
 
 ## Superseded (kept for history)
 
+- ~~The Europa Question and the Europan Conservancy: finding life beneath Europa's ice and unmaking it anyway.~~ Removed, 2026-12-11.
 - ~~~250,000 fusion tankers carry Venus's hydrogen from Jupiter.~~ Replaced by Mercury's dowry.
 - ~~The Forge fires Mercury's crust (~15% of its mass): the dust river.~~ Replaced by firing caught ice: the ice river.
 - ~~The Anvil: the Steward aims Himalia at Mars, and Mars is evacuated (~year 3,000).~~ Removed to simplify.

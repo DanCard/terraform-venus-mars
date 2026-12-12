@@ -19,13 +19,13 @@
 
 ---
 
-## Shot-by-Shot Copy-Paste Prompts (10 Clips)
+## Shot-by-Shot Copy-Paste Prompts (9 Active Clips)
 
 ### Clip 01 — Cold Open & Finale: Wet Grass on Terraformed Mars
 * **Save as:** `neon/clips/clip_01.mp4`
 * **Upload Start Frame:** `neon/storyboard/01-mars-grass-opening.jpg` *(rendered locally via Qwen-Image-2.1 Turbo!)*
 * **Copy-Paste Prompt for Google Flow:**
-  > Slow, tender low-angle camera push-in behind the barefoot person in the windswept linen cloak holding the wax-sealed paper envelope on the red-rock Martian bluff at dawn. Dewy emerald coastal grass and young pine needles ripple gently in a cool morning sea breeze; teal-emerald waves roll steadily onto the red shore below; thin golden dawn clouds drift softly across the colossal half-dismantled broken Ring looming over the horizon. Photorealistic 70mm IMAX cinema. Natural audio only: soft coastal wind whispering through wet grass, gentle distant ocean surf, quiet flutter of cloth and paper, no music.
+  > Slow, tender low-angle camera push-in behind the barefoot person in the windswept linen cloak holding the wax-sealed paper envelope on the red-rock Martian bluff at dawn. Dewy emerald coastal grass and young pine needles ripple gently in a cool morning sea breeze; alien iron-crimson and smoky burnished-copper waves with pale cream surf roll steadily onto the red shore below; thin golden dawn clouds drift softly across the colossal half-dismantled broken Ring looming over the horizon. Photorealistic 70mm IMAX cinema. Natural audio only: soft coastal wind whispering through wet grass, gentle distant ocean surf, quiet flutter of cloth and paper, no music.
 
 ---
 
@@ -82,14 +82,6 @@
 * **Upload Start Frame:** `neon/storyboard/06-mars-filling-waterfalls.jpg`
 * **Copy-Paste Prompt for Google Flow:**
   > Sweeping high-orbit cinema camera gliding smoothly sideways and slightly downward past the colossal metallic orbital Ring megastructure spanning pitch-black starry space above curved, cratered rust-red Mars. The Ring's massive amber-orange thermal radiator panels pulse gently with heat while tiny navigation lights blink along the steel trusses and gleaming crystalline ice vaults. From the fiery drop nozzles and twin black carbon tethers, colossal roaring silver-white torrents of water and ice vapor blast continuously downward through Mars's thin salmon-amber atmosphere—whipping up a violent swirling vortex of rusty foam and silt inside the giant impact crater on the left, while dark glossy iron-crimson and burnished-copper mega-floods surge rapidly outward across the barren red lowlands, visibly expanding Mars's alien newborn red-iron sea with shimmering silver surface reflections. Ultra-crisp 70mm IMAX hard sci-fi VFX cinematography like The Expanse and Interstellar. Audio: deep resonant orbital rumble, colossal muffled planetary roar of space-waterfalls churning rust-choked rapids and crashing into craters, crisp metallic creaks from the Ring, no music.
-
----
-
-### Clip 07 — Act III: The Europa Question (Alien Seafloor)
-* **Save as:** `neon/clips/clip_07.mp4`
-* **Upload Start Frame:** `neon/storyboard/07-europa-alien-seafloor.jpg` *(rendered locally via Qwen-Image-2.1 Turbo!)*
-* **Copy-Paste Prompt for Google Flow:**
-  > Ultra-slow, hushed underwater camera push-in alongside the tiny white deep-sea submersible hovering near the dark volcanic vent chimney beneath Europa's looming fractured blue-white ice keels. Twin warm-white volumetric floodlights illuminate drifting abyssal marine snow as delicate, translucent bioluminescent cyan-and-gold web-like alien organisms pulse and undulate gracefully upward in the warm hydrothermal plume. Photorealistic 70mm IMAX underwater cinema like The Abyss. Natural audio only: eerie deep-ocean stillness, faint distant creak of miles-thick shifting ice, soft bubble rumble, and two slow, haunting submarine sonar pings, no music.
 
 ---
 
