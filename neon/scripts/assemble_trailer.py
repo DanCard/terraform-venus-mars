@@ -84,11 +84,11 @@ TIMELINE: list[Shot] = [
         sfx_gain=0.30,
         label="Overview — Labeled Solar System Zoom to Mars",
     ),
-    # 3. Year 12 — Earth Maglev Launch
+    # 3. Year 12 — Earth Maglev Launch (single-core dart, no side boosters, no wings)
     Shot(
         "clip",
-        5.8,
-        "clip_02b.mp4",
+        4.0,
+        "clip_02b_Rocket",
         "02b-earth-maglev-eruption.jpg",
         vo_name="vo_02_earth.mp3",
         fade_in=0.3,

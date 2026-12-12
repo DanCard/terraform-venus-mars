@@ -40,7 +40,7 @@ LINES: list[tuple[str, str]] = [
     ),
     (
         "vo_02_earth.mp3",
-        "It begins on Earth. Underground magnetic launch tubes firing machines into space.",
+        "It begins on Earth, launching machines into space.",
     ),
     (
         "vo_04_ring.mp3",

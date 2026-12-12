@@ -1,5 +1,21 @@
 # Neon handoff notes
 
+## 2026-12-11 (later) — Earth launch shot reworked; videos now versioned
+
+### What changed
+- **Earth launch (Year 12) is now a single shot** using the new Gemini Flow render `neon/clips/clip_02b_Rocket_launching_from_undergroun…_25ac1966.mp4` (single-core dart, no side boosters, Mach cone). The shot is `4.0s` and plays at normal speed.
+- **Tried and rejected:** a 2-shot launch (mountain cutaway `clip-02a-Rocket…ede84253.mp4` → eruption `02b`). The `02a` rocket deploys large delta wings that look silly, so it is **not used**. Narration is back to one line (`vo_02_earth.mp3`: "It begins on Earth, launching machines into space.").
+- **Fins:** the owner liked the idea of fins unfolding only if they look sensible (small stabilizers, not wings). If the mountain-cutaway shot is wanted again, re-render it in Gemini Flow with the prompt in `neon/veo-production-sheet.md` (Clip 02a) and **change "heavy armored titanium stabilizer fins snap open" to "no wings; the rocket stays a smooth finless dart"** (or very small flush tail fins).
+- **Local render (abandoned):** a MiniMax-H3 test of 02b with unfolding fins (ComfyUI via `/home/dcar/projects/orn/start_comfy.sh`) sat at 0/4 sampling steps for 8+ minutes and was killed. No local 02b clip exists. If retrying, check GPU/VRAM state first (the model loads ~20 GB plus a ~14 GB text encoder).
+- **Current build:** `neon/out/the-long-garden-trailer-20261211-232809.mp4` (`79.1s`, 13 shots). Older renders are in `neon/out/archive/`.
+- **Video versioning (owner preference):** never overwrite renders. `assemble_trailer.py` writes `neon/out/the-long-garden-trailer-YYYYMMDD-HHMMSS.mp4` and moves older `.mp4` renders into `neon/out/archive/`. Recorded in `canon/decisions.md`.
+- **Closing credit card:** "Created with Gemini Neon" / "Video: Gemini Flow · Local Video: MiniMax-H3".
+
+### Ideas not yet done
+- Full list of clips to add or upgrade is in `neon/clip-backlog.md`. Highlights:
+- Add `clip_03` (Snow on Venus) and `clip_10` (Titan Shepherd Tides) to the trailer; storyboards exist, videos do not.
+- `clip_05` (Ring) and `clip_06` (Filling) are `4s` clips stretched under `~8.7s`/`~9.4s` narration; re-render at 8s or shorten the VO.
+
 ## 2026-12-11 — Removed *The Europa Question* (No Life Found on Europa)
 
 ### What changed
