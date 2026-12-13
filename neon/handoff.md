@@ -16,7 +16,8 @@
      - **2026-12-12 Mercury rock-to-Mars switch** (retiring the Ice Stream / ice river).
      - **2026-12-11 removal of *The Europa Question*** and *the Europan Conservancy* (Novella 2 slot now open).
      - **Venus hydrogen delivery choice** (Option A tiny conserved-ice streamlet vs. Option B doubled Jupiter Dippers).
-- **Next up:** Drafting a fun episode / sample story chapter!
+- **Off-topic "What If?" bonus episode + video/narration script written:** [neon/episodes/what-if-hot-mars-neon.md](episodes/what-if-hot-mars-neon.md) (*"Gravity Is Free"*) and full 13-shot (`~92s`) multi-voice video/narration script [neon/episodes/hot-mars-video-script-neon.md](episodes/hot-mars-video-script-neon.md) (`Emma` as Steward, `Andrew` as Senator Vance, `Brian` as `@QuenchKing`, reusing `clip_05_h3.mp4` + 9 new keyframe/clip prompts, HUD data callouts, and compliant 20%/50% watermarks).
+- **Next up:** Canon episode / sample chapter or Opus sync!
 
 ## 2026-12-12 (late afternoon) — Mercury rock-to-Mars canon switch, female VO, copper Venus oceans, basalt-cliff Shepherd, small-rocket launch
 - **New canon decision (`canon/decisions.md` + `canon/glossary.md`, 2026-12-12):** Owner replaced *the ice river* (firing caught Jovian ice into the Sun) with **Mercury mass drivers firing ~13% of Mercury's own rock (`~4.3×10²² kg`) retrograde at ~107→74 km/s (avg ~91 km/s) toward Mars**, pushing Mercury outward to Venus (0.723 AU) while delivering iron-rich mass head-on to Mars (~40–46 km/s) and conserving all Jovian ice for Mars and Venus.
