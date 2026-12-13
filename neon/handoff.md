@@ -16,7 +16,10 @@
      - **2026-12-12 Mercury rock-to-Mars switch** (retiring the Ice Stream / ice river).
      - **2026-12-11 removal of *The Europa Question*** and *the Europan Conservancy* (Novella 2 slot now open).
      - **Venus hydrogen delivery choice** (Option A tiny conserved-ice streamlet vs. Option B doubled Jupiter Dippers).
-- **Off-topic "What If?" bonus episode + video/narration script written:** [neon/episodes/what-if-hot-mars-neon.md](episodes/what-if-hot-mars-neon.md) (*"Gravity Is Free"*) and full 13-shot (`~92s`) multi-voice video/narration script [neon/episodes/hot-mars-video-script-neon.md](episodes/hot-mars-video-script-neon.md) (`Emma` as Steward, `Andrew` as Senator Vance, `Brian` as `@QuenchKing`, reusing `clip_05_h3.mp4` + 9 new keyframe/clip prompts, HUD data callouts, and compliant 20%/50% watermarks).
+- **Off-topic "What If?" bonus episode + animatic video built:**
+  - Story & script: [neon/episodes/what-if-hot-mars-neon.md](episodes/what-if-hot-mars-neon.md) (*"Gravity Is Free"*) & [neon/episodes/hot-mars-video-script-neon.md](episodes/hot-mars-video-script-neon.md).
+  - Pipeline scripts: `neon/scripts/generate_hot_mars_audio_neon.py` (3-voice `edge-tts`: `Emma` Steward, `Andrew` Vance, `Brian` `@QuenchKing` + 130s synth score bed in `neon/audio/hot-mars/`) and `neon/scripts/assemble_hot_mars_neon.py` (13 shots, smooth Ken Burns on stills with auto-upgrade to `neon/clips/hot-mars/hm_*.mp4`, reuses `clip_05_h3.mp4`, animated `5,950 → 1,427,640 YEARS` HUD odometer, canon 20%/50% watermarks, timestamped outputs).
+  - Assets & render: 9 IMAX keyframes in `neon/storyboard/hot-mars/hm_01.jpg..hm_09.jpg` and **`114.3s` `1080p 24fps` animatic preview** rendered at `neon/out/hot-mars-gravity-is-free-20261213-025528.mp4` (visual QA verified; prior render archived in `neon/out/archive/`).
 - **Next up:** Canon episode / sample chapter or Opus sync!
 
 ## 2026-12-12 (late afternoon) — Mercury rock-to-Mars canon switch, female VO, copper Venus oceans, basalt-cliff Shepherd, small-rocket launch

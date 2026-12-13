@@ -43,13 +43,28 @@ Thermal escape of heavy silicate vapor at `4,358 K` is actually modest (`SiO` th
 
 ---
 
-## 3. Post-Bombardment Cool-Down Delay (`~6,000 yr` Dry — or `1.4 Myr` Wet!)
+## 3. Post-Bombardment Cool-Down: Where `T⁴` Helps — and Where It Stops
 
-Even if Mars kept all its mass, crashing the rocks creates a whole-mantle magma ocean (`~1.01 × 10³⁰ J` of stored mantle heat above solid rock):
+Even if Mars kept all its mass, crashing the rocks leaves behind a whole-mantle magma ocean (`~1.01 × 10³⁰ J` of stored mantle heat above solid rock). Stefan–Boltzmann `T⁴` radiation behaves very differently across three regimes:
 
-1. **Initial dry radiative cooling (`~570+ yr` lower bound):** Because bare magma radiates violently (`∝ T⁴`), the molten surface drops quickly from `4,358 K` down toward solidification (`~1,500 K`).
-2. **Conductive crust-lid bottleneck (`~5,950 yr`):** Once a thin solid crust forms over the molten interior, heat can only escape slowly by rock conduction. Growing a **`~780 m` thick solid crust lid** so geothermal heat leakage drops below `5 W/m²` (safe compared to `165 W/m²` of sunlight at `1.20 AU`, so an ocean won't boil from underneath) takes **`~5,950 years`** (Stefan conductive freezing problem; matches [big_mars_opus.py](../opus/scripts/big_mars_opus.py#L168-L173)).
-3. **The Steam Trap (`~1.43 million years`!):** If you try to "quench" a hot Mars early by pouring **The Snowbank** onto molten or thinly crusted rock, the water flashes into a thick steam blanket capped by the Simpson-Nakajima runaway greenhouse radiation ceiling (`~280 W/m²`). Subtracting `165 W/m²` of absorbed sunlight at `1.20 AU` leaves only **`115 W/m²`** of net cooling—trapping the mantle's heat for **`~1.43 million years`** (`~584,000 yr` even under a full-planet sunshade)!
+1. **Phase A — Bare Magma `T⁴` Cooling (`~360 yr`, fast!):**
+   - While liquid lava stays exposed to space (because dense solid basalt crusts initially sink/founder back into the convecting magma), `T⁴` radiation works at full blast!
+   - Cooling the entire molten mantle from `4,358 K` down to `1,500 K` takes only **`~195 yr`**, and radiating its latent heat of freezing at `1,500 K` (`287 kW/m²`) takes **`~163 yr`** — **`~358 years`** total!
+2. **Phase B — Conductive Solid Crust Bottleneck (`~730 → 6,300 yr` dry):**
+   - Once a stable solid rock lid forms, space no longer sees `1,500 K` magma — it sees cool surface rock (`~220–270 K`), and heat can only escape upward by slow **rock conduction** (`q = k·ΔT/d`, `k ≈ 3 W/m·K`).
+   - Because conductive growth time scales as `d² ∝ 1/q²`, the dry waiting time depends on how thin and volcanically active a crust you are willing to pour an ocean onto (at `1.20 AU`, Mars absorbs `165 W/m²` of sunlight, leaving headroom below the `280 W/m²` steam runaway ceiling):
+
+   | Allowed Geothermal Leak (`q`) | Solid Crust Thickness (`d`) | Conductive Lid Time | Total Dry Wait (`A + B`) | Seafloor Stability |
+   | :---: | :---: | :---: | :---: | :--- |
+   | **`5 W/m²`** *(Opus baseline)* | **`780 m`** | `5,950 yr` | **`~6,310 yr`** | Calm, thermally negligible vs. sunlight |
+   | `10 W/m²` | `390 m` | `1,487 yr` | `~1,845 yr` | Warm seafloor; moderate volcanic risk |
+   | `20 W/m²` | `195 m` | `372 yr` | `~730 yr` | Hot, volcanically spicy; cracking risk |
+   | `50 W/m²` | `78 m` | `59 yr` | `~417 yr` | Unsafe — quakes fracture crust into magma |
+
+3. **Phase C — The Steam Trap (`~1.43 million years`!):**
+   - If water is added while magma is still exposed — or if quakes crack a thin `78–195 m` crust open — water flashes into a global opaque steam atmosphere.
+   - **Why `T⁴` gets hijacked:** Water vapor is opaque in the thermal infrared, so space can no longer see the `1,500 K` lava below. It only sees the cold top of the steam cloud deck radiating at **`T_eff = 265 K`** (`σ · 265⁴ = 280 W/m²`, the Simpson–Nakajima runaway greenhouse ceiling) — slashing `T⁴` cooling by **`1,000×`**.
+   - Subtracting `165 W/m²` of absorbed sunlight at `1.20 AU` leaves only **`115 W/m²`** of net cooling — trapping the mantle's heat for **`~1.43 million years`** (`~584,000 yr` even under a full-planet sunshade)!
 
 ---
 

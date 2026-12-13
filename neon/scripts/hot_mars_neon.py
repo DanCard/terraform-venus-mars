@@ -98,25 +98,39 @@ for species, mass_amu in (("SiO rock vapor", 44), ("O2 gas", 32), ("H2O steam", 
 
 hr("3. Post-Bombardment Cool-Down Time (After the Last Slug Hits)")
 mantle_mass = 0.75 * M_MARS_1
-e_magma = mantle_mass * (4e5 + 1000 * 1000)   # freeze + cool ~1,000 K (same formula as Opus)
-t_rad_1500 = e_magma / (SIGMA * 1500 ** 4 * A_NEW) / YEAR
+cp_rock = 1000.0
+latent_rock = 4e5
+e_magma = mantle_mass * (latent_rock + cp_rock * 1000)   # freeze + cool ~1,000 K (same formula as Opus)
 
-# Conductive solid crust lid thickness d so heat leak q <= 5 W/m^2 (Stefan problem, Opus §6)
+# Bare-magma T^4 radiative cooling (while dense solid basalt sinks/founders and exposes hot lava)
+# dT/dt = -A*sigma*T^4 / (M_mantle*cp) => t = (M*cp)/(3*A*sigma) * (1/T2^3 - 1/T1^3)
+t_rad_cool = (mantle_mass * cp_rock) / (3 * A_NEW * SIGMA) * (1 / 1500 ** 3 - 1 / T_1k ** 3) / YEAR
+t_rad_freeze = (mantle_mass * latent_rock) / (A_NEW * SIGMA * 1500 ** 4) / YEAR
+t_bare_total = t_rad_cool + t_rad_freeze
+
+# Conductive solid crust lid once a stable rock shell stops T^4 from seeing the 1,500 K interior:
+# q = k*dT/d, t = (d / (2*lam))^2 / kappa (Stefan problem, Opus §6)
 k_rock, dT, kappa, lam_stefan = 3.0, 1300.0, 1e-6, 0.9
-d_lid = k_rock * dT / 5.0
-t_lid = (d_lid / (2 * lam_stefan)) ** 2 / kappa / YEAR
 
-# If water is added early -> steam atmosphere caps cooling at ~280 W/m^2 (minus absorbed sun at 1.2 AU)
+# If water hits molten rock -> steam cloud top radiates at T_eff = (280/sigma)^0.25 = 265 K, NOT 1,500 K!
+t_eff_steam = (280.0 / SIGMA) ** 0.25
 sun_abs_12 = 1361 / (1.20 ** 2) / 4 * 0.7
 net_steam = 280.0 - sun_abs_12
 t_steam_magma = e_magma / (net_steam * A_NEW) / YEAR
 t_steam_gross = e_magma / (280.0 * A_NEW) / YEAR
 
 print(f"Whole-mantle magma ocean heat (~75% of new Mars): {e_magma:.2e} J")
-print(f"  Dry radiative freeze down to 1,500 K (lower bound): ~{t_rad_1500:,.0f} yr")
-print(f"  Dry solid crust lid ({d_lid:.0f} m thick, <5 W/m^2 leak):  ~{t_lid:,.0f} yr")
-print(f"  Wet steam trap (280 W/m^2 cap, net {net_steam:.0f} W/m^2 at 1.2 AU): "
-      f"~{t_steam_magma:,.0f} yr (gross 280 W/m^2: ~{t_steam_gross:,.0f} yr)")
+print(f"  Phase A — Bare magma T^4 cooling (4,358->1,500 K): ~{t_rad_cool:,.0f} yr + latent freeze ~{t_rad_freeze:,.0f} yr "
+      f"= ~{t_bare_total:,.0f} yr")
+print("  Phase B — Conductive solid crust lid (once T^4 sees cool rock instead of 1,500 K lava):")
+print(f"    {'Allowed leak q':>15} {'Crust thickness d':>19} {'Conductive wait':>17} {'Total dry (A+B)':>17}")
+for q_allow in (5, 10, 20, 50):
+    d_q = k_rock * dT / q_allow
+    t_q = (d_q / (2 * lam_stefan)) ** 2 / kappa / YEAR
+    print(f"    {q_allow:>10d} W/m2 {d_q:>16,.0f} m {t_q:>14,.0f} yr {t_bare_total + t_q:>14,.0f} yr")
+print(f"  Phase C — Wet steam trap (clouds radiate at T_eff = {t_eff_steam:.1f} K => 280 W/m^2 cap, "
+      f"net {net_steam:.0f} W/m^2 at 1.2 AU):")
+print(f"    ~{t_steam_magma:,.0f} yr (or ~{t_steam_gross:,.0f} yr even under a full-planet sunshade)")
 
 hr("4. Bonus Opportunity Cost: Lost Energy & Unsculpted Terrain")
 print(f"Ring electromagnetic recovery available over 1,000 yr: {E_TOTAL/(1000*YEAR):.2e} W")
