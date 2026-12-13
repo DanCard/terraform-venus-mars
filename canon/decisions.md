@@ -9,10 +9,11 @@ Format: `date | decision | why | source`.
 ## Current decisions
 
 ### 2026-12-12
+- **Mercury moves outward by firing pieces of its own rock retrograde toward Mars via mass drivers** (superseding the 2026-12-06 *ice river* / caught-ice propellant decision). No Jovian ice is wasted into the Sun; all ice stays available for Mars's oceans, Venus's hydrogen, and habitats. Firing ~13% of Mercury's mass (~4.3×10²² kg) backward at ~107→74 km/s (avg ~91 km/s) pushes Mercury outward to Venus (0.723 AU) while sending iron-rich rock onto a retrograde transfer arriving head-on at Mars (~40–46 km/s), adding mass and helping brake Mars toward 1.2 AU. Needs ~1.8×10³² J (~5.7×10²¹ W over 1,000 yr from Mercury's solar power swarm). *Why: owner wants valuable ice saved for Mars rather than vaporized into the Sun, and prefers mass drivers firing Mercury's rock toward Mars. Opus to back full integrated numbers with a script next session.* *(source: neon session)*
 - **Watermark opacity is now 20% (80% transparent) everywhere**: clips, text cards and the title card. Supersedes the 25% figure in the entry below. Set once via `WATERMARK_OPACITY` in `neon/scripts/assemble_trailer.py`. *(source: neon session)*
-- **Text-only cards carry exactly ONE copyright notice: a slowly moving "© 2026 Daniel Cardenas · All rights reserved" (20% opaque; was 25%).** The closing card prints its own line and gets no second one. *(source: neon session)*
+- **Text-only cards carry exactly ONE copyright notice: a slowly moving "© 2026 Daniel Cardenas · All rights reserved" (20% opaque; was 25%).** The closing card prints its own static copyright line at **50% opacity** and gets no second one. *(source: neon session)*
 - **Story years are counted from 2026 and shown as "YEAR +N"** (e.g. "YEAR +1,550"). The Venus ocean shot adds the math: `2026 + 1,550 = 3,576`. *Why: owner wants viewers to read the labels as years from now.* *(source: neon session)*
-- **Mercury in the Venus ocean shot is labelled "MERCURY", tinted copper (not Moon-grey), and drawn slightly egg-shaped (tidally stretched).** No chunks are carved out of Mercury (the 2026-12-06 "Mercury keeps its whole mass" decision stands). Mars is not shown as a distant dot. *Why: owner wants Mercury to read as its own world, not our Moon.* *(source: neon session)*
+- **Mercury in the Venus ocean shot is labelled "MERCURY", tinted copper (not Moon-grey), and drawn slightly egg-shaped (tidally stretched).** Mars is not shown as a distant dot. *(Note: later on 2026-12-12 the owner overturned "no crust mining" in favor of firing ~13% of Mercury's rock toward Mars; gravity still keeps Mercury spherical/slightly tidally prolate, with strip-mine canyons on its surface.)* *Why: owner wants Mercury to read as its own world, not our Moon.* *(source: neon session)*
 - ~~**Every trailer video clip carries a small, semi-transparent (75% transparent, 25% opaque), very slowly moving "© Daniel Cardenas" watermark.** The title card has a 25%-opaque drifting copyright too, and the closing card reads "© 2026 Daniel Cardenas · All rights reserved". Implemented in `neon/scripts/assemble_trailer.py`. *Why: owner wants attribution on all footage.* *(source: neon session)*~~ *(superseded: opacity now 20%)*
 - **Never delete old clips; move superseded clips to `neon/clips/archive/`.** Same rule as renders: keep earlier versions, just move them out of the active folder. *Why: owner preference.* *(source: neon session)*
 
@@ -22,7 +23,7 @@ Format: `date | decision | why | source`.
 
 ### 2026-12-06
 - **Mercury's dowry replaces the tankers.** Venus's hydrogen comes from Ice Stream water split at Mercury, railgunned to Venus and taken in by skyhooks (~1,400–1,450). No ships. *Why: removes a 250,000-ship fleet; the ice is already arriving.*
-- **The Forge fires caught ice, not Mercury's crust.** Only 7.3×10²² kg of ice is sent (64% of Ganymede's + Callisto's); each tonne pushes twice (caught, then fired). Mercury keeps its whole mass. The "dust river" becomes the **ice river**. The rest of the ice stays parked at Jupiter. Details: `opus/scripts/mercury_fast_opus.py` §4.
+- ~~**The Forge fires caught ice, not Mercury's crust.** Only 7.3×10²² kg of ice is sent (64% of Ganymede's + Callisto's); each tonne pushes twice (caught, then fired). Mercury keeps its whole mass. The "dust river" becomes the **ice river**. The rest of the ice stays parked at Jupiter. Details: `opus/scripts/mercury_fast_opus.py` §4.~~ *(superseded 2026-12-12: Forge mass drivers fire ~13% of Mercury's own rock retrograde toward Mars so no ice is wasted into the Sun)*
 - **The Anvil is removed** (the Steward dropping Himalia on a living Mars, and the evacuation). *Why: to simplify the story.*
 - **Fast Venus (adopted). Nothing depends on Venus's move.**
   - **Seas first, heat ignored:** hydrogen arrives ~1,400–1,450 (originally by tanker, now by Mercury's dowry; see above). Venus goes through a ~century of steam and has seas by ~1,550.
@@ -46,6 +47,8 @@ Format: `date | decision | why | source`.
 - **A video is planned** about moving Venus's CO₂ to Mars and combining it with Jupiter's hydrogen to make water.
 
 ## Superseded (kept for history)
+
+- ~~The Forge fires caught Jovian ice into the Sun (the ice river) to push Mercury.~~ Replaced 2026-12-12: Forge mass drivers fire ~13% of Mercury's own rock retrograde toward Mars, saving Jovian ice for Mars and Venus.
 
 - ~~The Europa Question and the Europan Conservancy: finding life beneath Europa's ice and unmaking it anyway.~~ Removed, 2026-12-11.
 - ~~~250,000 fusion tankers carry Venus's hydrogen from Jupiter.~~ Replaced by Mercury's dowry.

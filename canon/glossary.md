@@ -3,8 +3,8 @@
 Shared names, so both agents use the same words. Add terms here only when they become canon (see `decisions.md`).
 
 ## Places and machines
-- **The Forge:** Mercury, industrialised. Its railguns push it outward by firing caught ice, and its power swarm beams energy across the system.
-- **The ice river:** caught Jovian ice, fired backward by the Forge, falling into the Sun as a glittering band. (Formerly the "dust river".)
+- **The Forge:** Mercury, industrialised. Its mass drivers push Mercury outward toward Venus by firing pieces of Mercury's own iron-rich rock retrograde toward Mars, and its power swarm beams energy across the system.
+- ~~**The ice river:** caught Jovian ice, fired backward by the Forge, falling into the Sun as a glittering band.~~ *(Retired 2026-12-12; replaced by Mercury firing rock retrograde toward Mars.)*
 - **The Lane:** the stream of dry-ice (CO₂) and nitrogen slugs from Venus to Mars.
 - **The Unmaking:** the dismantling of Io, Europa, Ganymede and Callisto by railguns (years 400–1,400).
 - **The Stream:** the moon rock in flight. It dives to 0.25 AU and meets Mars head-on.
@@ -12,7 +12,7 @@ Shared names, so both agents use the same words. Add terms here only when they b
 - **The tethers:** carbon cables that lower the caught rock and water to Mars.
 - **The Snowbank:** water made in orbit from Venus's CO₂ and Jupiter's hydrogen, stored as ice.
 - **The Filling:** the century (~1,400–1,500) when the Snowbank comes down and Mars gets its sea.
-- **The Ice Stream:** Ganymede's and Callisto's ice, overtaking Mercury from behind. It is caught, then fired back as railgun propellant: each tonne pushes twice.
+- ~~**The Ice Stream:** Ganymede's and Callisto's ice, overtaking Mercury from behind to push it.~~ *(Retired as Mercury propellant 2026-12-12; Jovian ice is conserved for Mars and Venus.)*
 - **The Lesser Ring:** the catcher ring at Mercury that takes the Ice Stream.
 - **The Wedding:** Venus captures Mercury as its moon (~year 1,500).
 - **The shade:** the sunshade at Venus's L1 point, a swarm of millions of mirrors. It freezes Venus's air into dry-ice glaciers and stays forever, maintained with Mercury's metal.

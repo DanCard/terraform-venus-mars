@@ -54,6 +54,7 @@ class Shot:
     subtitle: str = ""
     main_title: bool = False
     copyright: bool = False  # card shows the visible copyright line + drifting watermark
+    watermark_path: tuple = ()  # optional (x0, y0, x1, y1) override for build_watermark_filter
     label: str = ""
     banner_title: str = ""
     banner_sub: str = ""
@@ -66,6 +67,8 @@ class Shot:
     # Egg-shape warp: (cx_frac, cy_frac, radius_frac_of_height, stretch, angle_deg). Stretches the
     # region (disc + corona) along an axis tilted angle_deg, fading to zero at the radius.
     warp: tuple = ()
+    # Venus mineral ocean recolour: shifts cyan/teal water below horizon to warm copper/amber-gold.
+    ocean_tint: bool = False
     sfx_gain: float = 0.45
 
 
@@ -81,6 +84,7 @@ TIMELINE: list[Shot] = [
         fade_in=0.7,
         fade_out=0.5,
         copyright=True,
+        watermark_path=(0.46, 0.65, 0.66, 0.65),
         label="Intro — The Question",
     ),
     # 2. Labeled Solar System Zoom into Mars
@@ -95,18 +99,30 @@ TIMELINE: list[Shot] = [
         sfx_gain=0.30,
         label="Overview — Labeled Solar System Zoom to Mars",
     ),
-    # 3. Year 12 — One continuous local H3 shot: maglev cutaway -> exterior breakout -> small fins unfold
+    # 3a. Year +12 — Earth (Underground Maglev Tube Cutaway — strictly finless inside tube, narrated)
     Shot(
         "clip",
-        8.0,
-        "clip_02_continuous_h3.mp4",
-        "02a-earth-maglev-cutaway.jpg",
+        4.6,
+        "clip_02a_finless_h3.mp4",
+        "02a2-earth-maglev-cutaway-small-rocket.jpg",
         vo_name="vo_02_earth.mp3",
         fade_in=0.3,
+        fade_out=0.0,
+        banner_title="EARTH  ·  YEAR +12",
+        banner_sub="UNDERGROUND MAGLEV LAUNCH",
+        label="Year 12 — Maglev Tube Ascent (finless)",
+    ),
+    # 3b. Year +12 — Earth (Exterior Summit Breakout — finless leaving shaft, small fins unfold only in open air)
+    Shot(
+        "clip",
+        4.0,
+        "clip_02b_fins_flow.mp4",
+        "02b-earth-maglev-eruption.jpg",
+        fade_in=0.0,
         fade_out=0.25,
         banner_title="EARTH  ·  YEAR +12",
         banner_sub="UNDERGROUND MAGLEV LAUNCH",
-        label="Year 12 — Maglev cutaway to fins unfold (continuous)",
+        label="Year 12 — Summit Breakout & Fins Unfold",
     ),
     # 4. Year 980 — Mars Orbit (The Ring Catcher & Space Elevator)
     Shot(
@@ -184,18 +200,18 @@ TIMELINE: list[Shot] = [
         banner_sub="MIRRORS COOL THE PLANET  ·  CO\u2082 FREEZES AND FALLS AS SNOW",
         label="Tease — Snow on Venus",
     ),
-    # 9. Tease Shot 1 — Mercury's Ice River
+    # 9. Tease Shot 1 — Mercury's Mass Drivers (Rock to Mars)
     Shot(
         "clip",
         6.0,
-        "clip_04.mp4",
-        "04-mercury-ice-river.jpg",
+        "clip_04_rock_h3.mp4",
+        "04b-mercury-mass-driver-rock-mars.jpg",
         vo_name="vo_09_mercury.mp3",
         fade_in=0.25,
         fade_out=0.25,
         banner_title="MERCURY  ·  THE FORGE",
-        banner_sub="THE ICE RIVER  ·  CLIMBING TOWARD VENUS",
-        label="Tease — Mercury's Ice River",
+        banner_sub="MASS DRIVERS FIRE ROCK TO MARS  ·  PUSHING MERCURY TO VENUS",
+        label="Tease — Mercury Mass Drivers (Rock to Mars)",
     ),
     # 10. Tease Shot 2 — Venus Total Eclipse (The Wedding of Mercury)
     Shot(
@@ -211,6 +227,7 @@ TIMELINE: list[Shot] = [
         # Mercury sits at ~(0.61w, 0.23h) for the whole ocean clip; write the label centred on the disc.
         tint=(0.62, 0.23, 0.157, 1.22, 1.0, 0.80),
         warp=(0.62, 0.23, 0.27, 0.16, -20),
+        ocean_tint=True,
         callout=("MERCURY", 0.61, 0.23, 0, 0, 0.8),
         label="Tease — Venus Total Eclipse",
     ),
@@ -219,11 +236,16 @@ TIMELINE: list[Shot] = [
         "clip",
         4.5,
         "clip_10_h3.mp4",
-        "10-titan-shepherd-tides.jpg",
+        "10c-titan-shepherd-tides-venus-cliffs.jpg",
+        vo_name="vo_10b_shepherd.mp3",
         fade_in=0.25,
         fade_out=0.5,
         banner_title="VENUS  ·  THE GREAT SHEPHERD",
         banner_sub="TITAN PASSES  ·  THE TIDES RISE",
+        callout=(
+            ("MERCURY", 0.162, 0.152, 0, 0, 0.4),
+            ("TITAN", 0.345, 0.285, 0, 0, 0.4),
+        ),
         label="Tease — The Great Shepherd",
     ),
     # 11. Silence + Main Title Card
@@ -394,23 +416,46 @@ def build_warp_filters(shot: Shot) -> list[str]:
     ]
 
 
+def build_ocean_tint_filters(shot: Shot) -> list[str]:
+    if not shot.ocean_tint:
+        return []
+    # Seamless copper/amber-gold mineral Venusian sea below horizon (y > 0.461*H), feathered diagonally
+    # along the dark volcanic shoreline and colour-gated on water/foam pixels so black sand stays neutral.
+    hy = int(0.461 * HEIGHT)
+    x0 = int(0.195 * WIDTH)
+    fy = max(12, int(0.022 * HEIGHT))
+    fx = max(80, int(0.102 * WIDTH))
+    m = f"(clip((Y-{hy})/{fy},0,1)*clip((X-({x0}+(Y-{hy})*0.45))/{fx},0,1)*clip((b(X,Y)-45)/80,0,1))"
+    return [
+        "format=gbrp",
+        f"geq=r='clip(r(X,Y)+{m}*64,0,255)':g='clip(g(X,Y)*(1-0.16*{m}),0,255)':b='clip(b(X,Y)*(1-0.56*{m}),0,255)'",
+        "format=yuv420p",
+    ]
+
+
 def build_callout_filters(shot: Shot, dur: float, tmp_dir: Path, tag: str) -> list[str]:
     if not shot.callout:
         return []
-    text, fx, fy, dx, dy, t0 = shot.callout
-    ax, ay = int(fx * WIDTH), int(fy * HEIGHT)
-    tx, ty = ax + dx, ay + dy
-    t1 = max(t0 + 1.0, dur - 0.5)
-    alpha = (
-        f"if(lt(t,{t0:.2f}),0,if(lt(t,{t0 + 0.5:.2f}),(t-{t0:.2f})/0.5,"
-        f"if(lt(t,{t1:.2f}),1,if(lt(t,{t1 + 0.4:.2f}),({t1 + 0.4:.2f}-t)/0.4,0))))"
-    )
-    f = tmp_dir / f"{tag}_callout.txt"
-    f.write_text(text, encoding="utf-8")
-    return [
-        f"drawtext=fontfile='{pick_font(bold=True)}':textfile='{f}':fontcolor=white:fontsize=30:"
-        f"shadowcolor=black@0.88:shadowx=2:shadowy=2:x={tx}-text_w/2:y={ty}-text_h/2:alpha='{alpha}'",
-    ]
+    # Accept either a single (text, fx, fy, dx, dy, t0) tuple or a tuple of such tuples.
+    items = shot.callout if isinstance(shot.callout[0], (tuple, list)) else (shot.callout,)
+    parts: list[str] = []
+    font = pick_font(bold=True)
+    for idx, item in enumerate(items):
+        text, fx, fy, dx, dy, t0 = item
+        ax, ay = int(fx * WIDTH), int(fy * HEIGHT)
+        tx, ty = ax + dx, ay + dy
+        t1 = max(t0 + 1.0, dur - 0.5)
+        alpha = (
+            f"if(lt(t,{t0:.2f}),0,if(lt(t,{t0 + 0.5:.2f}),(t-{t0:.2f})/0.5,"
+            f"if(lt(t,{t1:.2f}),1,if(lt(t,{t1 + 0.4:.2f}),({t1 + 0.4:.2f}-t)/0.4,0))))"
+        )
+        f = tmp_dir / f"{tag}_callout_{idx}.txt"
+        f.write_text(text, encoding="utf-8")
+        parts.append(
+            f"drawtext=fontfile='{font}':textfile='{f}':fontcolor=white:fontsize=30:"
+            f"shadowcolor=black@0.88:shadowx=2:shadowy=2:x={tx}-text_w/2:y={ty}-text_h/2:alpha='{alpha}'"
+        )
+    return parts
 
 
 def resolve_vo_path(shot: Shot, use_vo: bool) -> Path | None:
@@ -467,12 +512,16 @@ def build_card_segment(out_path: Path, shot: Shot, tmp_dir: Path, use_vo: bool) 
     if shot.subtitle:
         sub_y = base_y + n * line_spacing + 14
         sub_size = 26 if shot.main_title else 28
-        sub_file = tmp_dir / f"{out_path.stem}_sub.txt"
-        sub_file.write_text(shot.subtitle, encoding="utf-8")
-        filters.append(
-            f"drawtext=fontfile='{sub_font}':textfile='{sub_file}':"
-            f"fontcolor=0xCCCCCC:fontsize={sub_size}:x=(w-text_w)/2:y={sub_y}-text_h/2"
-        )
+        sub_lines = shot.subtitle.split("\n")
+        for sidx, sline in enumerate(sub_lines):
+            sub_file = tmp_dir / f"{out_path.stem}_sub_{sidx}.txt"
+            sub_file.write_text(sline, encoding="utf-8")
+            color = "white@0.50" if "\u00a9" in sline else "0xCCCCCC"
+            sy = sub_y + sidx * 42
+            filters.append(
+                f"drawtext=fontfile='{sub_font}':textfile='{sub_file}':"
+                f"fontcolor={color}:fontsize={sub_size}:x=(w-text_w)/2:y={sy}-text_h/2"
+            )
     # Every text card carries ONE copyright notice: the slowly moving mark (full text, WATERMARK_OPACITY),
     # different position/direction per shot. The closing card already prints its own line, so it
     # gets no second one.
@@ -480,7 +529,9 @@ def build_card_segment(out_path: Path, shot: Shot, tmp_dir: Path, use_vo: bool) 
         filters.append(
             build_watermark_filter(
                 tmp_dir, out_path.stem, dur,
-                text="\u00a9 2026 Daniel Cardenas  \u00b7  All rights reserved", opacity=WATERMARK_OPACITY,
+                text="\u00a9 2026 Daniel Cardenas  \u00b7  All rights reserved",
+                opacity=WATERMARK_OPACITY,
+                path=shot.watermark_path or None,
             )
         )
     if shot.fade_in > 0:
@@ -535,13 +586,23 @@ WATERMARK_OPACITY = 0.20  # owner rule 2026-12-12: 20% opaque everywhere
 WATERMARK_PATH_SECONDS = 24.0  # time the mark would need to cover its whole path (slow)
 
 
-def build_watermark_filter(tmp_dir: Path, tag: str, dur: float, text: str = "", opacity: float = WATERMARK_OPACITY) -> str:
+def build_watermark_filter(
+    tmp_dir: Path,
+    tag: str,
+    dur: float,
+    text: str = "",
+    opacity: float = WATERMARK_OPACITY,
+    path: tuple | None = None,
+) -> str:
     """Small, 20%-opacity mark that drifts very slowly; position and direction vary per shot.
 
     Speed is constant: the full path would take WATERMARK_PATH_SECONDS, so a typical shot covers
     only a fraction of it."""
     global _watermark_counter
-    x0, y0, x1, y1 = WATERMARK_PATHS[(_watermark_counter * 3) % len(WATERMARK_PATHS)]
+    if path is not None:
+        x0, y0, x1, y1 = path
+    else:
+        x0, y0, x1, y1 = WATERMARK_PATHS[(_watermark_counter * 3) % len(WATERMARK_PATHS)]
     _watermark_counter += 1
     wm_file = tmp_dir / f"{tag}_watermark.txt"
     wm_file.write_text(text or WATERMARK_TEXT, encoding="utf-8")
@@ -587,6 +648,7 @@ def build_clip_segment(out_path: Path, shot: Shot, tmp_dir: Path, banners: bool,
         if banners:
             vf_parts.extend(build_tint_filters(shot))
             vf_parts.extend(build_warp_filters(shot))
+            vf_parts.extend(build_ocean_tint_filters(shot))
             vf_parts.extend(build_banner_filters(shot, dur, tmp_dir, out_path.stem))
             vf_parts.extend(build_callout_filters(shot, dur, tmp_dir, out_path.stem))
         vf_parts.append(build_watermark_filter(tmp_dir, out_path.stem, dur))
@@ -676,6 +738,8 @@ def build_clip_segment(out_path: Path, shot: Shot, tmp_dir: Path, banners: bool,
         ]
         if banners:
             vf_parts.extend(build_banner_filters(shot, dur, tmp_dir, out_path.stem))
+            vf_parts.extend(build_callout_filters(shot, dur, tmp_dir, out_path.stem))
+        vf_parts.append(build_watermark_filter(tmp_dir, out_path.stem, dur))
         if shot.fade_in > 0:
             vf_parts.append(f"fade=t=in:st=0:d={min(shot.fade_in, dur / 2):.3f}")
         if shot.fade_out > 0:

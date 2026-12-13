@@ -1,21 +1,23 @@
 # Clip Backlog: clips to add or upgrade (Neon)
 
-*Last updated 2026-12-12 (afternoon). Current trailer: `neon/out/the-long-garden-trailer-20261212-150939.mp4` (95.2s). Prompts live in [veo-production-sheet.md](veo-production-sheet.md); storyboard frames in `neon/storyboard/`.*
+*Last updated 2026-12-12 (evening). Current trailer: **100% full video (11/11 video shots, zero placeholder stills, 99.1s, 16 shots)**. Prompts live in [veo-production-sheet.md](veo-production-sheet.md); storyboard frames in `neon/storyboard/`.*
 
 New renders go in `neon/clips/` (move superseded clips to `neon/clips/archive/`, never delete). Run `python3 neon/scripts/assemble_trailer.py` to build a new timestamped trailer (older renders move to `neon/out/archive/`).
 
-## 1. Done (2026-12-12, local MiniMax-H3, 896x512)
+## 1. Done (2026-12-12, local MiniMax-H3, 896x512 + Flow)
 
-- `clip_03_h3.mp4` Snow on Venus (v2 alien): 8.0s render from `03b-venus-co2-snow-alien.jpg` (sulfur haze, hexagonal shade lattice, lava cracks, pink CO₂ snow drifts, smooth forward glide). Old Earth-like v1 archived to `clips/archive/clip_03_h3_v1_earthlike.mp4`.
+- `clip_02a_finless_h3.mp4` (5.2s) + `clip_02b_fins_flow.mp4` (4.0s Flow): Earth Year +12 maglev launch. Strictly finless small dart ascending glowing cyan/gold mountain tube (narrated), cutting to exterior summit breakout where small tail fins unfold only in open air. Old big-rocket and early-fins takes archived in `clips/archive/`.
+- `clip_03_h3.mp4` Snow on Venus (v2 alien, 8.0s): rendered from `03b-venus-co2-snow-alien.jpg` (sulfur haze, hexagonal shade lattice, lava cracks, pink CO₂ snow drifts, smooth forward glide). Old Earth-like v1 archived in `clips/archive/`.
+- `clip_04_rock_h3.mp4` Mercury Mass Drivers (Rock to Mars, 8.0s): rendered from `04b-mercury-mass-driver-rock-mars.jpg` (new 2026-12-12 canon: mass drivers on Mercury fire iron-rock slugs retrograde toward Mars, pushing Mercury to Venus while saving Jovian ice). Old iceberg railgun clip archived in `clips/archive/`.
 - `clip_05_h3.mp4` (Ring, 8.0s) and `clip_06_h3.mp4` (Filling, 8.0s): replaced the stretched 4.0s takes; old takes archived in `clips/archive/`.
-- `clip_09-Waves…9e3b7347.mp4` (Venus Total Eclipse): copper-tinted, egg-warped, labelled `MERCURY`, with `YEAR +1,550` and `2026 + 1,550 = 3,576` in `assemble_trailer.py`.
-- `clip_10_h3.mp4` The Great Shepherd: in the trailer (4.5s). **Needs Venusian remake** (see below).
-- `clip_02_continuous_h3.mp4` Earth launch: 8s cutaway -> breakout -> fins unfold. **Re-rendering now** from smaller-rocket still `02a2-earth-maglev-cutaway-small-rocket.jpg` (`clip02-small-rocket-896`, ~39 min local).
+- `clip_09-Waves…9e3b7347.mp4` (Venus Total Eclipse): seamless copper/amber-gold mineral ocean recolor (`ocean_tint`), copper-tinted egg-warped `MERCURY`, `YEAR +1,550` / `2026 + 1,550 = 3,576` in `assemble_trailer.py`.
+- `clip_10_h3.mp4` The Great Shepherd (v2 Venus basalt cliffs, 8.0s): rendered from `10c-titan-shepherd-tides-venus-cliffs.jpg` (seawall removed, natural black basalt cliffs, 30m copper-amber waves, tech-suits, faint shade lattice, `MERCURY` & `TITAN` labels, narrated). Old Earth-pier v1 archived in `clips/archive/`.
 
-## 2. In progress / next up
+## 2. Optional future polish / next up
 
-- **Smaller-rocket Earth launch (`clip_02`):** `02a2-earth-maglev-cutaway-small-rocket.jpg` is done; local H3 8s render (`clip02-small-rocket-896`) is running now.
-- **Shepherd shot (`clip_10`) reads like Earth (owner, 2026-12-12):** couple on a stormy pier by a sea. Generating a new Venusian keyframe (`10b-titan-shepherd-tides-venus.jpg`: futuristic basalt seawall, Venusian suits, shade lattice, copper Mercury + hazy Titan in the sky), then local H3 re-render.
+- Everything in the current 16-shot trailer is full animated video. Future upgrades only if desired:
+  - Higher-res Flow passes on any H3 shots if desired.
+  - New bonus scenes below if expanding the trailer.
 
 ## 3. New scenes (need keyframes first)
 

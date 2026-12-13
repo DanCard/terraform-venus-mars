@@ -52,7 +52,7 @@ LINES: list[tuple[str, str]] = [
     ),
     (
         "vo_06_filling.mp3",
-        "Then half of Venus's sky meets Jupiter's hydrogen — pouring from orbit to fill Mars's first iron-red ocean.",
+        "Then half of Venus's CO2 gets combined with hydrogen from Jupiter to form water — pouring from orbit to fill Mars's first iron-red ocean.",
     ),
     (
         "vo_07_grass.mp3",
@@ -68,11 +68,15 @@ LINES: list[tuple[str, str]] = [
     ),
     (
         "vo_09_mercury.mp3",
-        "Mercury rides a river of ice to become Venus's new moon.",
+        "Giant mass drivers on Mercury fire pieces of its own rock toward Mars, pushing Mercury outward to become Venus's new moon.",
     ),
     (
         "vo_10_venus.mp3",
         "Casting total eclipses over brand-new seas.",
+    ),
+    (
+        "vo_10b_shepherd.mp3",
+        "And every eight years, Titan swings past to pull Venus gently outward, raising towering tides.",
     ),
     (
         "vo_11_title.mp3",
@@ -101,9 +105,11 @@ def probe_duration(path: Path) -> float:
     return float(proc.stdout.strip())
 
 
-async def synth_all(voice: str, rate: str, pitch: str) -> None:
+async def synth_all(voice: str, rate: str, pitch: str, only: set[str] | None = None) -> None:
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     for filename, text in LINES:
+        if only and filename not in only:
+            continue
         out_path = AUDIO_DIR / filename
         last_err: Exception | None = None
         for attempt in range(1, 5):
@@ -194,11 +200,14 @@ def main() -> int:
     parser.add_argument("--voice", default=DEFAULT_VOICE)
     parser.add_argument("--rate", default=DEFAULT_RATE)
     parser.add_argument("--pitch", default=DEFAULT_PITCH)
+    parser.add_argument("--only", nargs="*", help="Only regenerate these filenames (skip score bed).")
     args = parser.parse_args()
 
+    only = set(args.only) if args.only else None
     print(f"Synthesizing narration with {args.voice} (rate={args.rate}, pitch={args.pitch})...")
-    asyncio.run(synth_all(args.voice, args.rate, args.pitch))
-    generate_ambient_score(AUDIO_DIR / "score_bed.wav")
+    asyncio.run(synth_all(args.voice, args.rate, args.pitch, only=only))
+    if not only:
+        generate_ambient_score(AUDIO_DIR / "score_bed.wav")
     return 0
 
 
