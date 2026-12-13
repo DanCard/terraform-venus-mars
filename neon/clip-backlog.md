@@ -1,6 +1,8 @@
 # Clip Backlog: clips to add or upgrade (Neon)
 
-*Last updated 2026-12-12 (evening). Current trailer: **100% full video (11/11 video shots, zero placeholder stills, 99.1s, 16 shots)**. Prompts live in [veo-production-sheet.md](veo-production-sheet.md); storyboard frames in `neon/storyboard/`.*
+> **STATUS: TRAILER COMPLETE / DONE (2026-12-12, signed off 2026-12-13).** Final render: [the-long-garden-trailer-20261212-170821.mp4](out/the-long-garden-trailer-20261212-170821.mp4) (`99.1s`, `16` shots, `11/11` animated video clips, zero placeholder stills).
+
+*Last updated 2026-12-13. Prompts archived in [veo-production-sheet.md](veo-production-sheet.md); storyboard frames in `neon/storyboard/`.*
 
 New renders go in `neon/clips/` (move superseded clips to `neon/clips/archive/`, never delete). Run `python3 neon/scripts/assemble_trailer.py` to build a new timestamped trailer (older renders move to `neon/out/archive/`).
 
