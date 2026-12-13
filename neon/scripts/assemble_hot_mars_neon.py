@@ -211,7 +211,7 @@ TIMELINE: list[Shot] = [
     Shot(
         "card", 4.5,
         lines=("THE LONG GARDEN",),
-        subtitle="BONUS EPISODE  ·  CREATED WITH GEMINI NEON\nPhysics: hot_mars_neon.py\n\u00a9 2026 Daniel Cardenas  \u00b7  All rights reserved",
+        subtitle="BONUS EPISODE  ·  CREATED WITH GEMINI NEON\nVideo: Gemini Flow  ·  Local Video: MiniMax-H3\n\u00a9 2026 Daniel Cardenas  \u00b7  All rights reserved",
         fade_in=0.5, fade_out=0.8,
         label="13. Closing Credit Card",
     ),
