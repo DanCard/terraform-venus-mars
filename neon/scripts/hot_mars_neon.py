@@ -137,3 +137,42 @@ print(f"Ring electromagnetic recovery available over 1,000 yr: {E_TOTAL/(1000*YE
 print(f"  = {E_TOTAL/1.75e32*100:.0f}% of Mercury's entire mass-driver energy, OR "
       f"{E_TOTAL/3.10e31:.1f}x Jupiter's entire Unmaking launch energy!")
 print("  Crashing rocks throws 100% of that energy away as destructive heat.")
+
+hr("5. Active Dry-Crust Cooling (Beating the 6,000-Yr Passive Lid)")
+# Whole-mantle bare T^4 freeze is ALREADY fast (~335-358 yr). Only the top ~1 km of
+# hot solid rock (1500 K -> 300 K) holds the heat that delays oceans:
+m_1km = A_NEW * 1000.0 * 3000.0
+e_1km_solid = m_1km * cp_rock * 1200.0
+g_new = G * M_MARS_1 / (R_MARS_1 ** 2)
+e_lift_100m = m_1km * g_new * 100.0
+print(f"Heat in top 1 km of hot solid Mars crust (1,500 -> 300 K): {e_1km_solid:.2e} J "
+      f"(~1,000x LESS than whole mantle!)")
+print(f"  Radiated directly to vacuum at 1,500 K: {e_1km_solid/(A_NEW*SIGMA*1500**4)/YEAR:.2f} yr")
+print(f"  Radiated directly to vacuum at   800 K: {e_1km_solid/(A_NEW*SIGMA*800**4)/YEAR:.1f} yr")
+print(f"  Mechanical 'Dry Churn & Terrace' work (lift 1 km rock by 100 m): {e_lift_100m:.2e} J "
+      f"({e_lift_100m/(100*YEAR):.2e} W over 100 yr)")
+print(f"  Sunshaded hydrothermal quench (240 W/m^2, safely < 280 W/m^2 runaway): "
+      f"{e_1km_solid/(A_NEW*240.0)/YEAR:,.0f} yr")
+for t_hp in (50, 100):
+    dl = math.sqrt(kappa * t_hp * YEAR)
+    print(f"  Static deep borehole heat-pipes ({t_hp:3d} yr): diffusion length {dl:.0f} m -> "
+          f"spacing ~{2*dl:.0f} m ({A_NEW/(2*dl)**2/1e9:.1f} billion holes)")
+
+hr("6. Alternative Splash Fixes: Ground Reverse Mass Drivers, Holes & Sandbag Ring")
+for label, v_kms, p_tot in [
+    ("Ganymede Hohmann slugs", 8.2, 7.77e19),
+    ("Canon Jovian Stream (q=0.64 AU)", 22.1, 6.70e20),
+    ("Canon Mercury Retrograde Rock", 45.0, 2.80e21),
+]:
+    v = v_kms * 1e3
+    l_1k = v ** 2 / (2 * 1000 * 9.81) / 1e3
+    l_5k = v ** 2 / (2 * 5000 * 9.81) / 1e3
+    p_ram_gpa = 0.5 * 3000.0 * v ** 2 / 1e9
+    t_waste5 = (0.05 * p_tot / A_AVG / SIGMA) ** 0.25
+    print(f"  {label:32s} ({v_kms:4.1f} km/s): P_ram={p_ram_gpa:5,.0f} GPa | "
+          f"ground catcher L={l_5k:4.1f}-{l_1k:5.1f} km | 5% waste T={t_waste5:,.0f} K")
+for r2_km in (15000, 30000, 50000):
+    a_ann = 2 * math.pi * ((r2_km * 1e3) ** 2 - (4500e3) ** 2)
+    t_ring = (3.50e21 / (a_ann * SIGMA)) ** 0.25
+    print(f"  Passive Orbital Sandbag Ring (4,500->{r2_km:,} km): {a_ann/A_NEW:5.1f}x Mars area -> "
+          f"radiates 3.5e21 W at {t_ring:,.0f} K")

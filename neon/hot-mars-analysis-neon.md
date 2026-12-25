@@ -66,6 +66,27 @@ Even if Mars kept all its mass, crashing the rocks leaves behind a whole-mantle 
    - **Why `T⁴` gets hijacked:** Water vapor is opaque in the thermal infrared, so space can no longer see the `1,500 K` lava below. It only sees the cold top of the steam cloud deck radiating at **`T_eff = 265 K`** (`σ · 265⁴ = 280 W/m²`, the Simpson–Nakajima runaway greenhouse ceiling) — slashing `T⁴` cooling by **`1,000×`**.
    - Subtracting `165 W/m²` of absorbed sunlight at `1.20 AU` leaves only **`115 W/m²`** of net cooling — trapping the mantle's heat for **`~1.43 million years`** (`~584,000 yr` even under a full-planet sunshade)!
 
+### 3.1 Can a Super-AI Beat the `6,000-Year` Passive Lid in `~400–500 Years`? (**Yes!**)
+
+Crucial distinction (2026-12-25): the `5,950-year` lid wait assumes **passive, untouched conduction** down to an ultra-quiet `5 W/m²` seafloor. Once the whole mantle finishes freezing solid in **`~335–358 yr`** (leaving hot *solid* `1,500 K` rock below, just like Earth's `1,600 K` mantle `7 km` under the Pacific today), the **entire top `1 km` of hot crust** contains only **`7.0 × 10²⁶ J`** — **`~1,000×` less heat** than the whole mantle!
+- Radiated straight to vacuum at `1,500 K`, all of that heat leaves in **`0.40 yr` (`5 months`)**; even at solid dark-red `800 K`, it leaves in **`4.9 yr`**.
+- **Super-AI Active Cooling Options (Total Wait `~400–500 yr`, NOT `6,000 yr`):**
+  1. **Dry "Churn & Terrace" (`~50–100 yr` crust quench → `~400–450 yr` total):** Autonomous excavators trench, crush, and turn over the top `1 km` of dry hot basalt while exposing fresh `800–1,200 K` gravel to vacuum radiation (lifting `1 km` of rock by `100 m` across all of Mars takes only **`~76 TW` over `100 yr`** — `~75,000×` less power than Mercury's Forge!), simultaneously sculpting Mars's custom continents and ocean basins.
+  2. **Sunshaded Hydrothermal Quench (`~475 yr` for a full `1 km` crust):** Deploy a temporary L1 sunshade (removing `165 W/m²` sunlight) and meter water onto a thin `~100 m` crust at `~240 W/m²` (safely below the `280 W/m²` runaway cap) so cold water fractures the basalt and flushes heat out like Earth's mid-ocean ridges.
+  3. **Accept a warm `20–30 W/m²` young seafloor:** Even *passively*, a `130–195 m` crust takes only `165–372 yr` (`~500–700 yr` total).
+  *(By contrast, static deep borehole heat-pipes hit a rock-diffusion limit: `40–56 m` diffusion length in `50–100 yr` demands `15–31 billion` boreholes spaced every `80–112 m`.)*
+
+**Key takeaway:** Cooling alone does *not* make direct bombardment impossible for gentle impacts (like the `7.4–8.2 km/s` Ganymede crash). For canon's **`22–45 km/s` orbital-braking rock streams**, the truly unfixable killer without orbital braking is **hypervelocity impact erosion (`15×–62× v_esc²`)**, not post-impact cooling!
+
+### 3.2 Alternative Ways to Stop the `22–45 km/s` Splash (Without an Orbital Coilgun Ring?)
+
+| Idea | Physics Verdict | Key Numbers |
+| :--- | :--- | :--- |
+| **Ground-based reverse mass drivers on Mars** | **Stops splash**, but struggles with canon's `3.5 × 10²¹ W` heat & `550 km` surface burial | Compact tracks (`5–25 km` @ `22 km/s`; `21–103 km` @ `45 km/s`), *but* `95%` captured electricity still must be beamed off-planet, and `5%` waste heat (`1.4 × 10²⁰ W`) heats Mars to **`1,956 K`** molten lava under rising terrain. |
+| **Splash into something soft/gooey (magma, mud, foam)** | **Fails completely** at hypervelocity | Ram pressure `½ρv²` = **`733 GPa`** (`22 km/s`) to **`3,038 GPa`** (`45 km/s`, `30 million atm` — `50×` stronger than diamond!). Every solid, liquid, or goo behaves as an identical plasma fireball expanding above escape speed. |
+| **Drop slugs down a deep vertical hole** | **Backfires as a giant cannon** (and holes melt) | A `1 Mt` slug @ `45 km/s` = **`242 Mt TNT`** (`5×` Tsar Bomba) in `2 ms`. An open shaft focuses plasma straight back out into space. Even tiny `1 t` slugs (`0.24 kt`, `75 m` containment) fail once `3.5 × 10²¹ W` melts the entire crust to `4,358 K`. |
+| **Passive "Orbital Sandbag / Colliding-Beam Ring"** | **Genuinely works!** Strongest non-coilgun alternative | Smash `22–45 km/s` streams into a dense orbiting ring of crushed rock/sand (`4,500 → 30,000–50,000 km`, `28×–80×` Big Mars area) or collide opposing streams inside Mars's Hill sphere. Zero precision coilguns; the hot orbiting cloud radiates `3.5 × 10²¹ W` to space at **`1,411–1,828 K`**, recondenses, and settles onto Mars at `≤3.5 km/s` (**zero splash erosion**) while still transferring `100%` orbital braking to Mars! |
+
 ---
 
 ## 4. Opportunity Costs: Lost Energy & Lost Continents
