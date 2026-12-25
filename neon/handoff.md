@@ -1,5 +1,17 @@
 # Neon handoff notes
 
+## 2026-12-24 — Physics & engineering plan for crashing Ganymede into Mars via mass accelerator
+- **New proposal doc (`neon/ganymede-mars-crash-plan-neon.md`):** Full physics-backed plan for mounting a fusion-powered mass accelerator on Ganymede to push it out of Jupiter's orbit toward Mars while **also landing the accelerated propellant slugs on Mars** (does not change `canon/decisions.md` unless approved).
+- **Backing scripts:**
+  - `neon/scripts/ganymede_mass_accel_plan_neon.py`: Exact spiral integration of Ganymede climbing out of Jupiter (`1.07M → 26.5M km`, `v_muzzle = 27.0 → 7.8 km/s`) firing backward in Jupiter's Sun-relative `φ = 12°–60°` window so Jupiter's gravity slingshots the backward-fired slugs **`110°–150°` clockwise** onto pure retrograde (`270°`) Mars-crossing ellipses!
+  - `neon/scripts/ganymede_mass_driver_check_neon.py`: 2D Jupiter-escape & heliocentric phase-window verification.
+  - `neon/scripts/ganymede_mars_crash_neon.py`: Trade study of whole-wet vs. dry-core mergers, Leinhardt & Stewart (2012) `Q_R/Q*_RD` accretion retention, Roche limit, Mars spin-up tuning, D–D fusion reserves in Ganymede's ice (`2.33 × 10¹⁸ kg` D₂ = `2.81 × 10³² J` usable at 35% eff), and dry vs. steam-trapped cooling times.
+- **Key verified numbers (Plan 1 — Dry-Core Spiral, `q = 1.50 AU`, zero Mars Ring needed):**
+  - Strip Ganymede's `800 km` ice shell (`6.67 × 10²² kg`) first (`0.3%` = `2.1 × 10²⁰ kg` parked in Mars orbit as Snowbank; never drop excess ice on molten Mars or it causes a `357 km` Ice-VI ocean, drops gravity to `0.318 g`, and triggers a `1.4–3.4 Myr` steam trap).
+  - Dry rock+Fe core (`8.15 × 10²² kg`) fires **`3.62 × 10²² kg`** (`44.4%`) as rock slugs to Mars (`8.2 km/s`, `2.7× v_esc²` safe accretion, `1,737 K` lava ocean, zero Earth-crossing risk), leaving a **`3.82 × 10²² kg`** Fe-rich core (`R = 1,333 km`) that impacts Mars at `7.39 km/s` (`95.8%` retention, `θ = 2.07°` prograde preserves `24.0 h` day, Fe core helps reignite dynamo).
+  - Total dry mass delivered: **`7.44 × 10²² kg` (`91.2%` of dry Ganymede)** for `6.32 × 10³⁰ J` (`4.00 × 10²⁰ W` over `500 yr`, using only `2.3%` of Ganymede's own deuterium). New Mars: `3,531 km`, `0.391 g`, `1.605 AU` (or `1.511 AU` inward with Plan 2's `q = 0.25 AU` Ring-caught braking slugs); bare-magma `T⁴` freeze `~317 yr` + `~1,488–5,950 yr` passive crust lid (or `~100–200 yr` active dry quench).
+- **Anything affecting Opus:** Proposal only; `canon/` is untouched unless the owner decides to adopt this or turn it into a standalone episode/alternate timeline.
+
 ## 2026-12-13 — Trailer marked DONE, coupled Mercury-rock-to-Mars physics verified, Neon docs synced
 - **Trailer status: DONE.** Owner signed off on the finished `99.1s`, `16`-shot (`11/11` animated video) trailer at `neon/out/the-long-garden-trailer-20261212-170821.mp4`. Marked complete in `neon/clip-backlog.md`, `neon/movie-trailer.md`, `neon/veo-production-sheet.md`, and `neon/open-questions.md`.
 - **New physics verification script (`neon/scripts/mercury_rock_mars_neon.py`):** Exact coupled 2-planet spiral integration (Mercury `0.387 → 0.723 AU` firing rock retrograde onto Mars-crossing ellipses while Mars simultaneously spirals `1.524 → 1.200 AU`):
