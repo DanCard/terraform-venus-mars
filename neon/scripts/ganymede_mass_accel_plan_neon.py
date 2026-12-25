@@ -482,3 +482,26 @@ for name, m_pre_slugs, m_core, v_inf_core in [
     print(f"    + Solid lid wait: ~{t_rad + t_lid_10:,.0f} yr (10 W/m2, 390 m) | ~{t_rad + t_lid_5:,.0f} yr (5 W/m2, 780 m)")
     print(f"    Aim angle for exact 24.0-hr Mars day: theta = {theta_24:.2f} deg prograde")
 
+hr("7. SELF-PROPELLED 'OCEAN MOON' & OUTER JUPITER WATER RESERVE")
+# Gather ~3.13e20 kg of Ganymede's stripped ice (<0.5%) into one self-propelled icy moonlet
+# that flies itself from Jupiter to a high, cool parking orbit around Mars (v_inf -> 0)
+# with ZERO Mars catcher ring needed!
+m_ocean_target = 2.10e20       # kg (45% ocean on new Mars)
+rho_ice = 920.0                # kg/m^3
+dv_ice_moon = 12.0e3           # m/s (Oberth Jupiter escape + heliocentric braking into Mars orbit)
+ve_ice_moon = 30.0e3           # m/s (fusion-heated steam/plasma drive)
+m_ice_launch = m_ocean_target * math.exp(dv_ice_moon / ve_ice_moon)
+m_ice_burned = m_ice_launch - m_ocean_target
+d_launch_km = 2 * (3 * (m_ice_launch / rho_ice) / (4 * math.pi)) ** (1 / 3) / 1e3
+d_arrive_km = 2 * (3 * (m_ocean_target / rho_ice) / (4 * math.pi)) ** (1 / 3) / 1e3
+e_jet_ice_moon = 0.5 * m_ice_burned * ve_ice_moon ** 2
+m_d_ice_moon = m_ice_launch * (2.016 / 18.015) * (2.0 * 1.5576e-4)
+e_dd_ice_moon_usable = m_d_ice_moon * 3.45e14 * 0.35
+print(f"Target Mars ocean (45%):   {m_ocean_target:.2e} kg -> pure ice sphere diameter = {d_arrive_km:,.0f} km")
+print(f"Self-propelled launch ice: {m_ice_launch:.2e} kg ({m_ice_launch/M_GAN_ICE*100:.2f}% of Ganymede's ice, dia = {d_launch_km:,.0f} km)")
+print(f"  Burns {m_ice_burned:.2e} kg ({m_ice_burned/m_ice_launch*100:.1f}%) @ v_e={ve_ice_moon/1e3:.0f} km/s for dv={dv_ice_moon/1e3:.0f} km/s")
+print(f"  Jet energy: {e_jet_ice_moon:.2e} J ({e_jet_ice_moon/e_dd_ice_moon_usable*100:.1f}% of its OWN built-in deuterium!)")
+print(f"  Remaining 99.5% ice ({M_GAN_ICE-m_ice_launch:.2e} kg = {(M_GAN_ICE-m_ice_launch)/1.35e21:.0f}x Earth's oceans)")
+print("  parked in Jupiter's outer Hill sphere / Trojans (<1 km/s to ship anywhere later!).")
+
+

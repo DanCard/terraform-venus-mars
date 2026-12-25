@@ -62,9 +62,9 @@ All three architectures keep Mars **dry** during delivery (avoiding the `1.4–3
 
 ### Phase 0 — Ice Strip & Fusion Infrastructure (`Years 0–150`)
 - **Deuterium & Power Buildout:** Land autonomous D–D fusion plants on Ganymede, processing meltwater to extract **`~5.4 × 10¹⁶ kg`** of deuterium (`2.3%` of Ganymede's `2.33 × 10¹⁸ kg` reserve) to sustain **`4.00 × 10²⁰ W`** (`1.04 × 10⁻⁶ L_Sun`).
-- **Clear the `800 km` Ice Shell (`6.67 × 10²² kg`):**
-  - Launch **`2.10 × 10²⁰ kg`** (`0.3%`) into high Mars orbit as the dormant **Snowbank** (and `2.10 × 10²⁰ kg` to Venus if desired).
-  - Peel/eject the remaining `99.4%` into stable outer-Jovian ice rings / water depots (never toward Mars).
+- **Clear the `800 km` Ice Shell (`6.67 × 10²² kg` — `~49×` Earth's Oceans):**
+  - **Self-Propelled Mars "Ocean Moon" (`0.47%` of ice):** Gather **`3.13 × 10²⁰ kg`** of stripped ice into a single Enceladus-sized icy sphere (`~866 km` diameter) equipped with its own D–D fusion steam-plasma drive (`v_e = 30 km/s`, burning just `~33%` of itself and **`3.5%`** of its own deuterium for `Δv = 12 km/s`). It flies itself from Jupiter and brakes cleanly into a high, cool **Mars parking orbit (`~60,000–80,000 km`)** as a foil-wrapped **`758 km`-diameter Ocean Moon (`2.10 × 10²⁰ kg`)**—requiring **zero catcher ring at Mars**!
+  - **Outer Jovian Water Reserve (`99.5%` of ice):** Park the remaining `~6.64 × 10²² kg` (`~49×` Earth's oceans) as solid, foil-wrapped icy rings / depot moonlets near **Jupiter's outer Hill sphere (`20–30M km`) or Sun–Jupiter L4/L5 Trojans**, where escaping Jupiter later takes **`<1 km/s`**—a permanent grab-and-go water and fusion-fuel bank for Venus, habitats, or future starships.
   - **Result:** A bare, solid **`8.15 × 10²² kg`** silicate-and-iron world (`R = 1,772 km`, housing Ganymede's **`~1.2 × 10²² kg` metallic Fe–FeS core**).
 - **Anchor the Equatorial Mass Accelerator:** Build a ring of superconducting coilgun tracks (`~40–60 km` acceleration barrels at `~750–1,000 g` for `27 km/s` peak muzzle speed) anchored directly into exposed silicate bedrock, plus orbital/exhaust waste-heat radiators.
 
